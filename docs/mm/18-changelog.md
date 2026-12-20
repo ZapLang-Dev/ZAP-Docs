@@ -1,10 +1,147 @@
-# Changelog လမ်းညွှန်
+# 18. Changelog — Version မှတ်တမ်း
 
-Release တိုင်း CHANGELOG ဖတ်ပါ; version surface တွေ ကိုက်ညီရမယ် (Cargo, editors, README, SECURITY, matrices, release notes — validator စစ်တယ်)။
+Changelog ဆိုတာ version တစ်ခုချင်းစီမှာ ဘာတွေ ပြောင်းလဲခဲ့လဲ ဆိုတာ
+မှတ်တမ်းတင်ထားတဲ့ စာရွက် ဖြစ်ပါတယ်။ upgrade မလုပ်ခင် changelog ကို
+ဖတ်တာက ကိုယ့် code ကို ထိခိုက်နိုင်တဲ့ ပြောင်းလဲမှုတွေကို ကြိုသိနိုင်စေပါတယ်။
+ဒီသင်ခန်းစာမှာ လက်ရှိ version ရဲ့ အခြေအနေနဲ့ changelog ဖတ်ပုံကို ရှင်းပြပါမယ်။
 
-- v2.11.19 (2026-12-19): B4 acceptance contract certified; Zap-produced seed evidence Linux/Windows/macOS; VM 66/66, builtins 31/31, lowering 1263။
-- ကျန်သေး: shipped CLI self-hosting, stdlib catalog entry, native asset verification။
+> **မှတ်ချက်:** ဒီသင်ခန်းစာမှာ အတည်ပြုထားတဲ့ အချက်တွေကိုသာ ရေးထားပါတယ်။
+> အရင် version တွေရဲ့ အသေးစိတ်ကို ဒီမှာ မတီထွင်ထားပါဘူး —
+> release note အပြည့်အစုံကို GitHub release စာမျက်နှာမှာ ကြည့်ပါ။
 
-Published tag ကို တိတ်တိတ် မရွှေ့ရ; retarget ရင် release notes မှာ ဖော်ပြရမယ်။
+## ရည်မှန်းချက်
 
-> Zap v2.11.19 B4 certified (acceptance-contract scope). Parser/type/typed IR partial — see spec.
+ဒီသင်ခန်းစာ ပြီးရင် သင် အောက်ပါတို့ကို လုပ်နိုင်ရပါမယ်။
+
+- changelog ကို ဘယ်လို ဖတ်ရမလဲ သိမယ်။
+- v2.11.19 မှာ ဘာတွေ ပါလဲ၊ ဘာတွေ မပါသေးဘူးလဲ ခွဲခြားနိုင်မယ်။
+- binary asset 18 ခုနဲ့ platform ထောက်ပံ့မှုကို သိမယ်။
+- upgrade မလုပ်ခင် ဘာတွေ စစ်ရမလဲ သိမယ်။
+- version နံပါတ်ရဲ့ အဓိပ္ပာယ်ကို နားလည်မယ်။
+
+## အဓိက အသုံးအနှုန်းများ
+
+| အသုံးအနှုန်း | အဓိပ္ပာယ် |
+| --- | --- |
+| changelog | version အလိုက် ပြောင်းလဲမှု မှတ်တမ်း |
+| release | publish လုပ်လိုက်တဲ့ version တစ်ခု |
+| version number | `2.11.19` လို အဆင့်လိုက် နံပါတ် |
+| binary asset | release နဲ့အတူ ပေးတဲ့ အသင့်သုံး program file |
+| acceptance contract | လက်ခံမှု စံနှုန်း သတ်မှတ်ချက် စာချုပ် |
+| certified | စံနှုန်းနဲ့ ကိုက်ညီတယ်လို့ အတည်ပြုထားခြင်း |
+| scope-limited | သတ်မှတ် နယ်ပယ်အတွင်းသာ အကျုံးဝင်ခြင်း |
+| upgrade | version အသစ်သို့ ပြောင်းသုံးခြင်း |
+
+## အဆင့် ၁ — version နံပါတ် ဖတ်ခြင်း
+
+`v2.11.19` ဆိုတဲ့ နံပါတ်မှာ အပိုင်း သုံးပိုင်း ပါပါတယ်။
+
+| အပိုင်း | တန်ဖိုး | အဓိပ္ပာယ် |
+| --- | --- | --- |
+| major | 2 | ကြီးမားတဲ့ ပြောင်းလဲမှု အဆင့် |
+| minor | 11 | feature အသစ် ထည့်တဲ့ အဆင့် |
+| patch | 19 | ပြင်ဆင်မှု အဆင့် |
+
+နံပါတ် ကြီးလာတိုင်း ကိုယ့် code အကုန် ပျက်သွားမယ်လို့ မဆိုလိုပါဘူး။
+ဒါပေမယ့် upgrade လုပ်တိုင်း ကိုယ့် program ကို ပြန် run ပြီး စစ်သင့်ပါတယ်။
+
+## အဆင့် ၂ — v2.11.19 ရဲ့ အခြေအနေ
+
+လက်ရှိ release က **v2.11.19** ဖြစ်ပါတယ်။ အဓိက အချက်တွေက ဒီလိုပါ။
+
+- **B4 certified** — acceptance contract scope အတွင်း အတည်ပြုထားပါတယ်။
+  scope-limited ဖြစ်လို့ language တစ်ခုလုံး ပြီးပြည့်စုံပြီလို့ မဆိုလိုပါ။
+- **Rust reference CLI** — shipped CLI က Rust နဲ့ ရေးထားဆဲဖြစ်ပြီး
+  `self_hosted=false` ဖြစ်ပါတယ်။
+- **parser/type/typed IR partial** — အခြေခံ အလုပ်လုပ်ပေမယ့်
+  အပြည့်အစုံ မပြီးသေးပါ။
+- **binary asset 18 ခု** — အောက်ပါ platform တွေအတွက် publish လုပ်ထားပါတယ်။
+
+| Platform | Architecture | ရနိုင်မှု |
+| --- | --- | --- |
+| Linux | x86_64 | ရပါတယ် |
+| macOS | ARM64 (Apple Silicon) | ရပါတယ် |
+| Windows | x86_64 | ရပါတယ် |
+| macOS | x64 (Intel) | မပါပါ |
+
+## အဆင့် ၃ — သိထားရမည့် ကန့်သတ်ချက်များ
+
+changelog ဖတ်တဲ့အခါ ပါလာတာတွေတင် မဟုတ်ဘဲ မပါသေးတာတွေကိုလည်း ကြည့်ရပါမယ်။
+v2.11.19 မှာ အောက်ပါ ကန့်သတ်ချက်တွေ ရှိဆဲ ဖြစ်ပါတယ်။
+
+- stdlib catalog 68 နဲ့ docs 71 ကွာဟနေပြီး `upper`, `get`, `exists` pending ပါ။
+- HTTP router contract နဲ့ host adapter ရှိပေမယ့် real socket မရှိသေးပါ။
+- SQLite parameterized query သာ သတ်မှတ်ထားပြီး SQL execution ကို
+  အပြည့်အဝ သက်သေမပြရသေးပါ။
+- `ZAP_UNTRUSTED=1` restricted mode ရှိပေမယ့် `[permissions]` manifest က
+  proposed သာ ဖြစ်ပြီး enforce မလုပ်ရသေးပါ။
+
+ဒီကန့်သတ်ချက်တွေကို သိထားရင် ကိုယ့် project ကို လက်ရှိ အခြေအနေနဲ့
+ကိုက်ညီအောင် စီစဉ်နိုင်ပါတယ်။ မရသေးတဲ့ feature ပေါ် မှီခိုပြီး
+project စတာက နောက်ပိုင်းမှာ အခက်အခဲ ဖြစ်စေပါတယ်။
+
+## အဆင့် ၄ — upgrade လုပ်ပုံ အဆင့်ဆင့်
+
+version အသစ် ထွက်လာရင် အောက်ပါ အဆင့်တွေအတိုင်း လုပ်ပါ။
+
+1. changelog နဲ့ release note ကို အရင် ဖတ်ပါ။
+2. ကိုယ့် platform အတွက် binary ပါလား စစ်ပါ။
+3. ကိုယ့် code ကို backup လုပ်ထားပါ။
+4. version အသစ်ကို install လုပ်ပါ။
+5. ကိုယ့် program တွေကို ပြန် run ပြီး output မှန်လား စစ်ပါ။
+
+စစ်ဆေးဖို့ သေးငယ်တဲ့ program တစ်ခု အမြဲ အသင့်ထားပါ။
+
+```zap
+fn check():
+    let lessons = ["stdlib", "http", "security", "faq", "changelog"]
+    return len(lessons)
+
+say check()
+say json({"version": "2.11.19", "lessons": check()})
+```
+
+မျှော်လင့်ရမည့် output (key အစဉ်က runtime အလိုက် ကွဲနိုင်ပါတယ်):
+
+```text
+5
+{"version":"2.11.19","lessons":5}
+```
+
+ဒီ program က အလုပ်လုပ်ရင် `fn`, `let`, `return`, list, `len()`, `json()`
+အခြေခံတွေ အဆင်ပြေတယ်လို့ အကြမ်းဖျင်း သိနိုင်ပါတယ်။
+
+## အဖြစ်များသော အမှားများ
+
+- **changelog မဖတ်ဘဲ upgrade လုပ်ခြင်း** — ပြောင်းလဲမှုတွေကို ကြိုမသိနိုင်ပါ။
+- **certified ဆိုတာ အကုန် ပြီးပြီ ထင်ခြင်း** — B4 က scope-limited ဖြစ်ပါတယ်။
+- **Intel Mac အတွက် binary ရှာခြင်း** — macOS x64 မပါတာကို သတိထားပါ။
+- **backup မလုပ်ဘဲ upgrade လုပ်ခြင်း** — ပြဿနာ ဖြစ်ရင် ပြန်သွားဖို့ ခက်ပါတယ်။
+- **upgrade ပြီးရင် မစစ်ခြင်း** — ကိုယ့် program ကို ပြန် run ကြည့်ရပါမယ်။
+- **အရင် version အသေးစိတ်ကို မှန်းခြင်း** — release note အစစ်ကို ကြည့်ပါ။
+
+## လေ့ကျင့်ခန်း
+
+1. ကိုယ့်စက်မှာ သုံးနေတဲ့ Zap version ကို စစ်ပြီး မှတ်ထားပါ။
+2. အဆင့် ၄ က စစ်ဆေးမှု program ကို ကိုယ့်စက်မှာ run ကြည့်ပါ။
+3. v2.11.19 ရဲ့ ကန့်သတ်ချက် လေးခုကို ကိုယ့်စကားနဲ့ ရေးပါ။
+4. ကိုယ့် platform အတွက် binary ရလား စစ်ပါ။
+5. နောက် version ထွက်ရင် ဘာတွေ စစ်မလဲ စာရင်း ရေးထားပါ။
+
+## အကျဉ်းချုပ်
+
+- လက်ရှိ version က v2.11.19 ဖြစ်ပြီး B4 acceptance contract scope အတွင်း
+  certified ဖြစ်ပါတယ်။
+- shipped CLI က Rust reference ဖြစ်ပြီး `self_hosted=false` ပါ။
+- binary asset 18 ခု ရှိပြီး Linux x86_64, macOS ARM64, Windows x86_64
+  အတွက် ရပါတယ်။ macOS x64 မပါပါ။
+- stdlib, HTTP, SQLite, permissions တို့မှာ ကန့်သတ်ချက်တွေ ရှိဆဲဖြစ်လို့
+  changelog ကို သေချာ ဖတ်ပြီး project စီစဉ်ပါ။
+- ဒီသင်ခန်းစာနဲ့ Zap docs အခြေခံ လမ်းကြောင်း ပြီးဆုံးပါပြီ။
+
+## နောက်သင်ခန်းစာ
+
+အစမှ ပြန်စချင်ရင် ပထမသင်ခန်းစာကို ပြန်သွားနိုင်ပါတယ်။
+ဒါမှမဟုတ် ကိုယ့် project သေးသေးလေး တစ်ခု စရေးကြည့်ပါ — သင်ယူမှု အကောင်းဆုံးက လက်တွေ့ လုပ်ကြည့်တာပါ။
+
+[အစမှ ပြန်စရန်: 01. Install](01-install.md)
