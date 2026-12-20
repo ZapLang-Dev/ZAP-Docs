@@ -232,7 +232,7 @@ zap lint file.zp  report style problems</code></pre></div>
 <ol>
 <li>6. Open a <strong>new</strong> terminal and verify (section 1.4).</li>
 </ol>
-<div class="callout note"><div class="callout-title">Note</div><p><strong>Honest status:</strong> at the time of writing, the v2.11.19 release page exists and is marked Latest, but its native binary assets were still being populated and verified. If the asset for your platform is missing, do not download a binary from anywhere else — use route B, or check back later. Always verify a downloaded archive against the published SHA-256 checksum when one is provided.</p></div>
+<div class="callout note"><div class="callout-title">Note</div><p><strong>Honest status:</strong> v2.11.19 is marked Latest and its native binary assets are published (18 assets: Linux x86_64, Windows x86_64, and macOS ARM64 archives with SHA-256 checksums, signatures, and provenance; there is no macOS x64 archive — Intel Mac users should use route B). Clean-machine install verification is still pending, so verify your downloaded archive against the published SHA-256 checksum, and do not download a Zap binary from anywhere else.</p></div>
 <h2 id="1-3-route-b-build-from-source">1.3 Route B — build from source<a class="anchor" href="#1-3-route-b-build-from-source" aria-label="Link to section">#</a></h2>
 <p>You need a Rust toolchain (<code>rustc</code>/<code>cargo</code>) and Git.</p>
 <div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">git clone https://github.com/hidecard/zap.git
