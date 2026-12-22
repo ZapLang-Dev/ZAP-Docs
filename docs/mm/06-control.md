@@ -9,7 +9,7 @@ Control flow ဆိုတာ program က *ဆုံးဖြတ်* ပြီး
 
 Block header တိုင်း `:` နဲ့ ဆုံးပြီး body ကို အောက်မှာ indent လုပ်ရတယ်။
 
-```zap
+```zepa
 if condition:
     say "yes"
 else:
@@ -23,7 +23,7 @@ while condition:
 ```
 
 Condition ဆိုတာ `true` ဒါမှမဟုတ် `false` ဖြစ်တဲ့ expression ပါ၊ များသောအားဖြင့်
-`score >= 50`၊ `name == "zap"` လို နှိုင်းယှဉ်ချက်ပါ။ `and` (နှစ်ခုလုံး မှန်)၊
+`score >= 50`၊ `name == "zepa"` လို နှိုင်းယှဉ်ချက်ပါ။ `and` (နှစ်ခုလုံး မှန်)၊
 `or` (အနည်းဆုံး တစ်ခု မှန်)၊ `not` (ပြောင်းပြန်) နဲ့ ပေါင်းနိုင်တယ်။
 
 ## 6.2 if / else နဲ့ ရွေးချယ်ခြင်း
@@ -31,7 +31,7 @@ Condition ဆိုတာ `true` ဒါမှမဟုတ် `false` ဖြစ�
 Score သိမ်းပါ၊ စစ်ပါ၊ message နှစ်ခုထဲက တစ်ခု print ပါ။ `score` ပြောင်းပြီး
 ပြန် run ရင် နောက် branch ကို မြင်ရမယ်။
 
-```zap
+```zepa
 let score = 72
 
 if score >= 50:
@@ -49,7 +49,7 @@ pass
 ရလဒ် သုံးခုနဲ့အထက်ဆို `else` block ထဲမှာ `if` ထပ်ထည့်ပါ။ အတွင်း block ကို
 တစ်ဆင့် ထပ် indent လုပ်ပါ —
 
-```zap
+```zepa
 let score = 72
 
 if score >= 80:
@@ -72,7 +72,7 @@ pass
 
 Logic စကားလုံးတွေနဲ့ `if` တစ်ခုက နှစ်ခု တစ်ပြိုင်နက် စစ်နိုင်တယ် —
 
-```zap
+```zepa
 let age = 20
 let has_ticket = true
 
@@ -98,7 +98,7 @@ enter
 `for x in range(n):` က `x` ကို `0, 1, 2, ...` လို့ `n` မပါဘဲ ရေတွက်ပြီး
 ထပ်လုပ်တယ်။ ဒီဥပမာက 0 ကနေ 4 အထိ ပေါင်းတယ် —
 
-```zap
+```zepa
 let total = 0
 
 for i in range(5):
@@ -118,7 +118,7 @@ Output:
 
 `for` က list ကိုလည်း တိုက်ရိုက် လျှောက်ပြီး item တိုင်းကို အစဉ်လိုက် ပေးတယ် —
 
-```zap
+```zepa
 let names = ["aye", "bo", "chit"]
 
 for name in names:
@@ -138,7 +138,7 @@ CHIT
 ထပ်လုပ်ရမယ့် အကြိမ်ရေ ကြိုမသိရင် `while` သုံးပါ။ Condition ကို ထပ်လုပ်တိုင်း
 အရင် စစ်လို့ အတွင်းက တစ်ခုခုက နောက်ဆုံးမှာ false ဖြစ်အောင် လုပ်ရမယ် —
 
-```zap
+```zepa
 let count = 3
 
 while count > 0:
@@ -160,7 +160,7 @@ go
 Loop ထဲမှာ `continue` က နောက်တစ်ကြိမ်ကို ကျော်ပြီး `break` က loop ကနေ
 ချက်ချင်း ထွက်တယ်။ ဒါက list ရှာပြီး ပထမဆုံး ကိုက်တာမှာ ရပ်တယ် —
 
-```zap
+```zepa
 let scores = [40, 55, 90, 61]
 
 for score in scores:
@@ -188,7 +188,7 @@ loop ကို ရပ်တယ်။
 - **Indentation မှားခြင်း:** `if` နဲ့ တန်းတူ မျဉ်းက block အပြင်ဘက်မှာ
   ရှိပြီး အမြဲ run တယ်။
 - **`==` အစား `=`:** `=` က တန်ဖိုး သိမ်းတယ်၊ `==` က နှိုင်းယှဉ်တယ်။
-  `if name == "zap":` လို့ ရေးပါ။
+  `if name == "zepa":` လို့ ရေးပါ။
 - **အဆုံးမရှိ `while`:** အတွင်းက ဘာမှ condition ကို မပြောင်းရင် loop
   ဘယ်တော့မှ မဆုံးဘူး။
 - **တီထွင်ထားတဲ့ keyword:** အတည်ပြုထားတဲ့ syntax မှာ `elif`၊ `match`၊
@@ -226,7 +226,7 @@ Hint: `range(10)` ကို loop လုပ်ပြီး 1 ပေါင်း�
 
 [← Previous: 5. Types](05-types.md) · [Next: 7. Modules →](07-modules.md)
 
-> **Honesty note:** Zap v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference၊ typed IR က partial ဖြစ်နေဆဲ၊
 > shipped CLI က Rust reference (`self_hosted=false`) ပါ။ ဒီမှာ မပြထားတဲ့
 > syntax (ဥပမာ `elif`) က အတည်မပြုရသေးလို့ မသုံးခင် စစ်ပါ။

@@ -1,6 +1,6 @@
-# Zap Lessons (EN)
+# Zepa Lessons (EN)
 
-- [Install Zap](01-install.md)
+- [Install Zepa](01-install.md)
 - [Hello World](02-hello.md)
 - [Variables](03-variables.md)
 - [Functions](04-functions.md)

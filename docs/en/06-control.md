@@ -9,7 +9,7 @@ covers `if` / `else`, `and`, `or`, `not`, `for`, `while`, `break`, and
 
 Every block header ends with `:`; the body is indented under it.
 
-```zap
+```zepa
 if condition:
     say "yes"
 else:
@@ -23,7 +23,7 @@ while condition:
 ```
 
 A condition is `true` or `false`, usually a comparison such as
-`score >= 50` or `name == "zap"`. Combine conditions with `and` (both
+`score >= 50` or `name == "zepa"`. Combine conditions with `and` (both
 hold), `or` (at least one holds), and `not` (flip the value).
 
 ## 6.2 Choosing with if / else
@@ -31,7 +31,7 @@ hold), `or` (at least one holds), and `not` (flip the value).
 Store a score, test it, print one of two messages. Change `score` and run
 again to see the other branch.
 
-```zap
+```zepa
 let score = 72
 
 if score >= 50:
@@ -49,7 +49,7 @@ pass
 For three or more outcomes, nest an `if` inside the `else` block. Indent
 the inner block one more level:
 
-```zap
+```zepa
 let score = 72
 
 if score >= 80:
@@ -72,7 +72,7 @@ The first true condition wins; the rest are skipped. Do not assume an
 
 Logic words test two things at once:
 
-```zap
+```zepa
 let age = 20
 let has_ticket = true
 
@@ -98,7 +98,7 @@ The second `if` prints nothing, because `not has_ticket` is `false`.
 `for x in range(n):` repeats with `x` counting `0, 1, 2, ...` up to but not
 including `n`. This example adds the numbers 0 to 4:
 
-```zap
+```zepa
 let total = 0
 
 for i in range(5):
@@ -118,7 +118,7 @@ Output:
 
 `for` also walks a list, item by item:
 
-```zap
+```zepa
 let names = ["aye", "bo", "chit"]
 
 for name in names:
@@ -139,7 +139,7 @@ Use `while` when the repeat count is not known in advance. The condition
 is checked before every repeat, so something inside must eventually make
 it false:
 
-```zap
+```zepa
 let count = 3
 
 while count > 0:
@@ -161,7 +161,7 @@ go
 Inside any loop, `continue` skips to the next repeat, and `break` leaves
 the loop immediately. This searches a list and stops at the first match:
 
-```zap
+```zepa
 let scores = [40, 55, 90, 61]
 
 for score in scores:
@@ -188,7 +188,7 @@ Output:
 - **Wrong indentation:** a line flush with `if` is outside the block and
   always runs.
 - **`=` instead of `==`:** `=` stores a value; `==` compares. Write
-  `if name == "zap":`, never `if name = "zap":`.
+  `if name == "zepa":`, never `if name = "zepa":`.
 - **Infinite `while`:** if nothing inside changes the condition, the loop
   never ends. Check that each repeat moves toward making it false.
 - **Invented keywords:** no `elif`, `match`, or string interpolation in
@@ -224,7 +224,7 @@ Hint: loop over `range(10)` and add 1.
 
 [← Previous: 5. Types](05-types.md) · [Next: 7. Modules →](07-modules.md)
 
-> **Honesty note:** Zap v2.11.19 is B4 certified within its
+> **Honesty note:** Zepa v2.11.19 is B4 certified within its
 > acceptance-contract scope; the parser, type inference, and typed IR are
 > still partial, and the shipped CLI is the Rust reference
 > (`self_hosted=false`). Syntax not shown here (for example `elif`) is

@@ -36,10 +36,10 @@ Standard library ဆိုတာ language နဲ့အတူ ပါလာတဲ�
 `len()` က string ရဲ့ အလျား ဒါမှမဟုတ် list ထဲက item အရေအတွက်ကို ပြန်ပေးပါတယ်။
 အရင်ဆုံး list တစ်ခု ဆောက်ပြီး item ဘယ်နှခု ရှိလဲ စစ်ကြည့်ပါ။
 
-```zap
+```zepa
 let lessons = ["install", "hello", "functions", "stdlib"]
 say len(lessons)
-say len("zap")
+say len("zepa")
 ```
 
 မျှော်လင့်ရမည့် output:
@@ -57,7 +57,7 @@ list အလွတ် ဖြစ်နေလား စစ်ချင်ရင် 
 `starts_with()` က string တစ်ခုက သတ်မှတ်ထားတဲ့ အစပိုင်း စာသားနဲ့ စတင်လား ဆိုတာ စစ်ပေးပါတယ်။
 path, command, file name တွေ စစ်တဲ့နေရာမှာ အသုံးဝင်ပါတယ်။
 
-```zap
+```zepa
 fn check_path(path):
     if starts_with(path, "/docs/"):
         return "docs page"
@@ -83,20 +83,20 @@ other page
 backend နဲ့ AI agent အလုပ်တွေမှာ data ကို JSON text အဖြစ် ပြောင်းရတာ မကြာခဏ လိုပါတယ်။
 map တစ်ခု ဆောက်ပြီး `json()` နဲ့ ပြောင်းကြည့်ပါ။
 
-```zap
-let course = {"name": "Zap", "lesson": 14, "done": true}
+```zepa
+let course = {"name": "Zepa", "lesson": 14, "done": true}
 say json(course)
 ```
 
 မျှော်လင့်ရမည့် output (key အစဉ်က runtime အလိုက် ကွဲနိုင်ပါတယ်):
 
 ```text
-{"name":"Zap","lesson":14,"done":true}
+{"name":"Zepa","lesson":14,"done":true}
 ```
 
 list ထဲမှာ map တွေ ထည့်ထားတဲ့ ပုံစံကလည်း အတူတူပဲ အလုပ်လုပ်ပါတယ်။
 
-```zap
+```zepa
 let users = [{"name": "Aung"}, {"name": "May"}]
 say len(users)
 say json(users)
@@ -118,12 +118,12 @@ docs မှာ `upper`, `get`, `exists` တို့ကို ဖော်ပြ
 ဥပမာ `upper()` ရဲ့ ရည်ရွယ်ထားတဲ့ သုံးပုံက ဒီလိုပါ — ဒါပေမယ့် pending ဖြစ်နေလို့
 စမ်းသပ်ကြည့်ဖို့သာ သုံးပြီး အရေးကြီးတဲ့ code မှာ မှီခိုမထားပါနဲ့။
 
-```zap
+```zepa
 # pending: catalog မှာ အတည်မပြုရသေး
-say upper("zap")
+say upper("zepa")
 ```
 
-ရည်ရွယ်ထားတဲ့ output က `ZAP` ဖြစ်ပေမယ့် လက်ရှိ build မှာ error တက်နိုင်ပါတယ်။
+ရည်ရွယ်ထားတဲ့ output က `ZEPA` ဖြစ်ပေမယ့် လက်ရှိ build မှာ error တက်နိုင်ပါတယ်။
 error တက်ရင် အဲဒါ သင့်အမှား မဟုတ်ပါဘူး — catalog နဲ့ docs ကွာဟနေတဲ့ ကိစ္စ ဖြစ်ပါတယ်။
 
 > **မှတ်ချက်:** function အသစ် သုံးတိုင်း အရင် သေးသေးလေး စမ်းရေးပြီး run ကြည့်ပါ။

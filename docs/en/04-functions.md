@@ -1,6 +1,6 @@
 # 4. Functions
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
 > the Rust reference (`self_hosted=false`); parser/type/typed IR partial.
 
 Functions package a computation under a name so it can be reused, tested, and
@@ -9,7 +9,7 @@ parameters and return values, local scope, recursion, and closures.
 
 ## 4.1 Defining and calling
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -35,20 +35,20 @@ top to bottom should meet definitions first, then the program that uses them.
 
 ## 4.2 Parameters are local names
 
-```zap
+```zepa
 fn greet(name):
     let message = "Hello, " + name
     return message
 
 let name = "outside"
-say greet("Zap")
+say greet("Zepa")
 say name
 ```
 
 Output:
 
 ```text
-Hello, Zap
+Hello, Zepa
 outside
 ```
 
@@ -62,7 +62,7 @@ to exist.
 
 `return` can appear inside a branch to finish early:
 
-```zap
+```zepa
 fn grade(score):
     if score >= 80:
         return "distinction"
@@ -92,7 +92,7 @@ source of "why is this empty?" bugs — check for it first.
 
 The accumulate pattern from chapter 3 becomes reusable:
 
-```zap
+```zepa
 fn total(scores):
     let sum = 0
     for score in scores:
@@ -118,13 +118,13 @@ never runs. Always test the empty input — it is the case authors forget.
 
 Functions can also build new collections instead of mutating:
 
-```zap
+```zepa
 fn add_task(tasks, title):
     let next_id = len(tasks) + 1
     return tasks + [{"id": next_id, "title": title, "done": false}]
 
 let tasks = []
-tasks = add_task(tasks, "learn zap")
+tasks = add_task(tasks, "learn zepa")
 tasks = add_task(tasks, "build a sample")
 say json(tasks)
 ```
@@ -132,7 +132,7 @@ say json(tasks)
 Output:
 
 ```text
-[{"done": false, "id": 1, "title": "learn zap"}, {"done": false, "id": 2, "title": "build a sample"}]
+[{"done": false, "id": 1, "title": "learn zepa"}, {"done": false, "id": 2, "title": "build a sample"}]
 ```
 
 ## 4.5 Recursion
@@ -140,7 +140,7 @@ Output:
 A function may call itself. Two ingredients are mandatory: a *base case* that
 stops, and progress toward it on every call.
 
-```zap
+```zepa
 fn fib(n):
     if n < 2:
         return n
@@ -159,7 +159,7 @@ Output:
 
 And a countdown-style recursion:
 
-```zap
+```zepa
 fn sum_to(n):
     if n == 0:
         return 0
@@ -176,7 +176,7 @@ Output:
 
 Mutual recursion (two functions calling each other) also works:
 
-```zap
+```zepa
 fn is_even(n):
     if n == 0:
         return true
@@ -207,7 +207,7 @@ that happens, check the base case and the step first.
 
 A function defined inside another function captures the outer locals:
 
-```zap
+```zepa
 fn make_counter():
     let count = 0
     fn inc():
@@ -233,7 +233,7 @@ Each `make_counter()` call creates a fresh `count`, and the returned `inc`
 keeps it alive between calls. This is the closure pattern: state bundled with
 the only function allowed to touch it. A second counter is independent:
 
-```zap
+```zepa
 let a = make_counter()
 let b = make_counter()
 say a()
@@ -254,7 +254,7 @@ Output:
 `assert(condition, message)` stops the program with the message when the
 condition is false — a cheap way to pin expected behavior while developing:
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 

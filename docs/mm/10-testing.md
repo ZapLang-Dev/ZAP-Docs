@@ -1,17 +1,17 @@
 # 10. Testing (စမ်းသပ်ခြင်း)
 
 Testing ဆိုသည်မှာ ဘာဖြစ်သင့်သည်ကို code ဖြင့် ရေးထားပြီး၊ ပြင်ဆင်မှုတိုင်းနောက်
-ကွန်ပျူတာက ပြန်စစ်နိုင်အောင် လုပ်ခြင်းဖြစ်သည်။ Zap တွင် အခြေခံမှာ `assert`
-ဖြစ်ပြီး project အဆင့် command မှာ `zap test` ဖြစ်သည်။
+ကွန်ပျူတာက ပြန်စစ်နိုင်အောင် လုပ်ခြင်းဖြစ်သည်။ Zepa တွင် အခြေခံမှာ `assert`
+ဖြစ်ပြီး project အဆင့် command မှာ `zepa test` ဖြစ်သည်။
 
 ## 10.1 Syntax နှင့် commands
 
 | ပုံစံ | အဓိပ္ပာယ် |
 |---|---|
 | `assert(condition, "message")` | `condition` မှန်လျှင် ဆက်လုပ်၊ မှားလျှင် `message` ဖြင့် ရပ် |
-| `zap test` | project ၏ tests များ run ပါ |
-| `zap check` | မ run ဘဲ project ကို စစ်ပါ |
-| `zap run main.zp` | `main.zp` ကို တိုက်ရိုက် run ပါ |
+| `zepa test` | project ၏ tests များ run ပါ |
+| `zepa check` | မ run ဘဲ project ကို စစ်ပါ |
+| `zepa run main.zp` | `main.zp` ကို တိုက်ရိုက် run ပါ |
 
 Condition သည် boolean expression ဖြစ်ရမည်။ Message သည် test ကျရှုံးချိန်တွင်
 ဖတ်ရမည့် စာကြောင်းဖြစ်သောကြောင့် မျှော်လင့်ထားသည့်အဖြေကို ရေးပါ။
@@ -20,7 +20,7 @@ Condition သည် boolean expression ဖြစ်ရမည်။ Message သ�
 
 **အဆင့် 1 — function သေးသေးနှင့် assertion တစ်ခု ရေးပါ။**
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -31,7 +31,7 @@ say "add tests passed"
 **အဆင့် 2 — run ပါ။**
 
 ```bash
-zap run main.zp
+zepa run main.zp
 ```
 
 Output:
@@ -42,7 +42,7 @@ add tests passed
 
 **အဆင့် 3 — edge cases ထည့်ပါ။** သုည၊ အနှုတ်ကိန်းနှင့် boundary များကို စမ်းပါ။
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -53,7 +53,7 @@ assert(add(100, 23) == 123, "add(100, 23) must be 123")
 say "add tests passed"
 ```
 
-**အဆင့် 4 — project tests run ပါ။** `zap check` အရင်အောင်ပြီးမှ `zap test`
+**အဆင့် 4 — project tests run ပါ။** `zepa check` အရင်အောင်ပြီးမှ `zepa test`
 run ပါ။ ထိုသို့လုပ်လျှင် code ပျက်နေခြင်းနှင့် အဖြေမှားခြင်းကို ခွဲခြားနိုင်သည်။
 
 **အဆင့် 5 — တမင် ဖျက်ကြည့်ပါ။** `return a + b` ကို `return a - b` ပြောင်းပြီး
@@ -65,7 +65,7 @@ run ပါ။ ထိုသို့လုပ်လျှင် code ပျက်
 
 Assertion သည် မည်သည့် boolean claim အတွက်မဆို အသုံးပြုနိုင်သည်။
 
-```zap
+```zepa
 fn grade(score):
     if score >= 80:
         return "distinction"
@@ -103,14 +103,14 @@ Off-by-one အမှားများသည် ထိုနေရာတွင�
 2. Boundary နှစ်ခုပါသော `grade` ပုံစံ function ရေးပြီး boundary ပေါ်နှင့်
    အောက်တစ်ဆင့်ကို စမ်းပါ။
 3. Function တစ်ခုကို တမင်ဖျက်၊ failure message ကြည့်ပြီး ပြန်ပြင်ကာ
-   `zap test` ပြန်အောင်ကြောင်း အတည်ပြုပါ။
-4. Checklist: `zap check` သန့်ရှင်း၊ `zap test` အောင်၊ message တိုင်းတွင်
+   `zepa test` ပြန်အောင်ကြောင်း အတည်ပြုပါ။
+4. Checklist: `zepa check` သန့်ရှင်း၊ `zepa test` အောင်၊ message တိုင်းတွင်
    မျှော်လင့်ချက် ပါဝင်ရမည်။
 
 ## 10.6 အကျဉ်းချုပ်
 
 - `assert(condition, "message")` သည် claim မှားလျှင် program ကို ရပ်သည်။
-- `zap test` သည် project tests run သည်၊ `zap check` ကို အရင် run ပါ။
+- `zepa test` သည် project tests run သည်၊ `zepa check` ကို အရင် run ပါ။
 - Boundary နှစ်ဖက်စလုံး စမ်းပြီး test ကျရှုံးသည်ကို တစ်ခါ မြင်ဖူးအောင် လုပ်ပါ။
 - အောင်သော test သည် သင်ရေးထားသော case များကိုသာ သက်သေပြသည်။
 
@@ -118,10 +118,10 @@ Off-by-one အမှားများသည် ထိုနေရာတွင�
 
 ---
 
-> **ရိုးသားမှု footer — Zap v2.11.19.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.11.19.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
 > စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
-> `zap check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
+> `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 > shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။

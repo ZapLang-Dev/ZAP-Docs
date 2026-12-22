@@ -1,12 +1,12 @@
 # 16. Security — လုံခြုံစွာ Run ခြင်း
 
-Zap ကို AI agent တွေနဲ့ အလုပ်လုပ်ဖို့ ရည်ရွယ်ထားတဲ့အတွက် မသိတဲ့ code ကို
+Zepa ကို AI agent တွေနဲ့ အလုပ်လုပ်ဖို့ ရည်ရွယ်ထားတဲ့အတွက် မသိတဲ့ code ကို
 run ရတဲ့ အခြေအနေတွေ ရှိလာနိုင်ပါတယ်။ သူများရေးတဲ့ code၊ AI ထုတ်ပေးတဲ့ code
 ဒါမှမဟုတ် internet က ရတဲ့ code ကို run တဲ့အခါ ကိုယ့် file တွေ၊ network နဲ့
 system ကို ကာကွယ်ထားဖို့ လိုပါတယ်။ ဒီသင်ခန်းစာမှာ လက်ရှိ တကယ်ရှိတဲ့
 ကာကွယ်မှုနဲ့ အဆိုပြုထားဆဲ အရာတွေကို ခွဲခြားရှင်းပြပါမယ်။
 
-> **သတိ:** `ZAP_UNTRUSTED=1` restricted mode က တကယ် ရှိပါတယ်။ ဒါပေမယ့်
+> **သတိ:** `ZEPA_UNTRUSTED=1` restricted mode က တကယ် ရှိပါတယ်။ ဒါပေမယ့်
 > `[permissions]` manifest ကတော့ အဆိုပြုထားဆဲ (proposed) ဖြစ်ပြီး
 > enforce မလုပ်ရသေးပါ — manifest ရေးထားရုံနဲ့ ကာကွယ်ပြီးသား မဟုတ်ပါဘူး။
 
@@ -15,7 +15,7 @@ system ကို ကာကွယ်ထားဖို့ လိုပါတယ�
 ဒီသင်ခန်းစာ ပြီးရင် သင် အောက်ပါတို့ကို လုပ်နိုင်ရပါမယ်။
 
 - trusted နဲ့ untrusted code ကွာခြားချက်ကို ရှင်းပြနိုင်မယ်။
-- `ZAP_UNTRUSTED=1` ကို ဘယ်အချိန် သုံးရမလဲ ဆုံးဖြတ်နိုင်မယ်။
+- `ZEPA_UNTRUSTED=1` ကို ဘယ်အချိန် သုံးရမလဲ ဆုံးဖြတ်နိုင်မယ်။
 - `[permissions]` manifest က proposed သာ ဖြစ်ပြီး enforce မလုပ်ရသေးတာ သိမယ်။
 - input validation ကို ကိုယ့် code ထဲမှာ ရေးနိုင်မယ်။
 - secret တွေကို code ထဲ မထည့်ရတဲ့ အကြောင်းရင်းကို နားလည်မယ်။
@@ -47,12 +47,12 @@ system ကို ကာကွယ်ထားဖို့ လိုပါတယ�
 စည်းကမ်းက ရိုးရှင်းပါတယ် — မသေချာရင် untrusted လို့ သတ်မှတ်ပါ။
 ပိုကာကွယ်တာက ကာကွယ်မှု မလုံလောက်တာထက် အမြဲ ပိုကောင်းပါတယ်။
 
-## အဆင့် ၂ — `ZAP_UNTRUSTED=1` သုံးခြင်း
+## အဆင့် ၂ — `ZEPA_UNTRUSTED=1` သုံးခြင်း
 
 untrusted code ကို run ရမယ်ဆိုရင် environment variable သတ်မှတ်ပြီး run ပါ။
 
 ```bash
-ZAP_UNTRUSTED=1 zap run unknown.zp
+ZEPA_UNTRUSTED=1 zepa run unknown.zp
 ```
 
 ဒီ mode မှာ filesystem, environment, process နဲ့ network အသုံးပြုမှုကို
@@ -62,7 +62,7 @@ error နဲ့ ရပ်သွားပါလိမ့်မယ် — အဲ�
 ကိုယ့် code ကိုယ်တိုင် စမ်းတဲ့အခါမှာတော့ ပုံမှန်အတိုင်း run နိုင်ပါတယ်။
 
 ```bash
-zap run my_program.zp
+zepa run my_program.zp
 ```
 
 ဘယ် mode သုံးရမလဲ ဆိုတာ code ရဲ့ အရင်းအမြစ်ပေါ် မူတည်ပါတယ်။
@@ -83,7 +83,7 @@ network = false
 ဒါပေမယ့် အရေးကြီးတဲ့ အချက်က ဒီ manifest ကို လက်ရှိ version က
 enforce မလုပ်သေးပါဘူး။ ဆိုလိုတာက ဒီလို ရေးထားရုံနဲ့ code က
 file ရေးခွင့် ပိတ်ပြီးသား ဖြစ်မသွားပါဘူး။ ကာကွယ်မှု လိုရင်
-`ZAP_UNTRUSTED=1` ကိုသာ အားကိုးရပါမယ်။
+`ZEPA_UNTRUSTED=1` ကိုသာ အားကိုးရပါမယ်။
 
 > **မှတ်ချက်:** proposed feature ကို ရပြီးသားလို့ ထင်ပြီး အားကိုးတာက
 > security အမှားတွေထဲမှာ အန္တရာယ် အကြီးဆုံးထဲက တစ်ခုပါ။
@@ -95,7 +95,7 @@ runtime ကာကွယ်မှုအပြင် ကိုယ့် code ထ�
 ဥပမာ path တစ်ခုက ခွင့်ပြုထားတဲ့ folder ထဲကပဲ ဖြစ်ရမယ်ဆိုရင်
 `starts_with()` နဲ့ စစ်နိုင်ပါတယ်။
 
-```zap
+```zepa
 fn is_safe_path(path):
     if starts_with(path, "/docs/"):
         return true
@@ -115,7 +115,7 @@ false
 
 name တစ်ခု အလွတ် မဖြစ်ဖို့နဲ့ အလျား မရှည်လွန်းဖို့လည်း စစ်နိုင်ပါတယ်။
 
-```zap
+```zepa
 fn check_name(name):
     if len(name) == 0:
         return "empty name"
@@ -138,7 +138,7 @@ validation ကို စောစော လုပ်တာက နောက်ပ
 
 ## အဖြစ်များသော အမှားများ
 
-- **AI code ကို မဖတ်ဘဲ run ခြင်း** — အရင် ဖတ်ပါ၊ မသေချာရင် `ZAP_UNTRUSTED=1` သုံးပါ။
+- **AI code ကို မဖတ်ဘဲ run ခြင်း** — အရင် ဖတ်ပါ၊ မသေချာရင် `ZEPA_UNTRUSTED=1` သုံးပါ။
 - **`[permissions]` ရေးထားရင် လုံခြုံပြီ ထင်ခြင်း** — proposed သာ ဖြစ်ပြီး
   enforce မလုပ်ရသေးပါ။
 - **secret ကို code ထဲ တိုက်ရိုက် ရေးခြင်း** — code မျှဝေမိရင် secret ပါ ပါသွားပါမယ်။
@@ -150,13 +150,13 @@ validation ကို စောစော လုပ်တာက နောက်ပ
 
 1. path က `"/images/"` နဲ့ စမှသာ `true` ပြန်ပေးတဲ့ function ရေးပါ။
 2. name အလျား 20 ထက် ရှည်ရင် `"too long"` ပြန်ပေးတဲ့ စစ်ဆေးမှု ထည့်ပါ။
-3. ကိုယ့်စက်မှာ `ZAP_UNTRUSTED=1` နဲ့ သေးငယ်တဲ့ program တစ်ခု run ကြည့်ပါ။
+3. ကိုယ့်စက်မှာ `ZEPA_UNTRUSTED=1` နဲ့ သေးငယ်တဲ့ program တစ်ခု run ကြည့်ပါ။
 4. `[permissions]` manifest က ဘာလို့ အားမကိုးရသေးလဲ ကိုယ့်စကားနဲ့ ရေးပါ။
 5. secret တွေကို code ထဲ မထည့်ဘဲ ဘယ်လို သိမ်းသင့်လဲ စဉ်းစားရေးပါ။
 
 ## အကျဉ်းချုပ်
 
-- မသိတဲ့ code ကို untrusted လို့ သတ်မှတ်ပြီး `ZAP_UNTRUSTED=1` နဲ့ run ပါ။
+- မသိတဲ့ code ကို untrusted လို့ သတ်မှတ်ပြီး `ZEPA_UNTRUSTED=1` နဲ့ run ပါ။
 - `[permissions]` manifest က proposed သာ ဖြစ်ပြီး enforce မလုပ်ရသေးပါ။
 - ကိုယ့် code ထဲမှာလည်း `starts_with()` နဲ့ `len()` သုံးပြီး input စစ်ပါ။
 - secret ကို code ထဲ ဘယ်တော့မှ တိုက်ရိုက် မရေးပါနဲ့။

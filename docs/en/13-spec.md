@@ -1,6 +1,6 @@
 # 13. Specification and Status
 
-This final lesson teaches you to *judge claims about* Zap — including
+This final lesson teaches you to *judge claims about* Zepa — including
 ours. A specification says what the language promises; evidence shows how
 much is currently proven, versus planned, partial, or merely prepared.
 
@@ -16,8 +16,8 @@ much is currently proven, versus planned, partial, or merely prepared.
 | VM | The virtual machine that executes lowered programs |
 | Builtins | Functions/statements provided by the language itself |
 | Lowering | Translating the checked program to VM form |
-| Seed evidence | Genuine Zap-produced seed results used as proof |
-| `self_hosted=false` | Zap does not yet build itself; the shipped CLI is the Rust reference |
+| Seed evidence | Genuine Zepa-produced seed results used as proof |
+| `self_hosted=false` | Zepa does not yet build itself; the shipped CLI is the Rust reference |
 
 ## 13.2 What is proven in v2.11.19
 
@@ -28,7 +28,7 @@ much is currently proven, versus planned, partial, or merely prepared.
 - **Builtins 31/31.** All 31 measured builtins behaved as specified.
 - **Lowering 1,263.** The lowering gate covers 1,263 fixtures/cases.
 - **Genuine seed evidence on Linux, Windows, and macOS** — produced by
-  Zap itself, not relabelled reference output.
+  Zepa itself, not relabelled reference output.
 
 The surface taught in lessons 1–12 is the surface that was measured.
 
@@ -38,35 +38,35 @@ The surface taught in lessons 1–12 is the surface that was measured.
 - **Parser, type checking, and typed IR are partial.** Some valid-looking
   programs may be rejected. Annotate boundaries and simplify shapes that
   hit limits (lesson 5).
-- **The shipped CLI is the Rust reference** (`self_hosted=false`). Zap
+- **The shipped CLI is the Rust reference** (`self_hosted=false`). Zepa
   building itself is a goal, not a current fact.
 - **Native binary release assets are pending verification.** If a prebuilt
   asset is unavailable or unverified for your platform, build from source.
-- **`zap check --json` schema v1 is prepared**, not claimed as a shipped,
+- **`zepa check --json` schema v1 is prepared**, not claimed as a shipped,
   stable interface. Tooling should not depend on its exact shape yet.
 - **Package and CLI gaps remain** (lessons 11–12): greedy resolver without
-  backtracking, the `ZAP_OFFLINE=0` bug, validation-only `zap build` with
-  no artifact, missing `zap remove`/`zap clean`, and `zap init` naming new
-  projects `hello-zap`.
+  backtracking, the `ZEPA_OFFLINE=0` bug, validation-only `zepa build` with
+  no artifact, missing `zepa remove`/`zepa clean`, and `zepa init` naming new
+  projects `hello-zepa`.
 
 ## 13.4 Step by step: checking a claim yourself
 
 **Step 1 — version first.**
 
 ```bash
-zap version
+zepa version
 ```
 
 
 **Step 2 — environment.**
 
 ```bash
-zap doctor
+zepa doctor
 ```
 
 **Step 3 — a small end-to-end proof.** Create `main.zp`:
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -77,9 +77,9 @@ say "spec smoke test passed"
 **Step 4 — check, test, run.**
 
 ```bash
-zap check
-zap test
-zap run main.zp
+zepa check
+zepa test
+zepa run main.zp
 ```
 
 Expected final output:
@@ -95,7 +95,7 @@ than any badge.
 
 - **Reading "B4 certified" as "finished":** it certifies the
   acceptance-contract scope. Partial areas above remain partial.
-- **Calling Zap self-hosted:** `self_hosted=false`; the shipped CLI is the
+- **Calling Zepa self-hosted:** `self_hosted=false`; the shipped CLI is the
   Rust reference.
 - **Assuming a native asset exists for your platform:** assets are pending
   verification — build from source when needed.
@@ -106,10 +106,10 @@ than any badge.
 
 ## 13.6 Exercise / checklist
 
-1. Run `zap version` and `zap doctor`; record both.
+1. Run `zepa version` and `zepa doctor`; record both.
 2. Run the smoke test above; then break the assertion on purpose and watch
    it fail, proving the check is real.
-3. Write three sentences about Zap for a friend: one proven strength with
+3. Write three sentences about Zepa for a friend: one proven strength with
    its scope, one partial area, one pending item. If a sentence has no
    scope, rewrite it.
 4. Checklist before adopting a feature: Is it in the taught surface? Is it
@@ -129,10 +129,10 @@ than any badge.
 
 ---
 
-> **Honesty footer — Zap v2.11.19.** B4 certified within its
+> **Honesty footer — Zepa v2.11.19.** B4 certified within its
 > acceptance-contract scope only; parser, type checking, and typed IR are
 > still partial. The shipped CLI is the Rust reference implementation
 > (`self_hosted=false`), and native binary release assets are pending
 > verification — build from source if an asset is unavailable. A
-> `zap check --json` schema v1 is prepared; do not treat it as a shipped,
+> `zepa check --json` schema v1 is prepared; do not treat it as a shipped,
 > stable interface yet.

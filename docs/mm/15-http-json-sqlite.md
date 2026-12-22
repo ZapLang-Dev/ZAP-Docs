@@ -1,7 +1,7 @@
 # 15. HTTP, JSON နှင့် SQLite
 
 Backend application တစ်ခုမှာ အဓိက အလုပ် သုံးခု ရှိပါတယ် — request လက်ခံတာ၊
-data ကို JSON အဖြစ် ပြန်ပေးတာနဲ့ database မှာ သိမ်းတာပါ။ ဒီသင်ခန်းစာမှာ Zap ရဲ့
+data ကို JSON အဖြစ် ပြန်ပေးတာနဲ့ database မှာ သိမ်းတာပါ။ ဒီသင်ခန်းစာမှာ Zepa ရဲ့
 HTTP, JSON, SQLite လမ်းကြောင်းကို ရှင်းပြပါမယ်။ ဒါပေမယ့် အစမှာတင် ရိုးသားစွာ
 ပြောထားရမှာက လက်ရှိ အခြေအနေက contract အဆင့်မှာ ရှိသေးတယ် ဆိုတာပါ။
 
@@ -18,7 +18,7 @@ HTTP, JSON, SQLite လမ်းကြောင်းကို ရှင်းပ
 - router contract နဲ့ host adapter ကွာခြားချက်ကို နားလည်မယ်။
 - map ကို `json()` နဲ့ response body အဖြစ် ပြောင်းနိုင်မယ်။
 - parameterized query ဘာလို့ လိုအပ်လဲ ဆိုတာ ရှင်းပြနိုင်မယ်။
-- လက်ရှိ Zap မှာ ဘာရပြီ၊ ဘာမရသေးဘူး ဆိုတာ ခွဲခြားနိုင်မယ်။
+- လက်ရှိ Zepa မှာ ဘာရပြီ၊ ဘာမရသေးဘူး ဆိုတာ ခွဲခြားနိုင်မယ်။
 
 ## အဓိက အသုံးအနှုန်းများ
 
@@ -35,10 +35,10 @@ HTTP, JSON, SQLite လမ်းကြောင်းကို ရှင်းပ
 
 ## အဆင့် ၁ — request ကို data အဖြစ် မြင်ခြင်း
 
-HTTP request တစ်ခုကို Zap မှာ map တစ်ခုအဖြစ် စဉ်းစားလို့ ရပါတယ်။
+HTTP request တစ်ခုကို Zepa မှာ map တစ်ခုအဖြစ် စဉ်းစားလို့ ရပါတယ်။
 method က ဘာလုပ်ချင်တာလဲ၊ path က ဘယ်နေရာကိုလဲ ဆိုတာ ပြောပြပါတယ်။
 
-```zap
+```zepa
 let request = {"method": "GET", "path": "/lessons"}
 say json(request)
 ```
@@ -57,7 +57,7 @@ say json(request)
 handler ဆိုတာ request တစ်ခု လက်ခံပြီး response တစ်ခု ပြန်ပေးတဲ့ function ပါ။
 အောက်က ဥပမာမှာ path ကို စစ်ပြီး သင့်တော်တဲ့ response ပြန်ပေးထားပါတယ်။
 
-```zap
+```zepa
 fn handle(path):
     if path == "/lessons":
         return {"status": 200, "body": "lesson list"}
@@ -85,7 +85,7 @@ API response body က ပုံမှန်အားဖြင့် JSON ဖြ�
 ဆောက်ပြီး `json()` နဲ့ ပြောင်းတာက အမှားအနည်းဆုံး နည်းလမ်းပါ။
 string ကို လက်နဲ့ ဆက်ရေးရင် quote နဲ့ comma အမှားတွေ ဖြစ်လွယ်ပါတယ်။
 
-```zap
+```zepa
 fn lesson_response():
     let lessons = [{"id": 1, "title": "Install"}, {"id": 2, "title": "Hello"}]
     return {"status": 200, "count": len(lessons), "lessons": lessons}
@@ -113,7 +113,7 @@ parameterized query မှာ SQL ပုံစံနဲ့ တန်ဖိုး
 | string ဆက်ခြင်း | SQL စာသားထဲ တန်ဖိုး တိုက်ရိုက် ထည့်ခြင်း | အန္တရာယ် ရှိတယ် |
 | parameterized | placeholder ထားပြီး တန်ဖိုး သီးခြား ပေးခြင်း | လုံခြုံတယ် |
 
-Zap မှာ SQLite ကို parameterized query နဲ့သာ သုံးဖို့ သတ်မှတ်ထားပါတယ်။
+Zepa မှာ SQLite ကို parameterized query နဲ့သာ သုံးဖို့ သတ်မှတ်ထားပါတယ်။
 ဒါပေမယ့် SQL execution ကို အပြည့်အဝ သက်သေမပြရသေးလို့ database အလုပ်
 အပြည့်အစုံ လုပ်နိုင်ပြီလို့ မဆိုနိုင်သေးပါ။ ဒီသင်ခန်းစာမှာ database API ကို
 တီထွင်ပြီး မပြထားပါဘူး — မရှိသေးတဲ့ API ကို ရှိသလို ပြတာက မှားပါတယ်။
@@ -121,7 +121,7 @@ Zap မှာ SQLite ကို parameterized query နဲ့သာ သုံး�
 အဲဒီအစား query အတွက် လိုတဲ့ တန်ဖိုးတွေကို map အဖြစ် စုစည်းတဲ့ အလေ့အကျင့်ကို
 အရင် လေ့ကျင့်ထားနိုင်ပါတယ်။
 
-```zap
+```zepa
 let params = {"lesson_id": 14, "language": "mm"}
 say json(params)
 say starts_with("/lessons/14", "/lessons/")

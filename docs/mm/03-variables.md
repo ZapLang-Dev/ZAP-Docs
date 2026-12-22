@@ -1,6 +1,6 @@
 # 3. Variables and Values
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ parser/type/typed IR partial။
 
 Program တွေက *value* တွေနဲ့ တွက်ပြီး *name* တွေအောက်မှာ မှတ်တယ်။
@@ -9,8 +9,8 @@ list/map၊ name ဘယ်မှာ မြင်ရလဲ ဆုံးဖြတ�
 
 ## 3.1 `let` နဲ့ နာမည် ချည်ခြင်း
 
-```zap
-let name = "Zap"
+```zepa
+let name = "Zepa"
 let count = 1
 say name
 say count
@@ -19,7 +19,7 @@ say count
 Output —
 
 ```text
-Zap
+Zepa
 1
 ```
 
@@ -37,7 +37,7 @@ Zap
 
 ချည်ပြီးသား နာမည်ကို plain `=` နဲ့ value အသစ် ပေးနိုင်တယ် —
 
-```zap
+```zepa
 let count = 1
 count = count + 1
 count = count + 1
@@ -54,15 +54,15 @@ Output —
 ရလဒ်ကို `count` အောက် ပြန်သိမ်း။ Equation မဟုတ် update ပါ။
 
 မချည်ထားတဲ့ နာမည်ကို reassign လုပ်လို့ မရဘူး၊ `let` မတိုင်ခင် နာမည်
-သုံးလို့ မရဘူး။ နှစ်ခုလုံး location ပါတဲ့ error ပါ — Zap က variable ကို
+သုံးလို့ မရဘူး။ နှစ်ခုလုံး location ပါတဲ့ error ပါ — Zepa က variable ကို
 တိတ်တိတ် မဖန်တီးဘူး။
 
 ## 3.3 Core value kind တွေ
 
-```zap
+```zepa
 let whole = 42              # number (integer-valued)
 let price = 9.5             # number (fractional)
-let title = "Zap"           # text
+let title = "Zepa"           # text
 let ready = true            # bool: true or false
 let nothing = none          # none: the absence of a value
 let scores = [10, 20, 30]   # list
@@ -81,8 +81,8 @@ let user = {"name": "Aye", "age": 30}   # map
 - **list** — ordered၊ index `0` က စ — `scores[0]` က `10`၊ `len(scores)` က `3`။
 - **map** — key/value၊ key နဲ့ ဖတ် — `user["name"]` က `"Aye"`။
 
-```zap
-let title = "Zap"
+```zepa
+let title = "Zepa"
 say len(title)
 say starts_with(title, "Z")
 say upper(title)
@@ -97,7 +97,7 @@ Output —
 ```text
 3
 true
-ZAP
+ZEPA
 40
 3
 ```
@@ -107,9 +107,9 @@ ZAP
 List က concatenation နဲ့ ကြီးတယ် — old list ထိန်းချင်ရင် in-place mutate
 မလုပ်ဘဲ list အသစ် ဆောက်ပါ —
 
-```zap
+```zepa
 let tasks = []
-tasks = tasks + ["learn zap"]
+tasks = tasks + ["learn zepa"]
 tasks = tasks + ["build a sample"]
 say len(tasks)
 say tasks[1]
@@ -124,14 +124,14 @@ build a sample
 
 အဆုံးကျော် index က `none` မဟုတ် error ပါ —
 
-```zap
+```zepa
 let xs = [1, 2]
 say xs[5]    # error: index out of range
 ```
 
 Size ကြိုမသိရင် `len` နဲ့ guard လုပ်ပါ —
 
-```zap
+```zepa
 let xs = [1, 2]
 let i = 5
 if i < len(xs):
@@ -144,7 +144,7 @@ Nested list ပုံမှန်အတိုင်း — `grid[1][0]` က list
 
 ## 3.5 Map တွေနဲ့ အလုပ်လုပ်ခြင်း
 
-```zap
+```zepa
 let user = {"name": "Aye", "age": 30}
 say user["name"]
 say user["age"] + 1
@@ -165,9 +165,9 @@ Aye
   ရှိအောင် data design လုပ်ပါ (empty ဆို `none` နဲ့)။
 - Map က record/JSON object ကိုယ်စားပြုတယ်၊ map list က tabular data ပုံစံပါ —
 
-```zap
+```zepa
 let tasks = [
-    {"id": 1, "title": "learn zap", "done": true},
+    {"id": 1, "title": "learn zepa", "done": true},
     {"id": 2, "title": "build a sample", "done": false}
 ]
 say tasks[0]["title"]
@@ -178,7 +178,7 @@ say tasks[1]["done"]
 
 Block/function ထဲ ချည်ထားတဲ့ နာမည်က အဲ့ထဲမှာပဲ local ဖြစ်တယ် —
 
-```zap
+```zepa
 let total = 10
 if total > 5:
     let label = "big"
@@ -194,7 +194,7 @@ scope ထဲမှာ ချည်ပါ။
 
 ## 3.7 Worked example — score summary
 
-```zap
+```zepa
 let scores = [10, 20, 30, 40]
 let total = 0
 for score in scores:

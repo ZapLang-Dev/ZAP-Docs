@@ -2,10 +2,10 @@
 
 A changelog is a project's memory. It records what shipped, what was proven, what changed under
 the reader's feet, and what was deliberately deferred. This final lesson teaches you to read
-Zap's changelog critically, using v2.11.19 as the worked example, so release announcements
+Zepa's changelog critically, using v2.11.19 as the worked example, so release announcements
 never mislead you.
 
-> **Honesty note.** Zap v2.11.19 is B4 acceptance-contract certified, scope-limited to the
+> **Honesty note.** Zepa v2.11.19 is B4 acceptance-contract certified, scope-limited to the
 > tested contract. The shipped CLI is the Rust reference implementation (`self_hosted=false`),
 > and the parser, type inference, and typed IR are partial. A good changelog says these things
 > out loud. This one does.
@@ -34,7 +34,7 @@ By the end of this lesson you will be able to:
 
 ## Step 1: The Release at a Glance
 
-**Zap v2.11.19**, released across **2026-12-19 and 2026-12-20**, is the B4 acceptance-contract
+**Zepa v2.11.19**, released across **2026-12-19 and 2026-12-20**, is the B4 acceptance-contract
 certified release. Certified here means the acceptance contract was tested and passed; the
 certification is scope-limited to that contract, not a blanket promise about every imaginable
 use.
@@ -84,17 +84,17 @@ An honest changelog lists its deferrals next to its victories. For v2.11.19, the
 includes:
 
 - **Self-hosting.** The shipped CLI remains the Rust reference implementation,
-  `self_hosted=false`. Zap building itself entirely is a future stage, not this release.
+  `self_hosted=false`. Zepa building itself entirely is a future stage, not this release.
 - **Compiler maturity.** Parser, type inference, and typed IR remain partial; deepening them
   comes before feature sprawl.
 - **Real sockets and a web framework.** HTTP remains a router contract plus a host adapter,
-  with no real socket in Zap yet.
-- **Proven Zap-side SQL execution.** SQLite work is parameterized only, and execution from Zap
+  with no real socket in Zepa yet.
+- **Proven Zepa-side SQL execution.** SQLite work is parameterized only, and execution from Zepa
   is not proven.
 - **Stdlib catalog finalisation.** The catalog records 68 entries against the docs index's 71,
   with `upper`, `get`, and `exists` pending an owner decision.
 - **Permissions enforcement.** The `[permissions]` manifest is proposed and prepared, not yet
-  enforced; restricted mode via `ZAP_UNTRUSTED=1` is the existing protection.
+  enforced; restricted mode via `ZEPA_UNTRUSTED=1` is the existing protection.
 - **An Intel Mac build.** No macOS x64 archive was published.
 
 Deferred does not mean abandoned. It means: not in this release, not claimed by this release,
@@ -111,7 +111,7 @@ verification "just to see".
 Then confirm the program itself with a tiny traced example. This uses only known syntax, and
 you can predict every line:
 
-```zap
+```zepa
 let areas = ["vm", "builtins", "lowering"]
 for area in areas:
     say(upper(area))
@@ -127,7 +127,7 @@ LOWERING
 3
 ```
 
-If your installed Zap prints exactly that, your download, your platform choice, and your
+If your installed Zepa prints exactly that, your download, your platform choice, and your
 understanding all agree — a small end-to-end check in the spirit of the release's own evidence.
 
 ## Step 6: How to Read the Next Release
@@ -162,7 +162,7 @@ four, as v2.11.19 does, deserves your attention even when its answers include "n
 
 ## Summary
 
-Zap v2.11.19 (2026-12-19/20) is B4 acceptance-contract certified within a limited scope, with
+Zepa v2.11.19 (2026-12-19/20) is B4 acceptance-contract certified within a limited scope, with
 VM 66/66, builtins 31/31, 1,263 lowering fixtures, genuine seed evidence on Linux, Windows, and
 macOS, and 18 published native assets for Linux x86_64, macOS ARM64, and Windows x86_64 — no
 macOS x64 archive. Its tag retarget (`04da918` to `0b07cce` to `5420fce`, docs and test-scripts

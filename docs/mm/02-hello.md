@@ -1,36 +1,36 @@
-# 2. Hello, Zap
+# 2. Hello, Zepa
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ parser/type/typed IR partial။
 
 ဒီအခန်းမှာ ပထမ program တွေ ရေးမယ်၊ run မယ်၊ ဖျက်မယ်၊ ပြင်မယ်။
-Zap file တိုင်းကို အုပ်ချုပ်တဲ့ စည်းမျဉ်းအသေးတွေ — statement, indentation,
+Zepa file တိုင်းကို အုပ်ချုပ်တဲ့ စည်းမျဉ်းအသေးတွေ — statement, indentation,
 comment, printing — သင်မယ်။
 
 ## 2.1 အသေးဆုံး program
 
 `main.zp` ဖန်တီးပါ —
 
-```zap
-say "Hello, Zap!"
+```zepa
+say "Hello, Zepa!"
 ```
 
 Run ပါ —
 
 ```bash
-zap run main.zp
+zepa run main.zp
 ```
 
 Output —
 
 ```text
-Hello, Zap!
+Hello, Zepa!
 ```
 
 Line by line —
 
 - `say` က value ကို newline နဲ့ print တဲ့ built-in statement။
-- `"Hello, Zap!"` က *text* (string) literal — double quote ကြားက စာလုံးတွေ။
+- `"Hello, Zepa!"` က *text* (string) literal — double quote ကြားက စာလုံးတွေ။
 - Semicolon မရှိ၊ `main` function wrapper မရှိ။ Top-level statement တွေက
   အပေါ်ကနေ အောက် အစဉ်လိုက် run တယ်။
 
@@ -38,12 +38,12 @@ Line by line —
 
 `say` က text တင် မဟုတ်ဘဲ value အကုန် လက်ခံတယ် —
 
-```zap
+```zepa
 say 42
 say 2 + 3 * 4
 say true
 say [1, 2, 3]
-say {"name": "Zap", "version": "2.11.19"}
+say {"name": "Zepa", "version": "2.11.19"}
 ```
 
 Output —
@@ -53,7 +53,7 @@ Output —
 14
 true
 [1, 2, 3]
-{"name": "Zap", "version": "2.11.19"}
+{"name": "Zepa", "version": "2.11.19"}
 ```
 
 သတိထားစရာ —
@@ -68,12 +68,12 @@ true
 
 ## 2.3 Statement အများကြီးနဲ့ comment
 
-```zap
+```zepa
 # A greeting program.
 # Lines starting with # are comments and are ignored.
 
 say "Hello,"
-say "Zap!"
+say "Zepa!"
 say 1 + 1
 ```
 
@@ -81,7 +81,7 @@ Output —
 
 ```text
 Hello,
-Zap!
+Zepa!
 2
 ```
 
@@ -92,10 +92,10 @@ Zap!
 
 ## 2.4 Indentation က structure
 
-Zap က indentation (Python လို) နဲ့ statement အုပ်စုခွဲတယ်။ `:` နဲ့ ဆုံးတဲ့
+Zepa က indentation (Python လို) နဲ့ statement အုပ်စုခွဲတယ်။ `:` နဲ့ ဆုံးတဲ့
 ကြောင်းက block ဖွင့်တယ်၊ နောက်ကြောင်းတွေ consistent indent နဲ့ အဲ့ထဲ ပါတယ် —
 
-```zap
+```zepa
 let hour = 9
 if hour < 12:
     say "Good morning"
@@ -119,17 +119,17 @@ Good morning
 
 ## 2.5 Run မလုပ်ဘဲ စစ်ခြင်း
 
-`zap check` က project (manifest + source) ကို validate လုပ်ပြီး program
+`zepa check` က project (manifest + source) ကို validate လုပ်ပြီး program
 execute မလုပ်ဘဲ ပြဿနာ ပြောတယ် —
 
 ```bash
-zap check
+zepa check
 ```
 
 Tool/script အတွက် machine-readable ပုံစံ ရှိတယ်။ Project folder ထဲမှာ —
 
 ```bash
-zap check --json
+zepa check --json
 ```
 
 Success သို့မဟုတ် diagnostic (code, kind, severity, file, line, column,
@@ -145,7 +145,7 @@ Language သင်တာက error တွေကို program သေးတုန�
 
 **Quote ပျောက်နေတာ —**
 
-```zap
+```zepa
 say "Hello
 ```
 
@@ -154,21 +154,21 @@ Lexer က text literal အဆုံးကို မတွေ့လို့ line
 
 **Unknown name —**
 
-```zap
+```zepa
 say greeting
 ```
 
 `greeting` ကို `let` နဲ့ မချည်ထားလို့ error ပါ၊ empty print မဟုတ်ဘူး။
-Zap က မသတ်မှတ်ထားတဲ့ နာမည်အတွက် value မထွင်ဘူး။ ပြင်နည်း —
+Zepa က မသတ်မှတ်ထားတဲ့ နာမည်အတွက် value မထွင်ဘူး။ ပြင်နည်း —
 
-```zap
+```zepa
 let greeting = "Hello"
 say greeting
 ```
 
 **Indentation မှားတာ —**
 
-```zap
+```zepa
 if true:
 say "inside?"
 ```
@@ -182,7 +182,7 @@ Error ပေါ်ရင် ဒီအစဉ်နဲ့ ဖတ်ပါ — *whe
 
 ## 2.7 နည်းနည်း ပိုကြီးတဲ့ hello
 
-```zap
+```zepa
 let name = "Smith"
 let lessons_done = 3
 let lessons_total = 5
@@ -206,8 +206,8 @@ Hello, Smith
 
 ## 2.8 Pitfall တွေ
 
-- **Folder print ခြင်း —** `zap run .` fail တယ်၊ file ပေးပါ `zap run main.zp`။
-- **Smart quote —** word processor က `"` ကို curly quote ပြောင်းတယ်၊ Zap က
+- **Folder print ခြင်း —** `zepa run .` fail တယ်၊ file ပေးပါ `zepa run main.zp`။
+- **Smart quote —** word processor က `"` ကို curly quote ပြောင်းတယ်၊ Zepa က
   reject လုပ်တယ်။ Plain-text editor မှာ code ရေးပါ။
 - **Tab —** tab/space ရောထားတဲ့ file က မြင်ရတာနဲ့ parse ကွဲနိုင်တယ်။
   Editor ကို space ၄ ခု ထည့်အောင် သတ်မှတ်ပါ။
@@ -227,6 +227,6 @@ Hello, Smith
 - Top-level statement အစဉ်လိုက် run တယ်၊ `say` က value + newline print တယ်။
 - `#` comment, blank line, space-၄ indentation က file ကို structure ပေးတယ်။
 - List `[]`၊ map `{}` quoted key၊ map output sorted။
-- `zap check` က run မလုပ်ဘဲ validate လုပ်တယ်၊ `--json` က tool အတွက်။
+- `zepa check` က run မလုပ်ဘဲ validate လုပ်တယ်၊ `--json` က tool အတွက်။
 
 နောက် — [3. Variables and values](03-variables.md)။

@@ -1,36 +1,36 @@
-# 2. Hello, Zap
+# 2. Hello, Zepa
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
 > the Rust reference (`self_hosted=false`); parser/type/typed IR partial.
 
 In this chapter you will write, run, break, and fix your first programs, and
-learn the small set of rules that govern every Zap file: statements,
+learn the small set of rules that govern every Zepa file: statements,
 indentation, comments, and printing.
 
 ## 2.1 The smallest program
 
 Create `main.zp`:
 
-```zap
-say "Hello, Zap!"
+```zepa
+say "Hello, Zepa!"
 ```
 
 Run it:
 
 ```bash
-zap run main.zp
+zepa run main.zp
 ```
 
 Output:
 
 ```text
-Hello, Zap!
+Hello, Zepa!
 ```
 
 Line by line:
 
 - `say` is a built-in statement that prints a value and a newline.
-- `"Hello, Zap!"` is a *text* (string) literal — characters between double
+- `"Hello, Zepa!"` is a *text* (string) literal — characters between double
   quotes.
 - There is no semicolon and no `main` function wrapper. Top-level statements
   run in order, top to bottom.
@@ -39,12 +39,12 @@ Line by line:
 
 `say` accepts any value, not only text:
 
-```zap
+```zepa
 say 42
 say 2 + 3 * 4
 say true
 say [1, 2, 3]
-say {"name": "Zap", "version": "2.11.19"}
+say {"name": "Zepa", "version": "2.11.19"}
 ```
 
 Output:
@@ -54,7 +54,7 @@ Output:
 14
 true
 [1, 2, 3]
-{"name": "Zap", "version": "2.11.19"}
+{"name": "Zepa", "version": "2.11.19"}
 ```
 
 Things to notice:
@@ -69,12 +69,12 @@ Things to notice:
 
 ## 2.3 Several statements, and comments
 
-```zap
+```zepa
 # A greeting program.
 # Lines starting with # are comments and are ignored.
 
 say "Hello,"
-say "Zap!"
+say "Zepa!"
 say 1 + 1
 ```
 
@@ -82,7 +82,7 @@ Output:
 
 ```text
 Hello,
-Zap!
+Zepa!
 2
 ```
 
@@ -93,10 +93,10 @@ Zap!
 
 ## 2.4 Indentation means structure
 
-Zap uses indentation (like Python) to group statements. A line ending in `:`
+Zepa uses indentation (like Python) to group statements. A line ending in `:`
 opens a block; the following lines, indented consistently, belong to it:
 
-```zap
+```zepa
 let hour = 9
 if hour < 12:
     say "Good morning"
@@ -120,17 +120,17 @@ Rules that will save you pain:
 
 ## 2.5 Checking without running
 
-`zap check` validates a project (manifest + sources) and reports problems
+`zepa check` validates a project (manifest + sources) and reports problems
 without executing the program:
 
 ```bash
-zap check
+zepa check
 ```
 
 For tools and scripts there is a machine-readable form. In a project folder:
 
 ```bash
-zap check --json
+zepa check --json
 ```
 
 It prints one JSON object describing success or the diagnostic (code, kind,
@@ -146,7 +146,7 @@ Learning a language means meeting its errors early, while programs are tiny.
 
 **Missing quote:**
 
-```zap
+```zepa
 say "Hello
 ```
 
@@ -155,21 +155,21 @@ with a line/column. Fix: close the quote.
 
 **Unknown name:**
 
-```zap
+```zepa
 say greeting
 ```
 
 `greeting` was never bound with `let`, so this is an error, not an empty
-print. Zap does not invent values for names you did not define. Fix:
+print. Zepa does not invent values for names you did not define. Fix:
 
-```zap
+```zepa
 let greeting = "Hello"
 say greeting
 ```
 
 **Bad indentation:**
 
-```zap
+```zepa
 if true:
 say "inside?"
 ```
@@ -183,7 +183,7 @@ are one of the three above.
 
 ## 2.7 A slightly bigger hello
 
-```zap
+```zepa
 let name = "Smith"
 let lessons_done = 3
 let lessons_total = 5
@@ -207,8 +207,8 @@ about `let`, names, and values.
 
 ## 2.8 Pitfalls
 
-- **Printing a folder:** `zap run .` fails; pass the file: `zap run main.zp`.
-- **Smart quotes:** word processors turn `"` into curly quotes, which Zap
+- **Printing a folder:** `zepa run .` fails; pass the file: `zepa run main.zp`.
+- **Smart quotes:** word processors turn `"` into curly quotes, which Zepa
   rejects. Write code in a plain-text editor.
 - **Tabs:** a file that mixes tabs and spaces may parse differently than it
   looks. Configure your editor to insert 4 spaces.
@@ -230,6 +230,6 @@ about `let`, names, and values.
 - Top-level statements run in order; `say` prints any value plus newline.
 - `#` comments, blank lines, and 4-space indentation structure the file.
 - Lists use `[]`, maps use `{}` with quoted keys; map output is sorted.
-- `zap check` validates without running; `--json` is for tools.
+- `zepa check` validates without running; `--json` is for tools.
 
 Next: [3. Variables and values](03-variables.md).

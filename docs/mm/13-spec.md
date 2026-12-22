@@ -1,6 +1,6 @@
 # 13. Specification နှင့် အခြေအနေ
 
-ဤနောက်ဆုံးသင်ခန်းစာသည် Zap အကြောင်း *ဆိုထားချက်များကို အကဲဖြတ်နည်း* ကို
+ဤနောက်ဆုံးသင်ခန်းစာသည် Zepa အကြောင်း *ဆိုထားချက်များကို အကဲဖြတ်နည်း* ကို
 သင်ပေးသည် — ကျွန်ုပ်တို့၏ ဆိုထားချက်များ အပါအဝင်။ Specification သည်
 ကတိပြုချက်ကို ပြောပြီး evidence သည် ထိုကတိ မည်မျှ သက်သေပြပြီးသည်ကို
 ပြသည်။ Planned၊ partial သို့မဟုတ် prepared သာ ဖြစ်သော feature ပေါ်တွင်
@@ -18,8 +18,8 @@
 | VM | Lowered program များကို run သော virtual machine |
 | Builtins | Language ကိုယ်တိုင်က ပေးသော functions/statements |
 | Lowering | Checked program ကို VM ပုံစံသို့ ပြောင်းခြင်း |
-| Seed evidence | သက်သေအဖြစ် သုံးသော Zap ကိုယ်တိုင်ထုတ် seed ရလဒ်များ |
-| `self_hosted=false` | Zap ကိုယ်တိုင် မတည်ဆောက်သေး၊ shipped CLI မှာ Rust reference |
+| Seed evidence | သက်သေအဖြစ် သုံးသော Zepa ကိုယ်တိုင်ထုတ် seed ရလဒ်များ |
+| `self_hosted=false` | Zepa ကိုယ်တိုင် မတည်ဆောက်သေး၊ shipped CLI မှာ Rust reference |
 
 ## 13.2 v2.11.19 တွင် သက်သေပြပြီးသည်များ
 
@@ -29,7 +29,7 @@
 - **VM 66/66။** တိုင်းတာသော VM case 66 ခုလုံး အောင်မြင်သည်။
 - **Builtins 31/31။** တိုင်းတာသော builtin 31 ခုလုံး spec အတိုင်း အလုပ်လုပ်သည်။
 - **Lowering 1,263။** Lowering gate သည် fixture/case 1,263 ခု ပါဝင်သည်။
-- **Linux၊ Windows၊ macOS ပေါ်တွင် genuine seed evidence** — Zap ကိုယ်တိုင်
+- **Linux၊ Windows၊ macOS ပေါ်တွင် genuine seed evidence** — Zepa ကိုယ်တိုင်
   ထုတ်လုပ်ထားပြီး reference output ကို အမည်ပြောင်းထားခြင်း မဟုတ်ပါ။
 
 သင်ခန်းစာ 1–12 တွင် သင်ပေးထားသော surface သည် တိုင်းတာထားသော surface
@@ -40,17 +40,17 @@
 - **Parser၊ type checking နှင့် typed IR တို့ partial ဖြစ်သည်။** မှန်ပုံရသော
   program အချို့ ပယ်ချခံရနိုင်သည်။ Boundary များတွင် annotate လုပ်ပြီး
   ကန့်သတ်ချက်ထိသော ပုံစံများကို ရိုးရှင်းအောင် လုပ်ပါ (သင်ခန်းစာ 5)။
-- **Shipped CLI သည် Rust reference ဖြစ်သည်** (`self_hosted=false`)။ Zap
+- **Shipped CLI သည် Rust reference ဖြစ်သည်** (`self_hosted=false`)။ Zepa
   ကိုယ်တိုင် အကုန်တည်ဆောက်ခြင်းသည် ရည်မှန်းချက်ဖြစ်ပြီး လက်ရှိအမှန်တရား
   မဟုတ်သေးပါ။
 - **Native binary release assets များ verification စောင့်နေဆဲ။** Asset မရလျှင်
   source မှ build ပါ။
-- **`zap check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared)** ဖြစ်သော်လည်း
+- **`zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared)** ဖြစ်သော်လည်း
   shipped stable interface ဟု မဆိုပါ။ ၎င်း၏ ပုံစံအတိအကျကို မှီခိုသော tooling
   မရေးပါနှင့်။
 - **Package/CLI gaps ကျန်နေဆဲ** (သင်ခန်းစာ 11–12): backtracking မရှိသော greedy
-  resolver၊ `ZAP_OFFLINE=0` bug၊ artifact မထုတ်သော validation-only
-  `zap build`၊ `zap remove`/`zap clean` မရှိ၊ `zap init` က `hello-zap` ဟု
+  resolver၊ `ZEPA_OFFLINE=0` bug၊ artifact မထုတ်သော validation-only
+  `zepa build`၊ `zepa remove`/`zepa clean` မရှိ၊ `zepa init` က `hello-zepa` ဟု
   အမည်ပေးခြင်း။
 
 ## 13.4 အဆင့်ဆင့် — ဆိုထားချက်ကို ကိုယ်တိုင် စစ်ခြင်း
@@ -58,18 +58,18 @@
 **အဆင့် 1 — version အရင်။**
 
 ```bash
-zap version
+zepa version
 ```
 
 **အဆင့် 2 — environment။**
 
 ```bash
-zap doctor
+zepa doctor
 ```
 
 **အဆင့် 3 — end-to-end သက်သေသေးသေး။** `main.zp` ဖန်တီးပါ:
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -80,9 +80,9 @@ say "spec smoke test passed"
 **အဆင့် 4 — check၊ test၊ run။**
 
 ```bash
-zap check
-zap test
-zap run main.zp
+zepa check
+zepa test
+zepa run main.zp
 ```
 
 မျှော်လင့်သော နောက်ဆုံး output:
@@ -98,7 +98,7 @@ spec smoke test passed
 
 - **"B4 certified" ကို "ပြီးပြီ" ဟု ဖတ်ခြင်း:** acceptance-contract scope ကိုသာ
   သက်သေပြသည်။
-- **Zap ကို self-hosted ဟု ခေါ်ခြင်း:** `self_hosted=false` ဖြစ်သည်။
+- **Zepa ကို self-hosted ဟု ခေါ်ခြင်း:** `self_hosted=false` ဖြစ်သည်။
 - **Platform အတွက် native asset ရှိသည်ဟု ယူဆခြင်း:** verification
   စောင့်နေဆဲဖြစ်သောကြောင့် လိုအပ်လျှင် source မှ build ပါ။
 - **`check --json` ပေါ်တွင် tooling တည်ဆောက်ခြင်း:** schema v1 သည် prepared
@@ -108,10 +108,10 @@ spec smoke test passed
 
 ## 13.6 လေ့ကျင့်ခန်း / checklist
 
-1. `zap version` နှင့် `zap doctor` run ပြီး နှစ်ခုလုံး မှတ်ထားပါ။
+1. `zepa version` နှင့် `zepa doctor` run ပြီး နှစ်ခုလုံး မှတ်ထားပါ။
 2. အထက်ပါ smoke test run ပါ၊ ပြီးလျှင် assertion ကို တမင်ဖျက်ပြီး
    ကျရှုံးသည်ကို ကြည့်ပါ။
-3. မိတ်ဆွေတစ်ဦးအတွက် Zap အကြောင်း စာကြောင်းသုံးကြောင်း ရေးပါ: scope ပါသော
+3. မိတ်ဆွေတစ်ဦးအတွက် Zepa အကြောင်း စာကြောင်းသုံးကြောင်း ရေးပါ: scope ပါသော
    အားသာချက်တစ်ခု၊ partial နယ်ပယ်တစ်ခု၊ စောင့်နေဆဲအရာတစ်ခု။
 4. Checklist: Feature သည် သင်ပေးထားသော surface တွင် ပါသလား? Measured၊
    partial၊ prepared သို့မဟုတ် planned လား? Fallback က ဘာလဲ?
@@ -131,10 +131,10 @@ spec smoke test passed
 
 ---
 
-> **ရိုးသားမှု footer — Zap v2.11.19.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.11.19.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
 > စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
-> `zap check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
+> `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 > shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။

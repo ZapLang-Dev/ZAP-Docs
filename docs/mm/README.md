@@ -1,6 +1,6 @@
-# Zap Lessons (MM)
+# Zepa Lessons (MM)
 
-- [Zap သွင်းနည်း](01-install.md)
+- [Zepa သွင်းနည်း](01-install.md)
 - [Hello World](02-hello.md)
 - [Variable များ](03-variables.md)
 - [Function များ](04-functions.md)

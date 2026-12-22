@@ -6,7 +6,7 @@ and reading and writing JSON data safely.
 
 ## 9.1 Syntax at a glance
 
-```zap
+```zepa
 try:
     risky_work()
 except err:
@@ -20,7 +20,7 @@ except err:
 
 Raise an error with a message:
 
-```zap
+```zepa
 raise "age must not be negative"
 ```
 
@@ -31,7 +31,7 @@ react instead.
 
 A function that refuses nonsense input:
 
-```zap
+```zepa
 fn check_age(age):
     if age < 0:
         raise "age must not be negative"
@@ -40,7 +40,7 @@ fn check_age(age):
 
 Call it inside `try`, good value first, then bad:
 
-```zap
+```zepa
 try:
     say check_age(20)
     say check_age(-1)
@@ -72,7 +72,7 @@ check the exact format once on your version.)
 `assert(condition, "message")` checks facts that should always hold. If
 false, the program stops with your message:
 
-```zap
+```zepa
 let scores = [10, 20, 30]
 assert(len(scores) == 3, "expected three scores")
 assert(scores[0] == 10, "first score is 10")
@@ -94,7 +94,7 @@ code*; a caught error means *handle the situation*.
 `json(value)` makes JSON text, `from_json(text)` parses it back,
 `write_text(path, text)` writes a file, `read_text(path)` reads one:
 
-```zap
+```zepa
 let task = {"id": 7, "title": "write docs"}
 write_text("task.json", json(task))
 
@@ -113,7 +113,7 @@ write docs
 The map becomes JSON text in `task.json`; reading and parsing it rebuilds
 the map, indexed by key as before. Now the error-aware version:
 
-```zap
+```zepa
 try:
     let text = read_text("missing.json")
     let data = from_json(text)
@@ -129,7 +129,7 @@ the JSON is malformed, `from_json` raises into the same `except`. One
 
 Check the shape after loading, before trusting keys from outside data:
 
-```zap
+```zepa
 let task = {"id": 7, "title": "write docs"}
 assert(task["id"] == 7, "task id round-trips")
 say upper(task["title"])
@@ -181,7 +181,7 @@ Assert the title equals `"write docs"` before printing.
 
 [← Previous: 8. Classes](08-classes.md) · [Next: 10. Testing →](10-testing.md)
 
-> **Honesty note:** Zap v2.11.19 is B4 certified within its
+> **Honesty note:** Zepa v2.11.19 is B4 certified within its
 > acceptance-contract scope; the parser, type inference, typed IR, and
 > diagnostics are still partial, and the shipped CLI is the Rust reference
 > (`self_hosted=false`). Error message formatting may vary by build —

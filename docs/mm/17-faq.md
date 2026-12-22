@@ -1,6 +1,6 @@
 # 17. FAQ — မကြာခဏ မေးလေ့ရှိသော မေးခွန်းများ
 
-Zap ကို စသင်တဲ့သူတွေ မေးလေ့ရှိတဲ့ မေးခွန်းတွေကို ဒီသင်ခန်းစာမှာ စုစည်းဖြေကြားထားပါတယ်။
+Zepa ကို စသင်တဲ့သူတွေ မေးလေ့ရှိတဲ့ မေးခွန်းတွေကို ဒီသင်ခန်းစာမှာ စုစည်းဖြေကြားထားပါတယ်။
 အဖြေတိုင်းမှာ လက်ရှိ အခြေအနေကို ရိုးသားစွာ ဖော်ပြထားပါတယ် — ရပြီးသားကို ရပြီလို့၊
 မရသေးတာကို မရသေးဘူးလို့ ရှင်းရှင်းလင်းလင်း ပြောထားပါတယ်။
 
@@ -8,7 +8,7 @@ Zap ကို စသင်တဲ့သူတွေ မေးလေ့ရှိ�
 
 ဒီသင်ခန်းစာ ပြီးရင် သင် အောက်ပါတို့ကို လုပ်နိုင်ရပါမယ်။
 
-- Zap ရဲ့ လက်ရှိ version နဲ့ certification scope ကို ရှင်းပြနိုင်မယ်။
+- Zepa ရဲ့ လက်ရှိ version နဲ့ certification scope ကို ရှင်းပြနိုင်မယ်။
 - binary asset တွေ ဘယ် platform အတွက် ရလဲ သိမယ်။
 - self-hosted ဆိုတာ ဘာလဲ၊ လက်ရှိ အခြေအနေ ဘယ်လိုလဲ နားလည်မယ်။
 - stdlib catalog ကွာဟချက်နဲ့ pending function တွေကို သိမယ်။
@@ -37,11 +37,11 @@ language တစ်ခုလုံး ပြီးပြည့်စုံပြ�
 parser, type inference နဲ့ typed IR တို့ကလည်း partial အဆင့်မှာ ရှိသေးပါတယ်။
 အခြေခံ အလုပ်တွေ လုပ်နိုင်ပေမယ့် edge case တချို့မှာ ကန့်သတ်ချက် ရှိနိုင်ပါတယ်။
 
-## မေးခွန်း ၂ — Zap က self-hosted ဖြစ်ပြီလား
+## မေးခွန်း ၂ — Zepa က self-hosted ဖြစ်ပြီလား
 
 မဖြစ်သေးပါဘူး။ shipped CLI က Rust reference ဖြစ်ဆဲဖြစ်ပြီး
 `self_hosted=false` လို့ သတ်မှတ်ထားပါတယ်။ ဆိုလိုတာက သင် download လုပ်ပြီး
-သုံးနေတဲ့ `zap` program ကို Rust နဲ့ ရေးထားတာ ဖြစ်ပြီး Zap ကိုယ်တိုင်နဲ့
+သုံးနေတဲ့ `zepa` program ကို Rust နဲ့ ရေးထားတာ ဖြစ်ပြီး Zepa ကိုယ်တိုင်နဲ့
 ပြန်ဆောက်ထားတာ မဟုတ်သေးပါဘူး။ self-hosting က နောက်အဆင့် ရည်မှန်းချက် ဖြစ်ပါတယ်။
 
 ## မေးခွန်း ၃ — ဘယ် platform တွေအတွက် binary ရလဲ
@@ -65,7 +65,7 @@ Intel Mac သုံးနေရင် လက်ရှိ release ကနေ တ�
 ဖော်ပြထားပါတယ်။ `upper`, `get`, `exists` သုံးခုက pending ဖြစ်နေဆဲပါ။
 function အသစ် သုံးတိုင်း သေးသေးလေး အရင် စမ်းရေးပြီး run ကြည့်ပါ။
 
-```zap
+```zepa
 let items = ["a", "b", "c"]
 say len(items)
 say starts_with("lesson-17", "lesson-")
@@ -89,17 +89,17 @@ handler logic ကိုတော့ function အဖြစ် ရေးပြီ�
 
 parameterized query သုံးဖို့ သတ်မှတ်ထားပေမယ့် SQL execution ကို
 အပြည့်အဝ သက်သေမပြရသေးပါ။ database အလုပ် အပြည့်အစုံ လုပ်နိုင်ပြီလို့
-မဆိုနိုင်သေးလို့ production data ကို Zap SQLite ပေါ် မတင်ထားပါနဲ့ဦး။
+မဆိုနိုင်သေးလို့ production data ကို Zepa SQLite ပေါ် မတင်ထားပါနဲ့ဦး။
 
 ## မေးခွန်း ၇ — သူများ code ကို လုံခြုံစွာ run လို့ ရလား
 
-`ZAP_UNTRUSTED=1` restricted mode ရှိပြီး filesystem, environment, process,
+`ZEPA_UNTRUSTED=1` restricted mode ရှိပြီး filesystem, environment, process,
 network အသုံးပြုမှုကို ကန့်သတ်ပေးပါတယ်။ ဒါပေမယ့် `[permissions]` manifest ကတော့
 proposed သာ ဖြစ်ပြီး enforce မလုပ်ရသေးပါ။ အသေးစိတ်ကို
 [သင်ခန်းစာ 16](16-security.md) မှာ ကြည့်ပါ။
 
 ```bash
-ZAP_UNTRUSTED=1 zap run unknown.zp
+ZEPA_UNTRUSTED=1 zepa run unknown.zp
 ```
 
 ## မေးခွန်း ၈ — error တက်ရင် ဘယ်ကနေ စစ်ရမလဲ
@@ -110,9 +110,9 @@ ZAP_UNTRUSTED=1 zap run unknown.zp
 2. function နာမည် မှန်လား၊ pending function သုံးမိနေလား စစ်ပါ။
 3. argument အစဉ်နဲ့ အရေအတွက် မှန်လား စစ်ပါ။
 4. code ကို သေးသေးလေး ခွဲပြီး တစ်ခုချင်း run ကြည့်ပါ။
-5. indent မှန်လား စစ်ပါ — Zap မှာ indent က block ကို သတ်မှတ်ပါတယ်။
+5. indent မှန်လား စစ်ပါ — Zepa မှာ indent က block ကို သတ်မှတ်ပါတယ်။
 
-```zap
+```zepa
 fn greet(name):
     return "Hello, " + name
 

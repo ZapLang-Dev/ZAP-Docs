@@ -1,6 +1,6 @@
 # 5. Types
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
 > the Rust reference (`self_hosted=false`); type inference is **partial** —
 > this chapter teaches the annotated surface that is checked today and marks
 > where inference is still limited.
@@ -15,21 +15,21 @@ current limits are.
 
 Compare two failures:
 
-```zap
+```zepa
 let total = 10 + "5"
 ```
 
 Without checking, this fails when the line executes — perhaps deep inside a
-long run. With checking, `zap check` reports it immediately, with a location,
+long run. With checking, `zepa check` reports it immediately, with a location,
 before anything runs. Types move errors earlier, when they are cheapest.
 
 ## 5.2 Annotating variables
 
 Write the kind after the name, separated by `:`:
 
-```zap
+```zepa
 let value: number = 1 + 2
-let title: text = "Zap"
+let title: text = "Zepa"
 let ready: bool = true
 say value
 say title
@@ -39,7 +39,7 @@ say ready
 The checker verifies the right-hand side matches the annotation. This is
 rejected:
 
-```zap
+```zepa
 let value: number = "two"   # type error: text is not a number
 ```
 
@@ -51,7 +51,7 @@ annotation becomes false, the check fails instead of the comment lying.
 Parameters and the return kind can both be annotated; `->` introduces the
 return kind:
 
-```zap
+```zepa
 fn double(value: number) -> number:
     return value * 2
 
@@ -70,7 +70,7 @@ Output:
 
 With annotations in place, mistakes at call sites are caught:
 
-```zap
+```zepa
 fn need_number(value: number) -> number:
     return value + 1
 
@@ -79,7 +79,7 @@ let answer: number = need_number("bad")   # type error at the call
 
 and so are mistakes in how a result is used:
 
-```zap
+```zepa
 fn double(value: number) -> number:
     return value * 2
 
@@ -95,15 +95,15 @@ function often need no annotation.
 `list<T>` means a list whose elements are all `T`; `map<K, V>` means keys of
 kind `K` and values of kind `V`:
 
-```zap
+```zepa
 let values: list<number> = [10, 20, 30]
 let second: number = values[1]
 
 let grid: list<list<number>> = [[1, 2], [7, 8]]
 let cell: number = grid[1][0]
 
-let scores: map<text, number> = {"zap": 42}
-let score: number = scores["zap"]
+let scores: map<text, number> = {"zepa": 42}
+let score: number = scores["zepa"]
 
 say second
 say cell
@@ -120,12 +120,12 @@ Output:
 
 Element kinds propagate through indexing, so these are rejected:
 
-```zap
+```zepa
 let values: list<number> = [1, 2]
 let first: text = values[0]          # type error
 
-let scores: map<text, number> = {"zap": 42}
-let label: text = scores["zap"]      # type error
+let scores: map<text, number> = {"zepa": 42}
+let label: text = scores["zepa"]      # type error
 ```
 
 A list literal with mixed kinds where a uniform kind is annotated is also an
@@ -137,7 +137,7 @@ alike.
 
 Two kinds represent "maybe" and "either" explicitly:
 
-```zap
+```zepa
 let maybe: option<number> = some(7)
 let outcome: result<number> = ok(1)
 ```
@@ -149,8 +149,8 @@ let outcome: result<number> = ok(1)
 
 The annotation is checked against the constructor argument:
 
-```zap
-let maybe: option<number> = some("zap")   # type error: text in option<number>
+```zepa
+let maybe: option<number> = some("zepa")   # type error: text in option<number>
 ```
 
 Prefer `option`/`result` over `none`-or-value and sentinel numbers: the kind
@@ -162,7 +162,7 @@ checker keeps the payload kind honest.
 An `if ... then ... else ...` expression produces a value, and both branches
 must agree in kind:
 
-```zap
+```zepa
 let value: number = if true then 1 else 2
 say value
 ```
@@ -182,13 +182,13 @@ you need several statements per branch.)
 Some functions work for any kind. The identity function is the classic
 example — whatever goes in comes out, with the same kind:
 
-```zap
+```zepa
 let numeric: number = identity(1)
-let textual: text = identity("zap")
+let textual: text = identity("zepa")
 ```
 
 The checker tracks the kind through the call: `identity(1)` is a number,
-`identity("zap")` is text, and assigning either to the wrong annotation is
+`identity("zepa")` is text, and assigning either to the wrong annotation is
 an error. Generic *constraints* (for example "any kind that can be compared")
 are still limited — see 5.9.
 
@@ -197,12 +197,12 @@ are still limited — see 5.9.
 Run the checker on a project:
 
 ```bash
-zap check
+zepa check
 ```
 
 A type failure reports, in human form, the location and message; in machine
-form (`zap check --json`) the same information as JSON with a stable code
-(`ZAP-TYPE-001`), kind `TypeError`, severity, file, line, and column. Read
+form (`zepa check --json`) the same information as JSON with a stable code
+(`ZEPA-TYPE-001`), kind `TypeError`, severity, file, line, and column. Read
 diagnostics in this order:
 
 1. **Location** — which line/column. The error is usually there or on the
@@ -254,14 +254,14 @@ improves.
 1. Annotate `fn area(width: number, height: number) -> number` and call it
    with a text argument. Read the diagnostic; fix the call.
 2. Declare `let prices: list<number> = [5, 15, 25]` and a `total` function
-   with annotated parameter and return. Check with `zap check`.
+   with annotated parameter and return. Check with `zepa check`.
 3. Model a user as `map<text, text>` — then try storing an age number in it.
    What does the checker say, and how would you model age honestly?
 4. Write a function returning `option<number>` that returns `some(...)` for
    a found score and the empty option otherwise. Test both paths with
    `option_is_some` / `option_is_none`.
 5. Take a program from chapter 4 and add boundary annotations until
-   `zap check` passes with no diagnostics.
+   `zepa check` passes with no diagnostics.
 
 ## 5.12 Summary
 
@@ -271,6 +271,6 @@ improves.
   kinds through indexing and constructors.
 - Conditional expressions must agree in kind across branches.
 - Inference is partial in v2.11.19: annotate boundaries, simplify shapes
-  that hit limits, and gate scripts on the `zap check` exit code.
+  that hit limits, and gate scripts on the `zepa check` exit code.
 
 Next: control flow in depth (chapter 6), then modules, classes, and errors.

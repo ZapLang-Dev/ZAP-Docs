@@ -1,6 +1,6 @@
 # 4. Functions
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ parser/type/typed IR partial။
 
 Function တွေက computation ကို နာမည်အောက်မှာ ထုပ်ပိုးတယ်၊ ပြန်သုံးလို့၊
@@ -9,7 +9,7 @@ parameter/return value၊ local scope၊ recursion၊ closure ပါတယ်။
 
 ## 4.1 Define နဲ့ call
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -35,20 +35,20 @@ Function တွေကို call လုပ်တဲ့ top-level code မတိ�
 
 ## 4.2 Parameter တွေက local name
 
-```zap
+```zepa
 fn greet(name):
     let message = "Hello, " + name
     return message
 
 let name = "outside"
-say greet("Zap")
+say greet("Zepa")
 say name
 ```
 
 Output —
 
 ```text
-Hello, Zap
+Hello, Zepa
 outside
 ```
 
@@ -61,7 +61,7 @@ isolation က function ပြန်သုံးလို့ လုံခြု�
 
 `return` က branch ထဲ ပေါ်ပြီး စောစော အဆုံးသတ်နိုင်တယ် —
 
-```zap
+```zepa
 fn grade(score):
     if score >= 80:
         return "distinction"
@@ -91,7 +91,7 @@ bug ရဲ့ အဖြစ်များတဲ့ အကြောင်းပ�
 
 အခန်း ၃ accumulate pattern က ပြန်သုံးလို့ ရလာတယ် —
 
-```zap
+```zepa
 fn total(scores):
     let sum = 0
     for score in scores:
@@ -117,13 +117,13 @@ Empty-list case က special-case မလိုဘဲ အလုပ်လုပ်�
 
 Function တွေက mutate မလုပ်ဘဲ collection အသစ်လည်း ဆောက်နိုင်တယ် —
 
-```zap
+```zepa
 fn add_task(tasks, title):
     let next_id = len(tasks) + 1
     return tasks + [{"id": next_id, "title": title, "done": false}]
 
 let tasks = []
-tasks = add_task(tasks, "learn zap")
+tasks = add_task(tasks, "learn zepa")
 tasks = add_task(tasks, "build a sample")
 say json(tasks)
 ```
@@ -131,7 +131,7 @@ say json(tasks)
 Output —
 
 ```text
-[{"done": false, "id": 1, "title": "learn zap"}, {"done": false, "id": 2, "title": "build a sample"}]
+[{"done": false, "id": 1, "title": "learn zepa"}, {"done": false, "id": 2, "title": "build a sample"}]
 ```
 
 ## 4.5 Recursion
@@ -139,7 +139,7 @@ Output —
 Function က ကိုယ့်ကိုယ်ကို call နိုင်တယ်။ မဖြစ်မနေ နှစ်ခု — ရပ်တဲ့
 *base case* နဲ့ call တိုင်း အဲ့ဆီ တိုးတက်မှု။
 
-```zap
+```zepa
 fn fib(n):
     if n < 2:
         return n
@@ -158,7 +158,7 @@ Output —
 
 Countdown ပုံစံ recursion —
 
-```zap
+```zepa
 fn sum_to(n):
     if n == 0:
         return 0
@@ -175,7 +175,7 @@ Output —
 
 Mutual recursion (function နှစ်ခု အပြန်အလှန် call) လည်း ရတယ် —
 
-```zap
+```zepa
 fn is_even(n):
     if n == 0:
         return true
@@ -207,7 +207,7 @@ Deep recursion က stack သုံးတယ်၊ input အရမ်းကြီ
 Function တစ်ခုထဲ define ထားတဲ့ function က outer local တွေကို capture
 လုပ်တယ် —
 
-```zap
+```zepa
 fn make_counter():
     let count = 0
     fn inc():
@@ -233,7 +233,7 @@ Output —
 call ကြားမှာ အသက်ရှင်အောင် ထိန်းထားတယ်။ ဒါ closure pattern ပါ — state ကို
 ထိခွင့်ရှိတဲ့ function တစ်ခုတည်းနဲ့ ထုပ်ထားတာ။ ဒုတိယ counter က သီးခြားပါ —
 
-```zap
+```zepa
 let a = make_counter()
 let b = make_counter()
 say a()
@@ -254,7 +254,7 @@ Output —
 `assert(condition, message)` က condition false ဆို message နဲ့ program
 ရပ်တယ် — develop လုပ်တုန်း expected behavior pin ဖို့ စျေးပေါတဲ့နည်း —
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 

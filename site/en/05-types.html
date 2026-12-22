@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>5. Types — Zap Docs</title>
-<meta name="description" content="Zap programming language documentation — a simple AI-native language. Lessons in English and Myanmar.">
-<meta property="og:title" content="5. Types — Zap Docs">
-<meta property="og:description" content="Learn Zap: install, write, check and build AI-agent and backend applications as native binaries.">
+<title>5. Types — Zepa Docs</title>
+<meta name="description" content="Zepa programming language documentation — a simple AI-native language. Lessons in English and Myanmar.">
+<meta property="og:title" content="5. Types — Zepa Docs">
+<meta property="og:description" content="Learn Zepa: install, write, check and build AI-agent and backend applications as native binaries.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z' fill='%23f5b301'/%3E%3C/svg%3E">
-<script>(function(){try{var t=localStorage.getItem('zap-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+<script>(function(){try{var t=localStorage.getItem('zepa-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 <style>
 *{box-sizing:border-box}
 :root{--bg:#fff;--bg2:#f6f7f9;--card:#fff;--tx:#1a1d23;--mut:#5c6470;--line:#e4e7ec;--acc:#7c3aed;--acc-tx:#6d28d9;--amber:#f5b301;--code-bg:#0f1222;--code-tx:#e6e9ff;--chip:#f0eafd;--shadow:0 12px 40px rgba(16,18,40,.10);--header:60px}
@@ -174,41 +174,41 @@ footer.site .fine-links a:hover{border-color:var(--acc);text-decoration:none}
 <div id="progress"></div>
 <header class="top">
 <button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
-<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zap<span class="ver">v2.11.19</span></a>
+<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.11.19</span></a>
 <nav class="topnav" aria-label="Main">
 <a href="../en/01-install.html">Learn</a>
 <a href="../en/14-stdlib.html">Reference</a>
 <a href="../en/playground.html">Playground</a>
 <a href="../en/19-feature-matrix.html">Matrix</a>
-<a href="https://github.com/ZapLang-Dev/zap-samples">Samples</a>
-<a href="https://github.com/ZapLang-Dev">GitHub</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-samples">Samples</a>
+<a href="https://github.com/ZepaLang-Dev">GitHub</a>
 </nav>
 <div class="spacer"></div>
 <button class="searchbtn" id="searchBtn" type="button">⌕ <span>Search docs</span><kbd>Ctrl K</kbd></button>
 <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle theme">☾</button>
 <a class="langbtn" href="../mm/05-types.html">မြန်မာ</a>
 </header>
-<div class="layout"><aside class="side" id="side" aria-label="Lessons"><h4>Getting Started</h4><a class="" href="01-install.html"><span class="n">01</span>Installing Zap</a><a class="" href="02-hello.html"><span class="n">02</span>Hello, Zap</a><h4>The Language</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="on" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Building Projects</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing</a><a class="" href="11-packages.html"><span class="n">11</span>Packages</a><a class="" href="12-cli.html"><span class="n">12</span>The CLI</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification and Status</a><a class="" href="14-stdlib.html"><span class="n">14</span>The Standard Library</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON, and SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security</a><h4>Help</h4><a class="" href="17-faq.html"><span class="n">17</span>Frequently Asked Questions</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog</a><h4>Project Status</h4><a href="19-feature-matrix.html"><span class="n">19</span>Feature Matrix</a><a href="20-compiler-status.html"><span class="n">20</span>Compiler Status</a><a href="playground.html"><span class="n">▶</span>Playground</a></aside><main class="doc" id="content"><div class="crumbs"><a href="../index.html">Zap Docs</a> / The Language / 5. Types</div><h1 id="5-types">5. Types</h1>
-<div class="callout note"><div class="callout-title">Note</div><p><strong>Zap v2.11.19 — B4 certified (acceptance-contract scope).</strong> Shipped CLI is the Rust reference (<code>self_hosted=false</code>); type inference is <strong>partial</strong> — this chapter teaches the annotated surface that is checked today and marks where inference is still limited.</p></div>
+<div class="layout"><aside class="side" id="side" aria-label="Lessons"><h4>Getting Started</h4><a class="" href="01-install.html"><span class="n">01</span>Installing Zepa</a><a class="" href="02-hello.html"><span class="n">02</span>Hello, Zepa</a><h4>The Language</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="on" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Building Projects</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing</a><a class="" href="11-packages.html"><span class="n">11</span>Packages</a><a class="" href="12-cli.html"><span class="n">12</span>The CLI</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification and Status</a><a class="" href="14-stdlib.html"><span class="n">14</span>The Standard Library</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON, and SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security</a><h4>Help</h4><a class="" href="17-faq.html"><span class="n">17</span>Frequently Asked Questions</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog</a><h4>Project Status</h4><a href="19-feature-matrix.html"><span class="n">19</span>Feature Matrix</a><a href="20-compiler-status.html"><span class="n">20</span>Compiler Status</a><a href="playground.html"><span class="n">▶</span>Playground</a></aside><main class="doc" id="content"><div class="crumbs"><a href="../index.html">Zepa Docs</a> / The Language / 5. Types</div><h1 id="5-types">5. Types</h1>
+<div class="callout note"><div class="callout-title">Note</div><p><strong>Zepa v2.11.19 — B4 certified (acceptance-contract scope).</strong> Shipped CLI is the Rust reference (<code>self_hosted=false</code>); type inference is <strong>partial</strong> — this chapter teaches the annotated surface that is checked today and marks where inference is still limited.</p></div>
 <p>Every value has a <em>kind</em> — number, text, bool, list, map, and so on. The type checker uses those kinds to reject programs that would otherwise fail at run time, <em>before</em> the program runs. This chapter shows how to annotate, what the checker infers, how to read a type diagnostic, and where the current limits are.</p>
 <h2 id="5-1-why-types">5.1 Why types<a class="anchor" href="#5-1-why-types" aria-label="Link to section">#</a></h2>
 <p>Compare two failures:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let total = 10 + &quot;5&quot;</code></pre></div>
-<p>Without checking, this fails when the line executes — perhaps deep inside a long run. With checking, <code>zap check</code> reports it immediately, with a location, before anything runs. Types move errors earlier, when they are cheapest.</p>
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let total = 10 + &quot;5&quot;</code></pre></div>
+<p>Without checking, this fails when the line executes — perhaps deep inside a long run. With checking, <code>zepa check</code> reports it immediately, with a location, before anything runs. Types move errors earlier, when they are cheapest.</p>
 <h2 id="5-2-annotating-variables">5.2 Annotating variables<a class="anchor" href="#5-2-annotating-variables" aria-label="Link to section">#</a></h2>
 <p>Write the kind after the name, separated by <code>:</code>:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let value: number = 1 + 2
-let title: text = &quot;Zap&quot;
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let value: number = 1 + 2
+let title: text = &quot;Zepa&quot;
 let ready: bool = true
 say value
 say title
 say ready</code></pre></div>
 <p>The checker verifies the right-hand side matches the annotation. This is rejected:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let value: number = &quot;two&quot;   # type error: text is not a number</code></pre></div>
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let value: number = &quot;two&quot;   # type error: text is not a number</code></pre></div>
 <p>Annotations are documentation that cannot drift: if the code changes so the annotation becomes false, the check fails instead of the comment lying.</p>
 <h2 id="5-3-annotating-functions">5.3 Annotating functions<a class="anchor" href="#5-3-annotating-functions" aria-label="Link to section">#</a></h2>
 <p>Parameters and the return kind can both be annotated; <code>-&gt;</code> introduces the return kind:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">fn double(value: number) -&gt; number:
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">fn double(value: number) -&gt; number:
     return value * 2
 
 fn quad(value: number) -&gt; number:
@@ -219,26 +219,26 @@ say result</code></pre></div>
 <p>Output:</p>
 <div class="codeblock"><div class="codebar"><span class="codelang">text</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-text">14</code></pre></div>
 <p>With annotations in place, mistakes at call sites are caught:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">fn need_number(value: number) -&gt; number:
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">fn need_number(value: number) -&gt; number:
     return value + 1
 
 let answer: number = need_number(&quot;bad&quot;)   # type error at the call</code></pre></div>
 <p>and so are mistakes in how a result is used:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">fn double(value: number) -&gt; number:
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">fn double(value: number) -&gt; number:
     return value * 2
 
 let label: text = double(3)   # type error: number is not text</code></pre></div>
 <p>Annotate function boundaries first — parameters and returns are where misunderstandings between caller and callee live. Locals inside a short function often need no annotation.</p>
 <h2 id="5-4-collection-types">5.4 Collection types<a class="anchor" href="#5-4-collection-types" aria-label="Link to section">#</a></h2>
 <p><code>list&lt;T&gt;</code> means a list whose elements are all <code>T</code>; <code>map&lt;K, V&gt;</code> means keys of kind <code>K</code> and values of kind <code>V</code>:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let values: list&lt;number&gt; = [10, 20, 30]
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let values: list&lt;number&gt; = [10, 20, 30]
 let second: number = values[1]
 
 let grid: list&lt;list&lt;number&gt;&gt; = [[1, 2], [7, 8]]
 let cell: number = grid[1][0]
 
-let scores: map&lt;text, number&gt; = {&quot;zap&quot;: 42}
-let score: number = scores[&quot;zap&quot;]
+let scores: map&lt;text, number&gt; = {&quot;zepa&quot;: 42}
+let score: number = scores[&quot;zepa&quot;]
 
 say second
 say cell
@@ -248,15 +248,15 @@ say score</code></pre></div>
 7
 42</code></pre></div>
 <p>Element kinds propagate through indexing, so these are rejected:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let values: list&lt;number&gt; = [1, 2]
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let values: list&lt;number&gt; = [1, 2]
 let first: text = values[0]          # type error
 
-let scores: map&lt;text, number&gt; = {&quot;zap&quot;: 42}
-let label: text = scores[&quot;zap&quot;]      # type error</code></pre></div>
+let scores: map&lt;text, number&gt; = {&quot;zepa&quot;: 42}
+let label: text = scores[&quot;zepa&quot;]      # type error</code></pre></div>
 <p>A list literal with mixed kinds where a uniform kind is annotated is also an error. If you genuinely need heterogeneous data, model it as a map (a record) instead of a mixed list — the shape will be clearer to readers and checker alike.</p>
 <h2 id="5-5-option-and-result">5.5 Option and result<a class="anchor" href="#5-5-option-and-result" aria-label="Link to section">#</a></h2>
 <p>Two kinds represent &quot;maybe&quot; and &quot;either&quot; explicitly:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let maybe: option&lt;number&gt; = some(7)
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let maybe: option&lt;number&gt; = some(7)
 let outcome: result&lt;number&gt; = ok(1)</code></pre></div>
 <ul>
 <li>- <code>option&lt;T&gt;</code> is either <code>some(value)</code> or the empty option. Helpers include</li>
@@ -267,24 +267,24 @@ let outcome: result&lt;number&gt; = ok(1)</code></pre></div>
 </ul>
 <p><code>is_error(...)</code> tests which one you hold.</p>
 <p>The annotation is checked against the constructor argument:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let maybe: option&lt;number&gt; = some(&quot;zap&quot;)   # type error: text in option&lt;number&gt;</code></pre></div>
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let maybe: option&lt;number&gt; = some(&quot;zepa&quot;)   # type error: text in option&lt;number&gt;</code></pre></div>
 <p>Prefer <code>option</code>/<code>result</code> over <code>none</code>-or-value and sentinel numbers: the kind itself tells the caller &quot;this may be absent / may have failed&quot;, and the checker keeps the payload kind honest.</p>
 <h2 id="5-6-conditional-expressions">5.6 Conditional expressions<a class="anchor" href="#5-6-conditional-expressions" aria-label="Link to section">#</a></h2>
 <p>An <code>if ... then ... else ...</code> expression produces a value, and both branches must agree in kind:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let value: number = if true then 1 else 2
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let value: number = if true then 1 else 2
 say value</code></pre></div>
 <p>Output:</p>
 <div class="codeblock"><div class="codebar"><span class="codelang">text</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-text">1</code></pre></div>
 <p>If one branch were text and the other number, the annotation check would reject it. (Statement-form <code>if:</code> blocks from chapter 2 remain the tool when you need several statements per branch.)</p>
 <h2 id="5-7-generics-briefly">5.7 Generics, briefly<a class="anchor" href="#5-7-generics-briefly" aria-label="Link to section">#</a></h2>
 <p>Some functions work for any kind. The identity function is the classic example — whatever goes in comes out, with the same kind:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">zap</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zap">let numeric: number = identity(1)
-let textual: text = identity(&quot;zap&quot;)</code></pre></div>
-<p>The checker tracks the kind through the call: <code>identity(1)</code> is a number, <code>identity(&quot;zap&quot;)</code> is text, and assigning either to the wrong annotation is an error. Generic <em>constraints</em> (for example &quot;any kind that can be compared&quot;) are still limited — see 5.9.</p>
+<div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let numeric: number = identity(1)
+let textual: text = identity(&quot;zepa&quot;)</code></pre></div>
+<p>The checker tracks the kind through the call: <code>identity(1)</code> is a number, <code>identity(&quot;zepa&quot;)</code> is text, and assigning either to the wrong annotation is an error. Generic <em>constraints</em> (for example &quot;any kind that can be compared&quot;) are still limited — see 5.9.</p>
 <h2 id="5-8-reading-a-type-diagnostic">5.8 Reading a type diagnostic<a class="anchor" href="#5-8-reading-a-type-diagnostic" aria-label="Link to section">#</a></h2>
 <p>Run the checker on a project:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zap check</code></pre></div>
-<p>A type failure reports, in human form, the location and message; in machine form (<code>zap check --json</code>) the same information as JSON with a stable code (<code>ZAP-TYPE-001</code>), kind <code>TypeError</code>, severity, file, line, and column. Read diagnostics in this order:</p>
+<div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zepa check</code></pre></div>
+<p>A type failure reports, in human form, the location and message; in machine form (<code>zepa check --json</code>) the same information as JSON with a stable code (<code>ZEPA-TYPE-001</code>), kind <code>TypeError</code>, severity, file, line, and column. Read diagnostics in this order:</p>
 <ol>
 <li>1. <strong>Location</strong> — which line/column. The error is usually there or on the</li>
 </ol>
@@ -339,7 +339,7 @@ let textual: text = identity(&quot;zap&quot;)</code></pre></div>
 <ol>
 <li>2. Declare <code>let prices: list&lt;number&gt; = [5, 15, 25]</code> and a <code>total</code> function</li>
 </ol>
-<p>with annotated parameter and return. Check with <code>zap check</code>.</p>
+<p>with annotated parameter and return. Check with <code>zepa check</code>.</p>
 <ol>
 <li>3. Model a user as <code>map&lt;text, text&gt;</code> — then try storing an age number in it.</li>
 </ol>
@@ -351,7 +351,7 @@ let textual: text = identity(&quot;zap&quot;)</code></pre></div>
 <ol>
 <li>5. Take a program from chapter 4 and add boundary annotations until</li>
 </ol>
-<p><code>zap check</code> passes with no diagnostics.</p>
+<p><code>zepa check</code> passes with no diagnostics.</p>
 <h2 id="5-12-summary">5.12 Summary<a class="anchor" href="#5-12-summary" aria-label="Link to section">#</a></h2>
 <ul>
 <li>- Annotations (<code>let x: number</code>, <code>fn f(a: number) -&gt; number</code>) are checked</li>
@@ -365,30 +365,30 @@ let textual: text = identity(&quot;zap&quot;)</code></pre></div>
 <li>- Conditional expressions must agree in kind across branches.</li>
 <li>- Inference is partial in v2.11.19: annotate boundaries, simplify shapes</li>
 </ul>
-<p>that hit limits, and gate scripts on the <code>zap check</code> exit code.</p>
-<p>Next: control flow in depth (chapter 6), then modules, classes, and errors.</p><div class="pager"><a href="04-functions.html"><small>← Previous</small>4. Functions</a><a class="next" href="06-control.html"><small>Next →</small>6. Control Flow</a></div><p class="editline"><a href="https://github.com/ZapLang-Dev/ZAP-Docs">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#5-1-why-types">5.1 Why types</a><a class="" href="#5-2-annotating-variables">5.2 Annotating variables</a><a class="" href="#5-3-annotating-functions">5.3 Annotating functions</a><a class="" href="#5-4-collection-types">5.4 Collection types</a><a class="" href="#5-5-option-and-result">5.5 Option and result</a><a class="" href="#5-6-conditional-expressions">5.6 Conditional expressions</a><a class="" href="#5-7-generics-briefly">5.7 Generics, briefly</a><a class="" href="#5-8-reading-a-type-diagnostic">5.8 Reading a type diagnostic</a><a class="" href="#5-9-current-limits-honest-boundary">5.9 Current limits (honest boundary)</a><a class="" href="#5-10-pitfalls">5.10 Pitfalls</a><a class="" href="#5-11-exercises">5.11 Exercises</a><a class="" href="#5-12-summary">5.12 Summary</a></aside></div><div class="scrim" id="scrim"></div>
+<p>that hit limits, and gate scripts on the <code>zepa check</code> exit code.</p>
+<p>Next: control flow in depth (chapter 6), then modules, classes, and errors.</p><div class="pager"><a href="04-functions.html"><small>← Previous</small>4. Functions</a><a class="next" href="06-control.html"><small>Next →</small>6. Control Flow</a></div><p class="editline"><a href="https://github.com/ZepaLang-Dev/Zepa-Docs">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#5-1-why-types">5.1 Why types</a><a class="" href="#5-2-annotating-variables">5.2 Annotating variables</a><a class="" href="#5-3-annotating-functions">5.3 Annotating functions</a><a class="" href="#5-4-collection-types">5.4 Collection types</a><a class="" href="#5-5-option-and-result">5.5 Option and result</a><a class="" href="#5-6-conditional-expressions">5.6 Conditional expressions</a><a class="" href="#5-7-generics-briefly">5.7 Generics, briefly</a><a class="" href="#5-8-reading-a-type-diagnostic">5.8 Reading a type diagnostic</a><a class="" href="#5-9-current-limits-honest-boundary">5.9 Current limits (honest boundary)</a><a class="" href="#5-10-pitfalls">5.10 Pitfalls</a><a class="" href="#5-11-exercises">5.11 Exercises</a><a class="" href="#5-12-summary">5.12 Summary</a></aside></div><div class="scrim" id="scrim"></div>
 <footer class="site">
 <div class="cols">
-<div><a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zap</a>
+<div><a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa</a>
 <p style="color:var(--mut);font-size:14.5px;max-width:340px">A simple AI-native language for AI-agent and backend applications.</p></div>
 <div><h5>Learn</h5>
-<a href="../en/01-install.html">Install</a><a href="../en/02-hello.html">Hello, Zap</a>
+<a href="../en/01-install.html">Install</a><a href="../en/02-hello.html">Hello, Zepa</a>
 <a href="../en/04-functions.html">Functions</a><a href="../en/12-cli.html">CLI</a></div>
 <div><h5>Ecosystem</h5>
-<a href="https://github.com/ZapLang-Dev/zap-samples">Samples</a>
-<a href="https://github.com/ZapLang-Dev/zap-starter">API Starter</a>
-<a href="https://github.com/ZapLang-Dev/zap-vscode-extension">VS Code Extension</a>
-<a href="https://github.com/ZapLang-Dev/zap-packages">Packages</a></div>
+<a href="https://github.com/ZepaLang-Dev/zepa-samples">Samples</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-starter">API Starter</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-vscode-extension">VS Code Extension</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-packages">Packages</a></div>
 <div><h5>SDKs</h5>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-js">JavaScript</a>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-python">Python</a>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-go">Go</a>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-rust">Rust</a></div>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
 </div>
 <div class="fine">
-<div class="fine-main"><strong>Zap v2.11.19</strong><span class="fine-status"><i></i>B4 certified</span>
+<div class="fine-main"><strong>Zepa v2.11.19</strong><span class="fine-status"><i></i>B4 certified</span>
 <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
-<nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zap">hidecard/zap ↗</a><a href="https://github.com/ZapLang-Dev">ZapLang-Dev ↗</a></nav>
+<nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
 </div>
 </footer>
 <div class="modal" id="searchModal" role="dialog" aria-label="Search">
@@ -396,14 +396,14 @@ let textual: text = identity(&quot;zap&quot;)</code></pre></div>
 <div class="box"><input id="searchInput" type="search" placeholder="Search docs…" autocomplete="off">
 <div class="hits" id="searchHits"></div></div>
 </div>
-<script type="application/json" id="idx">[{"t": "1. Installing Zap", "u": "01-install.html", "x": " 1. Installing Zap Zap v2.11.19 — B4 certified (acceptance contract scope). The shipped CLI is still the Rust reference implementation ( self_hosted=false ); parser, type inference, and typed IR are partial. This book teaches the proven surface and says plainly where a limitation exists. In this chapter you will: 1. Choose an installation route (release binary or build from source). 2. Verify the "}, {"t": "2. Hello, Zap", "u": "02-hello.html", "x": " 2. Hello, Zap Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. In this chapter you will write, run, break, and fix your first programs, and learn the small set of rules that govern every Zap file: statements, indentation, comments, and printing. 2.1 The smallest program Create main.zp : zap say \"Hello, "}, {"t": "3. Variables and Values", "u": "03-variables.html", "x": " 3. Variables and Values Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Programs compute with values and remember them under names . This chapter covers binding with let , reassignment, the core value kinds, lists and maps, and the scope rules that decide where a name is visible. 3.1 Binding a name wit"}, {"t": "4. Functions", "u": "04-functions.html", "x": " 4. Functions Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Functions package a computation under a name so it can be reused, tested, and read at a glance. This chapter covers defining and calling functions, parameters and return values, local scope, recursion, and closures. 4.1 Defining and calling z"}, {"t": "5. Types", "u": "05-types.html", "x": " 5. Types Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); type inference is partial — this chapter teaches the annotated surface that is checked today and marks where inference is still limited. Every value has a kind — number, text, bool, list, map, and so on. The type checker uses those kinds to reject programs that would otherwis"}, {"t": "6. Control Flow", "u": "06-control.html", "x": " 6. Control Flow Control flow is how a program decides and repeats : run a block only if a condition holds, once per item, or until something changes. This lesson covers if / else , and , or , not , for , while , break , and continue . 6.1 Syntax at a glance Every block header ends with : ; the body is indented under it. zap if condition: say \"yes\" else: say \"no\" for item in list_or_range: say ite"}, {"t": "7. Modules", "u": "07-modules.html", "x": " 7. Modules A module is another Zap file whose functions your main file can use. This lesson splits a program into a helper file, util.zp , and a main file that imports it with import \"util.zp\" . 7.1 Syntax at a glance A module is an ordinary Zap file containing function definitions: zap fn shout(name): return upper(name) Another file brings those definitions in with one line at the top: zap impor"}, {"t": "8. Classes", "u": "08-classes.html", "x": " 8. Classes A class bundles data with the functions that belong with it. Each object made from the class carries its own data, and a method call runs the right function with that object's data. This lesson builds a counter and a small account. 8.1 Syntax at a glance zap class Counter: fn init(self): self.count = 0 fn inc(self): self.count = self.count + 1 class Counter: starts the class; its body "}, {"t": "9. Errors", "u": "09-errors.html", "x": " 9. Errors Files go missing and input makes no sense. Good programs decide in advance what happens then. This lesson covers raise , try / except , assert , and reading and writing JSON data safely. 9.1 Syntax at a glance zap try: risky_work() except err: say err Code in the try: block runs normally. If an error is raised inside it, execution jumps to except err: and err holds the error, here a mes"}, {"t": "10. Testing", "u": "10-testing.html", "x": " 10. Testing Testing means writing down what should happen, in code, so the computer can check it after every change. In Zap the building block is assert , and the project command is zap test . 10.1 Syntax and commands Form Meaning assert(condition, \"message\") Continue if condition is true; stop with message if it is false zap test Run the project's tests zap check Check the project without runnin"}, {"t": "11. Packages", "u": "11-packages.html", "x": " 11. Packages A manifest names the project and records what it depends on. In Zap that is zap.toml ; the exact resolved dependency set goes in zap.lock . This lesson also states the package gaps in v2.11.19 honestly. 11.1 Commands Command What it does zap init Create a new project skeleton, including zap.toml zap add <package Add a dependency to the project zap lock Resolve dependencies and write/"}, {"t": "12. The CLI", "u": "12-cli.html", "x": " 12. The CLI Running, checking, testing, and packaging all go through one program: zap . This lesson maps each command, a daily workflow, and the commands that do not exist yet. 12.1 Command table Command Purpose zap version Print the Zap version zap init Create a new project (template name: hello zap ) zap run main.zp Run a source file zap check Check the project without running it zap build Vali"}, {"t": "13. Specification and Status", "u": "13-spec.html", "x": " 13. Specification and Status This final lesson teaches you to judge claims about Zap — including ours. A specification says what the language promises; evidence shows how much is currently proven, versus planned, partial, or merely prepared. 13.1 Key terms Term Meaning Acceptance contract Behaviours a release must demonstrate B4 certified v2.11.19 passed that contract — within its scope, not beyo"}, {"t": "14. The Standard Library", "u": "14-stdlib.html", "x": " 14. The Standard Library A language is only as useful as the ready made tools it gives you. In Zap, those tools live in the standard library, often shortened to \"stdlib\": built in functions you can call without writing them yourself. This lesson explains what the stdlib is, how to read its catalog honestly, and how to use a few well known entries well. Honesty note. Zap v2.11.19 is B4 acceptance "}, {"t": "15. HTTP, JSON, and SQLite", "u": "15-http-json-sqlite.html", "x": " 15. HTTP, JSON, and SQLite Sooner or later a program must talk to the outside world: answer a web request, exchange data as JSON, or store records in a database. This lesson explains how Zap approaches those three jobs today — and, just as carefully, what Zap does not do yet. Knowing the boundary will save you from building on a promise nobody made. Honesty note. Zap v2.11.19 is B4 acceptance con"}, {"t": "16. Security", "u": "16-security.html", "x": " 16. Security Security is not a feature you add at the end. It is a set of habits: run untrusted code with restrictions, keep secrets out of source files, and never let user input rewrite your queries. This lesson teaches those habits for Zap, and separates what exists today from what is only proposed. Honesty note. Zap v2.11.19 is B4 acceptance contract certified, scope limited to the tested cont"}, {"t": "17. Frequently Asked Questions", "u": "17-faq.html", "x": " 17. Frequently Asked Questions Every honest project collects the same questions again and again. This lesson answers the most common Zap questions in one place, plainly, including the uncomfortable ones. If an answer here disappoints you, it is still better than discovering the truth after you have built on a misunderstanding. Honesty note. Zap v2.11.19 is B4 acceptance contract certified, scope "}, {"t": "18. Changelog", "u": "18-changelog.html", "x": " 18. Changelog A changelog is a project's memory. It records what shipped, what was proven, what changed under the reader's feet, and what was deliberately deferred. This final lesson teaches you to read Zap's changelog critically, using v2.11.19 as the worked example, so release announcements never mislead you. Honesty note. Zap v2.11.19 is B4 acceptance contract certified, scope limited to the t"}]</script>
+<script type="application/json" id="idx">[{"t": "1. Installing Zepa", "u": "01-install.html", "x": " 1. Installing Zepa Zepa v2.11.19 — B4 certified (acceptance contract scope). The shipped CLI is still the Rust reference implementation ( self_hosted=false ); parser, type inference, and typed IR are partial. This book teaches the proven surface and says plainly where a limitation exists. In this chapter you will: 1. Choose an installation route (release binary or build from source). 2. Verify the "}, {"t": "2. Hello, Zepa", "u": "02-hello.html", "x": " 2. Hello, Zepa Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. In this chapter you will write, run, break, and fix your first programs, and learn the small set of rules that govern every Zepa file: statements, indentation, comments, and printing. 2.1 The smallest program Create main.zp : zepa say \"Hello, "}, {"t": "3. Variables and Values", "u": "03-variables.html", "x": " 3. Variables and Values Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Programs compute with values and remember them under names . This chapter covers binding with let , reassignment, the core value kinds, lists and maps, and the scope rules that decide where a name is visible. 3.1 Binding a name wit"}, {"t": "4. Functions", "u": "04-functions.html", "x": " 4. Functions Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Functions package a computation under a name so it can be reused, tested, and read at a glance. This chapter covers defining and calling functions, parameters and return values, local scope, recursion, and closures. 4.1 Defining and calling z"}, {"t": "5. Types", "u": "05-types.html", "x": " 5. Types Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); type inference is partial — this chapter teaches the annotated surface that is checked today and marks where inference is still limited. Every value has a kind — number, text, bool, list, map, and so on. The type checker uses those kinds to reject programs that would otherwis"}, {"t": "6. Control Flow", "u": "06-control.html", "x": " 6. Control Flow Control flow is how a program decides and repeats : run a block only if a condition holds, once per item, or until something changes. This lesson covers if / else , and , or , not , for , while , break , and continue . 6.1 Syntax at a glance Every block header ends with : ; the body is indented under it. zepa if condition: say \"yes\" else: say \"no\" for item in list_or_range: say ite"}, {"t": "7. Modules", "u": "07-modules.html", "x": " 7. Modules A module is another Zepa file whose functions your main file can use. This lesson splits a program into a helper file, util.zp , and a main file that imports it with import \"util.zp\" . 7.1 Syntax at a glance A module is an ordinary Zepa file containing function definitions: zepa fn shout(name): return upper(name) Another file brings those definitions in with one line at the top: zepa impor"}, {"t": "8. Classes", "u": "08-classes.html", "x": " 8. Classes A class bundles data with the functions that belong with it. Each object made from the class carries its own data, and a method call runs the right function with that object's data. This lesson builds a counter and a small account. 8.1 Syntax at a glance zepa class Counter: fn init(self): self.count = 0 fn inc(self): self.count = self.count + 1 class Counter: starts the class; its body "}, {"t": "9. Errors", "u": "09-errors.html", "x": " 9. Errors Files go missing and input makes no sense. Good programs decide in advance what happens then. This lesson covers raise , try / except , assert , and reading and writing JSON data safely. 9.1 Syntax at a glance zepa try: risky_work() except err: say err Code in the try: block runs normally. If an error is raised inside it, execution jumps to except err: and err holds the error, here a mes"}, {"t": "10. Testing", "u": "10-testing.html", "x": " 10. Testing Testing means writing down what should happen, in code, so the computer can check it after every change. In Zepa the building block is assert , and the project command is zepa test . 10.1 Syntax and commands Form Meaning assert(condition, \"message\") Continue if condition is true; stop with message if it is false zepa test Run the project's tests zepa check Check the project without runnin"}, {"t": "11. Packages", "u": "11-packages.html", "x": " 11. Packages A manifest names the project and records what it depends on. In Zepa that is zepa.toml ; the exact resolved dependency set goes in zepa.lock . This lesson also states the package gaps in v2.11.19 honestly. 11.1 Commands Command What it does zepa init Create a new project skeleton, including zepa.toml zepa add <package Add a dependency to the project zepa lock Resolve dependencies and write/"}, {"t": "12. The CLI", "u": "12-cli.html", "x": " 12. The CLI Running, checking, testing, and packaging all go through one program: zepa . This lesson maps each command, a daily workflow, and the commands that do not exist yet. 12.1 Command table Command Purpose zepa version Print the Zepa version zepa init Create a new project (template name: hello zepa ) zepa run main.zp Run a source file zepa check Check the project without running it zepa build Vali"}, {"t": "13. Specification and Status", "u": "13-spec.html", "x": " 13. Specification and Status This final lesson teaches you to judge claims about Zepa — including ours. A specification says what the language promises; evidence shows how much is currently proven, versus planned, partial, or merely prepared. 13.1 Key terms Term Meaning Acceptance contract Behaviours a release must demonstrate B4 certified v2.11.19 passed that contract — within its scope, not beyo"}, {"t": "14. The Standard Library", "u": "14-stdlib.html", "x": " 14. The Standard Library A language is only as useful as the ready made tools it gives you. In Zepa, those tools live in the standard library, often shortened to \"stdlib\": built in functions you can call without writing them yourself. This lesson explains what the stdlib is, how to read its catalog honestly, and how to use a few well known entries well. Honesty note. Zepa v2.11.19 is B4 acceptance "}, {"t": "15. HTTP, JSON, and SQLite", "u": "15-http-json-sqlite.html", "x": " 15. HTTP, JSON, and SQLite Sooner or later a program must talk to the outside world: answer a web request, exchange data as JSON, or store records in a database. This lesson explains how Zepa approaches those three jobs today — and, just as carefully, what Zepa does not do yet. Knowing the boundary will save you from building on a promise nobody made. Honesty note. Zepa v2.11.19 is B4 acceptance con"}, {"t": "16. Security", "u": "16-security.html", "x": " 16. Security Security is not a feature you add at the end. It is a set of habits: run untrusted code with restrictions, keep secrets out of source files, and never let user input rewrite your queries. This lesson teaches those habits for Zepa, and separates what exists today from what is only proposed. Honesty note. Zepa v2.11.19 is B4 acceptance contract certified, scope limited to the tested cont"}, {"t": "17. Frequently Asked Questions", "u": "17-faq.html", "x": " 17. Frequently Asked Questions Every honest project collects the same questions again and again. This lesson answers the most common Zepa questions in one place, plainly, including the uncomfortable ones. If an answer here disappoints you, it is still better than discovering the truth after you have built on a misunderstanding. Honesty note. Zepa v2.11.19 is B4 acceptance contract certified, scope "}, {"t": "18. Changelog", "u": "18-changelog.html", "x": " 18. Changelog A changelog is a project's memory. It records what shipped, what was proven, what changed under the reader's feet, and what was deliberately deferred. This final lesson teaches you to read Zepa's changelog critically, using v2.11.19 as the worked example, so release announcements never mislead you. Honesty note. Zepa v2.11.19 is B4 acceptance contract certified, scope limited to the t"}]</script>
 <script>
 (function(){
 var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
 function setIcon(){if(themeBtn)themeBtn.textContent=root.dataset.theme==='dark'?'☀':'☾';}
 setIcon();
-if(themeBtn)themeBtn.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('zap-theme',t)}catch(e){}setIcon();};
+if(themeBtn)themeBtn.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('zepa-theme',t)}catch(e){}setIcon();};
 /* mobile drawer */
 var menu=document.getElementById('menuBtn'),side=document.getElementById('side'),scrim=document.getElementById('scrim');
 function drawer(open){if(side)side.classList.toggle('open',open);if(scrim)scrim.classList.toggle('open',open);}
@@ -412,8 +412,8 @@ if(scrim)scrim.onclick=function(){drawer(false);};
 /* reading progress */
 var bar=document.getElementById('progress');
 addEventListener('scroll',function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';},{passive:true});
-/* syntax highlight (zap/bash/json-ish) */
-var KW=/\b(fn|let|const|if|elif|else|for|while|return|break|continue|class|import|export|from|try|except|raise|in|and|or|not|true|false|none|self|async|await|match|echo|cd|git|cargo|zap)\b/g;
+/* syntax highlight (zepa/bash/json-ish) */
+var KW=/\b(fn|let|const|if|elif|else|for|while|return|break|continue|class|import|export|from|try|except|raise|in|and|or|not|true|false|none|self|async|await|match|echo|cd|git|cargo|zepa)\b/g;
 document.querySelectorAll('pre code').forEach(function(el){
   var text=el.textContent, out='', i=0;
   var re=/("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')|(#[^\n]*|\/\/[^\n]*)|(\b\d+(?:\.\d+)?\b)|([A-Za-z_][A-Za-z0-9_]*)(?=\s*\()|([A-Z][A-Za-z0-9_]*)/g, m, last=0;

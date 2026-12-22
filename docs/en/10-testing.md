@@ -1,17 +1,17 @@
 # 10. Testing
 
 Testing means writing down what *should* happen, in code, so the computer
-can check it after every change. In Zap the building block is `assert`, and
-the project command is `zap test`.
+can check it after every change. In Zepa the building block is `assert`, and
+the project command is `zepa test`.
 
 ## 10.1 Syntax and commands
 
 | Form | Meaning |
 |---|---|
 | `assert(condition, "message")` | Continue if `condition` is true; stop with `message` if it is false |
-| `zap test` | Run the project's tests |
-| `zap check` | Check the project without running it |
-| `zap run main.zp` | Run `main.zp` directly, assertions included |
+| `zepa test` | Run the project's tests |
+| `zepa check` | Check the project without running it |
+| `zepa run main.zp` | Run `main.zp` directly, assertions included |
 
 The condition is a boolean expression, usually a comparison. The message
 is what you will read when the test fails — write what was expected.
@@ -20,7 +20,7 @@ is what you will read when the test fails — write what was expected.
 
 **Step 1 — write a small function and one assertion.**
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -31,7 +31,7 @@ say "add tests passed"
 **Step 2 — run it.**
 
 ```bash
-zap run main.zp
+zepa run main.zp
 ```
 
 Output:
@@ -43,7 +43,7 @@ add tests passed
 **Step 3 — add edge cases.** One happy-path test is weak. Test zero,
 negatives, and the boundaries your function promises to handle:
 
-```zap
+```zepa
 fn add(a, b):
     return a + b
 
@@ -54,7 +54,7 @@ assert(add(100, 23) == 123, "add(100, 23) must be 123")
 say "add tests passed"
 ```
 
-**Step 4 — run the project tests** with `zap test`, after `zap check`
+**Step 4 — run the project tests** with `zepa test`, after `zepa check`
 passes. Checking first separates malformed code from wrong answers.
 
 **Step 5 — break it on purpose.** Change `return a + b` to `return a - b`
@@ -65,7 +65,7 @@ failing might test nothing. Restore the code afterwards.
 
 Assertions work for any boolean claim.
 
-```zap
+```zepa
 fn grade(score):
     if score >= 80:
         return "distinction"
@@ -105,14 +105,14 @@ Notice the pattern: for every boundary, test the value *on* it and the value
 2. Write a `grade`-style function with two boundaries; test on and just
    below each boundary.
 3. Break one function on purpose, observe the failure message, then restore
-   it and confirm `zap test` passes again.
-4. Checklist before sharing code: `zap check` clean, `zap test` passing,
+   it and confirm `zepa test` passes again.
+4. Checklist before sharing code: `zepa check` clean, `zepa test` passing,
    every assertion message names its expectation.
 
 ## 10.6 Summary
 
 - `assert(condition, "message")` stops the program when the claim is false.
-- `zap test` runs project tests; `zap check` first separates malformed code
+- `zepa test` runs project tests; `zepa check` first separates malformed code
   from wrong answers.
 - Test boundaries on both sides, and watch each test fail once on purpose.
 - A passing test proves only the cases you wrote — choose them well.
@@ -121,10 +121,10 @@ Notice the pattern: for every boundary, test the value *on* it and the value
 
 ---
 
-> **Honesty footer — Zap v2.11.19.** B4 certified within its
+> **Honesty footer — Zepa v2.11.19.** B4 certified within its
 > acceptance-contract scope only; parser, type checking, and typed IR are
 > still partial. The shipped CLI is the Rust reference implementation
 > (`self_hosted=false`), and native binary release assets are pending
 > verification — build from source if an asset is unavailable. A
-> `zap check --json` schema v1 is prepared; do not treat it as a shipped,
+> `zepa check --json` schema v1 is prepared; do not treat it as a shipped,
 > stable interface yet.

@@ -6,7 +6,7 @@ File ပျောက်တတ်တယ်၊ input က အဓိပ္ပာယ�
 
 ## 9.1 Syntax အကျဉ်း
 
-```zap
+```zepa
 try:
     risky_work()
 except err:
@@ -20,7 +20,7 @@ except err:
 
 Message နဲ့ error ကို ကိုယ်တိုင် raise လုပ်နိုင်တယ် —
 
-```zap
+```zepa
 raise "age must not be negative"
 ```
 
@@ -31,7 +31,7 @@ raise "age must not be negative"
 
 အဓိပ္ပာယ်မရှိတဲ့ input ကို ငြင်းတဲ့ function —
 
-```zap
+```zepa
 fn check_age(age):
     if age < 0:
         raise "age must not be negative"
@@ -40,7 +40,7 @@ fn check_age(age):
 
 `try` ထဲမှာ ခေါ်ပါ၊ ကောင်းတဲ့တန်ဖိုး အရင်၊ ပြီးတော့ ဆိုးတဲ့တန်ဖိုး —
 
-```zap
+```zepa
 try:
     say check_age(20)
     say check_age(-1)
@@ -72,7 +72,7 @@ message ရှိတယ်။ ပြီးရင် program က ဆက်သွ�
 `assert(condition, "message")` က အမြဲ မှန်ရမယ့် အချက်တွေ စစ်တယ်။
 False ဆို program က message နဲ့ ရပ်တယ် —
 
-```zap
+```zepa
 let scores = [10, 20, 30]
 assert(len(scores) == 3, "expected three scores")
 assert(scores[0] == 10, "first score is 10")
@@ -94,7 +94,7 @@ file ပျောက်တာလို မျှော်လင့်ထား�
 `json(value)` က JSON text လုပ်တယ်၊ `from_json(text)` က ပြန် parse လုပ်တယ်၊
 `write_text(path, text)` က file ရေးတယ်၊ `read_text(path)` က ဖတ်တယ် —
 
-```zap
+```zepa
 let task = {"id": 7, "title": "write docs"}
 write_text("task.json", json(task))
 
@@ -113,7 +113,7 @@ write docs
 Map က `task.json` ထဲမှာ JSON text ဖြစ်သွားတယ်၊ ဖတ်ပြီး parse လုပ်ရင်
 map ပြန်ရပြီး key နဲ့ index လုပ်တယ်။ အခု error သိတဲ့ ပုံစံ —
 
-```zap
+```zepa
 try:
     let text = read_text("missing.json")
     let data = from_json(text)
@@ -130,7 +130,7 @@ JSON ပျက်နေရင် `from_json` က တူညီတဲ့ `except` 
 
 အပြင် data က key တွေ မယုံခင် load ပြီးနောက် ပုံစံ စစ်ပါ —
 
-```zap
+```zepa
 let task = {"id": 7, "title": "write docs"}
 assert(task["id"] == 7, "task id round-trips")
 say upper(task["title"])
@@ -185,7 +185,7 @@ Print မလုပ်ခင် title က `"write docs"` နဲ့ တူတာ a
 
 [← Previous: 8. Classes](08-classes.md) · [Next: 10. Testing →](10-testing.md)
 
-> **Honesty note:** Zap v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference၊ typed IR၊ diagnostics က partial
 > ဖြစ်နေဆဲ၊ shipped CLI က Rust reference (`self_hosted=false`) ပါ။ Error
 > message ပုံစံက build အလိုက် ကွဲနိုင်လို့ စကားလုံးအတိအကျ မမှီခိုခင်

@@ -73,7 +73,7 @@ v2.11.19 မှာ အောက်ပါ ကန့်သတ်ချက်တွ
 - HTTP router contract နဲ့ host adapter ရှိပေမယ့် real socket မရှိသေးပါ။
 - SQLite parameterized query သာ သတ်မှတ်ထားပြီး SQL execution ကို
   အပြည့်အဝ သက်သေမပြရသေးပါ။
-- `ZAP_UNTRUSTED=1` restricted mode ရှိပေမယ့် `[permissions]` manifest က
+- `ZEPA_UNTRUSTED=1` restricted mode ရှိပေမယ့် `[permissions]` manifest က
   proposed သာ ဖြစ်ပြီး enforce မလုပ်ရသေးပါ။
 
 ဒီကန့်သတ်ချက်တွေကို သိထားရင် ကိုယ့် project ကို လက်ရှိ အခြေအနေနဲ့
@@ -92,7 +92,7 @@ version အသစ် ထွက်လာရင် အောက်ပါ အဆင
 
 စစ်ဆေးဖို့ သေးငယ်တဲ့ program တစ်ခု အမြဲ အသင့်ထားပါ။
 
-```zap
+```zepa
 fn check():
     let lessons = ["stdlib", "http", "security", "faq", "changelog"]
     return len(lessons)
@@ -122,7 +122,7 @@ say json({"version": "2.11.19", "lessons": check()})
 
 ## လေ့ကျင့်ခန်း
 
-1. ကိုယ့်စက်မှာ သုံးနေတဲ့ Zap version ကို စစ်ပြီး မှတ်ထားပါ။
+1. ကိုယ့်စက်မှာ သုံးနေတဲ့ Zepa version ကို စစ်ပြီး မှတ်ထားပါ။
 2. အဆင့် ၄ က စစ်ဆေးမှု program ကို ကိုယ့်စက်မှာ run ကြည့်ပါ။
 3. v2.11.19 ရဲ့ ကန့်သတ်ချက် လေးခုကို ကိုယ့်စကားနဲ့ ရေးပါ။
 4. ကိုယ့် platform အတွက် binary ရလား စစ်ပါ။
@@ -137,7 +137,7 @@ say json({"version": "2.11.19", "lessons": check()})
   အတွက် ရပါတယ်။ macOS x64 မပါပါ။
 - stdlib, HTTP, SQLite, permissions တို့မှာ ကန့်သတ်ချက်တွေ ရှိဆဲဖြစ်လို့
   changelog ကို သေချာ ဖတ်ပြီး project စီစဉ်ပါ။
-- ဒီသင်ခန်းစာနဲ့ Zap docs အခြေခံ လမ်းကြောင်း ပြီးဆုံးပါပြီ။
+- ဒီသင်ခန်းစာနဲ့ Zepa docs အခြေခံ လမ်းကြောင်း ပြီးဆုံးပါပြီ။
 
 ## နောက်သင်ခန်းစာ
 

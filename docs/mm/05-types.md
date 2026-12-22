@@ -1,6 +1,6 @@
 # 5. Types
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ type inference က **partial** ပါ —
 > ဒီအခန်းက ဒီနေ့ စစ်နေတဲ့ annotated surface ကို သင်ပြီး inference ကန့်သတ်
 > ရှိတဲ့နေရာ မှတ်သားမယ်။
@@ -14,12 +14,12 @@ program မrun ခင် reject လုပ်တယ်။ ဒီအခန်း�
 
 Failure နှစ်ခု နှိုင်းယှဉ်ပါ —
 
-```zap
+```zepa
 let total = 10 + "5"
 ```
 
 Check မရှိရင် ဒီကြောင်း execute လုပ်တဲ့အခါ — run အရှည်ကြီးထဲ နက်နက်မှာ
-ဖြစ်နိုင်တယ် — fail မယ်။ Check ရှိရင် `zap check` က ဘာမှ မrun ခင်
+ဖြစ်နိုင်တယ် — fail မယ်။ Check ရှိရင် `zepa check` က ဘာမှ မrun ခင်
 location နဲ့ ချက်ချင်း ပြောမယ်။ Type က error ကို အစောဆုံး၊ အစျေးအပေါဆုံး
 နေရာကို ရွေ့ပေးတယ်။
 
@@ -27,9 +27,9 @@ location နဲ့ ချက်ချင်း ပြောမယ်။ Type က
 
 နာမည်နောက်မှာ `:` ခြားပြီး kind ရေးပါ —
 
-```zap
+```zepa
 let value: number = 1 + 2
-let title: text = "Zap"
+let title: text = "Zepa"
 let ready: bool = true
 say value
 say title
@@ -39,7 +39,7 @@ say ready
 Checker က right-hand side က annotation နဲ့ ကိုက်မကိုက် စစ်တယ်။
 ဒါကို reject လုပ်မယ် —
 
-```zap
+```zepa
 let value: number = "two"   # type error: text is not a number
 ```
 
@@ -51,7 +51,7 @@ annotation မှားသွားရင် comment လိမ်မနေဘဲ
 Parameter နဲ့ return kind နှစ်ခုလုံး annotate နိုင်တယ်၊ `->` က return kind
 စတယ် —
 
-```zap
+```zepa
 fn double(value: number) -> number:
     return value * 2
 
@@ -70,7 +70,7 @@ Output —
 
 Annotation ရှိရင် call site က အမှားတွေ ဖမ်းမိတယ် —
 
-```zap
+```zepa
 fn need_number(value: number) -> number:
     return value + 1
 
@@ -79,7 +79,7 @@ let answer: number = need_number("bad")   # type error at the call
 
 Result သုံးပုံ အမှားလည်း ဖမ်းမိတယ် —
 
-```zap
+```zepa
 fn double(value: number) -> number:
     return value * 2
 
@@ -95,15 +95,15 @@ Function boundary ကို အရင် annotate ပါ — parameter/return �
 `list<T>` က element အကုန် `T` ဖြစ်တဲ့ list၊ `map<K, V>` က key kind `K`၊
 value kind `V` —
 
-```zap
+```zepa
 let values: list<number> = [10, 20, 30]
 let second: number = values[1]
 
 let grid: list<list<number>> = [[1, 2], [7, 8]]
 let cell: number = grid[1][0]
 
-let scores: map<text, number> = {"zap": 42}
-let score: number = scores["zap"]
+let scores: map<text, number> = {"zepa": 42}
+let score: number = scores["zepa"]
 
 say second
 say cell
@@ -120,12 +120,12 @@ Output —
 
 Element kind က indexing ကနေတဆင့် ပျံ့တယ်၊ ဒါတွေကို reject လုပ်မယ် —
 
-```zap
+```zepa
 let values: list<number> = [1, 2]
 let first: text = values[0]          # type error
 
-let scores: map<text, number> = {"zap": 42}
-let label: text = scores["zap"]      # type error
+let scores: map<text, number> = {"zepa": 42}
+let label: text = scores["zepa"]      # type error
 ```
 
 Uniform kind annotate ထားတဲ့နေရာမှာ mixed-kind list literal လည်း error ပါ။
@@ -136,7 +136,7 @@ model လုပ်ပါ — ပုံစံက reader/checker နှစ်ခ�
 
 Kind နှစ်ခုက "maybe" နဲ့ "either" ကို explicit ကိုယ်စားပြုတယ် —
 
-```zap
+```zepa
 let maybe: option<number> = some(7)
 let outcome: result<number> = ok(1)
 ```
@@ -148,8 +148,8 @@ let outcome: result<number> = ok(1)
 
 Annotation ကို constructor argument နဲ့ စစ်တယ် —
 
-```zap
-let maybe: option<number> = some("zap")   # type error: text in option<number>
+```zepa
+let maybe: option<number> = some("zepa")   # type error: text in option<number>
 ```
 
 `none`-or-value နဲ့ sentinel number ထက် `option`/`result` ကို ဦးစားပေးပါ —
@@ -161,7 +161,7 @@ checker က payload kind ကို ရိုးသားအောင် ထိ�
 `if ... then ... else ...` expression က value ထုတ်ပြီး branch နှစ်ခုလုံး
 kind တူရမယ် —
 
-```zap
+```zepa
 let value: number = if true then 1 else 2
 say value
 ```
@@ -181,13 +181,13 @@ Branch တစ်ခု text၊ တစ်ခု number ဆို annotation check
 Function တချို့က kind တိုင်းအတွက် အလုပ်လုပ်တယ်။ Identity function က
 classic example — ဝင်တာ ထွက်တာ kind တူတူပဲ —
 
-```zap
+```zepa
 let numeric: number = identity(1)
-let textual: text = identity("zap")
+let textual: text = identity("zepa")
 ```
 
 Checker က call ကနေတဆင့် kind ကို track လုပ်တယ် — `identity(1)` number၊
-`identity("zap")` text၊ တစ်ခုခုကို annotation မှားထဲ assign ရင် error။
+`identity("zepa")` text၊ တစ်ခုခုကို annotation မှားထဲ assign ရင် error။
 Generic *constraint* (ဥပမာ "နှိုင်းယှဉ်လို့ရတဲ့ kind တိုင်း") က ကန့်သတ်
 ရှိနေဆဲ — 5.9 ကြည့်ပါ။
 
@@ -196,11 +196,11 @@ Generic *constraint* (ဥပမာ "နှိုင်းယှဉ်လို�
 Project ပေါ် checker run ပါ —
 
 ```bash
-zap check
+zepa check
 ```
 
 Type failure က human ပုံစံမှာ location/message ပြောတယ်၊ machine ပုံစံ
-(`zap check --json`) မှာ stable code (`ZAP-TYPE-001`)၊ kind `TypeError`၊
+(`zepa check --json`) မှာ stable code (`ZEPA-TYPE-001`)၊ kind `TypeError`၊
 severity, file, line, column နဲ့ JSON အဖြစ် တူညီတဲ့ အချက်အလက်ပဲ။
 Diagnostic ကို ဒီအစဉ်နဲ့ ဖတ်ပါ —
 
@@ -252,13 +252,13 @@ valid ဆက်ဖြစ်နေမယ်။
 1. `fn area(width: number, height: number) -> number` annotate ပြီး text
    argument နဲ့ call ပါ။ Diagnostic ဖတ်ပြီး call ပြင်ပါ။
 2. `let prices: list<number> = [5, 15, 25]` နဲ့ annotated parameter/return
-   ပါတဲ့ `total` function ကြေညာပါ။ `zap check` နဲ့ စစ်ပါ။
+   ပါတဲ့ `total` function ကြေညာပါ။ `zepa check` နဲ့ စစ်ပါ။
 3. User ကို `map<text, text>` model လုပ်ပြီး age number သိမ်းကြည့်ပါ။
    Checker ဘာပြောလဲ၊ age ကို ရိုးသားအောင် ဘယ်လို model လုပ်မလဲ။
 4. တွေ့တဲ့ score အတွက် `some(...)`၊ မဟုတ်ရင် empty option ပြန်ပေးတဲ့
    `option<number>` return function ရေးပါ။ `option_is_some`/`option_is_none`
    နဲ့ path နှစ်ခုလုံး test ပါ။
-5. အခန်း ၄ program တစ်ခုယူပြီး `zap check` diagnostic မရှိဘဲ pass တဲ့အထိ
+5. အခန်း ၄ program တစ်ခုယူပြီး `zepa check` diagnostic မရှိဘဲ pass တဲ့အထိ
    boundary annotation ထည့်ပါ။
 
 ## 5.12 အကျဉ်းချုပ်
@@ -269,6 +269,6 @@ valid ဆက်ဖြစ်နေမယ်။
   indexing/constructor ကနေတဆင့် သယ်တယ်။
 - Conditional expression branch တွေ kind တူရမယ်။
 - v2.11.19 မှာ inference partial — boundary annotate ပါ၊ limit ထိတဲ့ ပုံစံ
-  ရိုးရှင်းအောင် လုပ်ပါ၊ script ကို `zap check` exit code ပေါ် gate ပါ။
+  ရိုးရှင်းအောင် လုပ်ပါ၊ script ကို `zepa check` exit code ပေါ် gate ပါ။
 
 နောက် — control flow အသေးစိတ် (အခန်း ၆)၊ ပြီးရင် modules, classes, errors။

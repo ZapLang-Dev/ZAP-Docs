@@ -1,6 +1,6 @@
 # 3. Variables and Values
 
-> **Zap v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
+> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
 > the Rust reference (`self_hosted=false`); parser/type/typed IR partial.
 
 Programs compute with *values* and remember them under *names*. This chapter
@@ -9,8 +9,8 @@ maps, and the scope rules that decide where a name is visible.
 
 ## 3.1 Binding a name with `let`
 
-```zap
-let name = "Zap"
+```zepa
+let name = "Zepa"
 let count = 1
 say name
 say count
@@ -19,7 +19,7 @@ say count
 Output:
 
 ```text
-Zap
+Zepa
 1
 ```
 
@@ -37,7 +37,7 @@ Naming rules of thumb:
 
 A bound name can be given a new value with plain `=`:
 
-```zap
+```zepa
 let count = 1
 count = count + 1
 count = count + 1
@@ -55,14 +55,14 @@ store the result back under `count`. It is an update, not an equation.
 
 You cannot reassign a name that was never bound, and you cannot use a name
 before its `let`. Both are errors, caught before or at run time with a
-location — Zap never silently creates a variable for you.
+location — Zepa never silently creates a variable for you.
 
 ## 3.3 The core value kinds
 
-```zap
+```zepa
 let whole = 42              # number (integer-valued)
 let price = 9.5             # number (fractional)
-let title = "Zap"           # text
+let title = "Zepa"           # text
 let ready = true            # bool: true or false
 let nothing = none          # none: the absence of a value
 let scores = [10, 20, 30]   # list
@@ -81,8 +81,8 @@ let user = {"name": "Aye", "age": 30}   # map
 - **list** — ordered, index from `0`: `scores[0]` is `10`, `len(scores)` is `3`.
 - **map** — key/value pairs; read with the key: `user["name"]` is `"Aye"`.
 
-```zap
-let title = "Zap"
+```zepa
+let title = "Zepa"
 say len(title)
 say starts_with(title, "Z")
 say upper(title)
@@ -97,7 +97,7 @@ Output:
 ```text
 3
 true
-ZAP
+ZEPA
 40
 3
 ```
@@ -107,9 +107,9 @@ ZAP
 Lists grow by concatenation — build a new list rather than mutating in place
 when you want the old one preserved:
 
-```zap
+```zepa
 let tasks = []
-tasks = tasks + ["learn zap"]
+tasks = tasks + ["learn zepa"]
 tasks = tasks + ["build a sample"]
 say len(tasks)
 say tasks[1]
@@ -124,14 +124,14 @@ build a sample
 
 Indexing past the end is an error, not `none`:
 
-```zap
+```zepa
 let xs = [1, 2]
 say xs[5]    # error: index out of range
 ```
 
 Guard with `len` when the size is not known in advance:
 
-```zap
+```zepa
 let xs = [1, 2]
 let i = 5
 if i < len(xs):
@@ -145,7 +145,7 @@ a list of lists.
 
 ## 3.5 Working with maps
 
-```zap
+```zepa
 let user = {"name": "Aye", "age": 30}
 say user["name"]
 say user["age"] + 1
@@ -164,12 +164,12 @@ Aye
   deterministic output you can diff, store, or send.
 - Reading a missing key is an error. If a key may be absent, design the data
   so the key is always present (with `none` when empty), instead of probing.
-- Maps are how Zap represents records and JSON objects; a list of maps is
+- Maps are how Zepa represents records and JSON objects; a list of maps is
   the usual shape for tabular data:
 
-```zap
+```zepa
 let tasks = [
-    {"id": 1, "title": "learn zap", "done": true},
+    {"id": 1, "title": "learn zepa", "done": true},
     {"id": 2, "title": "build a sample", "done": false}
 ]
 say tasks[0]["title"]
@@ -180,7 +180,7 @@ say tasks[1]["done"]
 
 A name bound inside a block or function is local to it:
 
-```zap
+```zepa
 let total = 10
 if total > 5:
     let label = "big"
@@ -196,7 +196,7 @@ value in the smallest scope that needs it.
 
 ## 3.7 A worked example: score summary
 
-```zap
+```zepa
 let scores = [10, 20, 30, 40]
 let total = 0
 for score in scores:

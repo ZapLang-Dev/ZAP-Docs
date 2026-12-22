@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zap Playground — Zap Docs</title>
-<meta name="description" content="Try a small subset of Zap in your browser with an honest preview evaluator, then run real programs with zap run main.zp.">
-<meta property="og:title" content="Zap Playground — Zap Docs">
-<meta property="og:description" content="Try a small subset of Zap in your browser with an honest preview evaluator, then run real programs with zap run main.zp.">
+<title>Zepa Playground — Zepa Docs</title>
+<meta name="description" content="Try a small subset of Zepa in your browser with an honest preview evaluator, then run real programs with zepa run main.zp.">
+<meta property="og:title" content="Zepa Playground — Zepa Docs">
+<meta property="og:description" content="Try a small subset of Zepa in your browser with an honest preview evaluator, then run real programs with zepa run main.zp.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z' fill='%23f5b301'/%3E%3C/svg%3E">
-<script>(function(){try{var t=localStorage.getItem('zap-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+<script>(function(){try{var t=localStorage.getItem('zepa-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 <style>
 *{box-sizing:border-box}
 :root{--bg:#fff;--bg2:#f6f7f9;--card:#fff;--tx:#1a1d23;--mut:#5c6470;--line:#e4e7ec;--acc:#7c3aed;--acc-tx:#6d28d9;--amber:#f5b301;--code-bg:#0f1222;--code-tx:#e6e9ff;--chip:#f0eafd;--shadow:0 12px 40px rgba(16,18,40,.10);--header:60px}
@@ -215,22 +215,22 @@ html[data-theme=dark] .pg-btn.primary{color:#14101f}
 <div id="progress"></div>
 <header class="top">
 <button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
-<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zap<span class="ver">v2.11.19</span></a>
+<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.11.19</span></a>
 <nav class="topnav" aria-label="Main">
 <a href="../en/01-install.html">Learn</a>
 <a href="playground.html" aria-current="page">Playground</a>
 <a href="../en/14-stdlib.html">Reference</a>
-<a href="https://github.com/ZapLang-Dev/zap-samples">Samples</a>
-<a href="https://github.com/ZapLang-Dev">GitHub</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-samples">Samples</a>
+<a href="https://github.com/ZepaLang-Dev">GitHub</a>
 </nav>
 <div class="spacer"></div>
 <button class="searchbtn" id="searchBtn" type="button">⌕ <span>Search docs</span><kbd>Ctrl K</kbd></button>
 <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle theme">☾</button>
 <a class="langbtn" href="../mm/playground.html">မြန်မာ</a>
 </header>
-<div class="layout pg-layout"><aside class="side" id="side" aria-label="Lessons"><h4>Getting Started</h4><a href="01-install.html"><span class="n">01</span>Installing Zap</a><a class="" href="02-hello.html"><span class="n">02</span>Hello, Zap</a><a class="on" href="playground.html" aria-current="page"><span class="n">▶</span>Playground</a><h4>The Language</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Building Projects</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing</a><a class="" href="11-packages.html"><span class="n">11</span>Packages</a><a class="" href="12-cli.html"><span class="n">12</span>The CLI</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification and Status</a><a class="" href="14-stdlib.html"><span class="n">14</span>Standard Library</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON and SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security and Permissions</a><h4>Help</h4><a class="" href="17-faq.html"><span class="n">17</span>FAQ</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog Guide</a></aside><main class="doc pg-main" id="content"><div class="crumbs"><a href="../index.html">Zap Docs</a> / Playground</div><h1 id="zap-playground">Zap Playground</h1>
-<p class="pg-lead">Write a little Zap, press <strong>Run</strong>, and see the output — right here, with nothing to install. When you are ready for the real thing, download your code as <code>main.zp</code> and run it with the Zap CLI.</p>
-<div class="callout warn"><div class="callout-title">Preview evaluator — read this first</div><p><strong>Preview evaluator — subset only, not the Zap compiler; run real programs with <code>zap run main.zp</code>.</strong> There is no Zap WASM compiler in this page. A small JavaScript evaluator runs only the documented subset below; anything outside it stops with a clear error instead of pretending to work.</p></div>
+<div class="layout pg-layout"><aside class="side" id="side" aria-label="Lessons"><h4>Getting Started</h4><a href="01-install.html"><span class="n">01</span>Installing Zepa</a><a class="" href="02-hello.html"><span class="n">02</span>Hello, Zepa</a><a class="on" href="playground.html" aria-current="page"><span class="n">▶</span>Playground</a><h4>The Language</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Building Projects</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing</a><a class="" href="11-packages.html"><span class="n">11</span>Packages</a><a class="" href="12-cli.html"><span class="n">12</span>The CLI</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification and Status</a><a class="" href="14-stdlib.html"><span class="n">14</span>Standard Library</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON and SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security and Permissions</a><h4>Help</h4><a class="" href="17-faq.html"><span class="n">17</span>FAQ</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog Guide</a></aside><main class="doc pg-main" id="content"><div class="crumbs"><a href="../index.html">Zepa Docs</a> / Playground</div><h1 id="zepa-playground">Zepa Playground</h1>
+<p class="pg-lead">Write a little Zepa, press <strong>Run</strong>, and see the output — right here, with nothing to install. When you are ready for the real thing, download your code as <code>main.zp</code> and run it with the Zepa CLI.</p>
+<div class="callout warn"><div class="callout-title">Preview evaluator — read this first</div><p><strong>Preview evaluator — subset only, not the Zepa compiler; run real programs with <code>zepa run main.zp</code>.</strong> There is no Zepa WASM compiler in this page. A small JavaScript evaluator runs only the documented subset below; anything outside it stops with a clear error instead of pretending to work.</p></div>
 <div class="pg-toolbar">
 <label for="pgExample">Example</label>
 <select class="pg-select" id="pgExample"></select>
@@ -242,7 +242,7 @@ html[data-theme=dark] .pg-btn.primary{color:#14101f}
 <div class="pg-grid">
 <section class="pg-panel" aria-label="main.zp">
 <div class="pg-bar"><span>main.zp</span><span class="pg-meta" id="pgMeta"></span></div>
-<div class="pg-editor"><div class="pg-gutter" id="pgGutter" aria-hidden="true"></div><textarea id="pgCode" aria-label="Zap code editor (main.zp)" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea></div>
+<div class="pg-editor"><div class="pg-gutter" id="pgGutter" aria-hidden="true"></div><textarea id="pgCode" aria-label="Zepa code editor (main.zp)" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea></div>
 </section>
 <section class="pg-panel" aria-label="Output">
 <div class="pg-bar"><span>Output</span><span class="pg-status" id="pgStatus"></span></div>
@@ -257,7 +257,7 @@ html[data-theme=dark] .pg-btn.primary{color:#14101f}
 <li>Arithmetic <code>+</code> <code>-</code> <code>*</code>, parentheses, and text joining with <code>+</code></li>
 <li>Comparisons <code>==</code> <code>!=</code> <code>&lt;</code> <code>&lt;=</code> <code>&gt;</code> <code>&gt;=</code>, plus <code>and</code> / <code>or</code> / <code>not</code></li>
 <li><code>if</code> / <code>elif</code> / <code>else</code> and <code>for item in list:</code> (with <code>break</code> / <code>continue</code>)</li>
-<li>List literals <code>[1, 2, 3]</code>, map literals <code>{"name": "Zap"}</code>, and indexing <code>items[0]</code> / <code>user["name"]</code></li>
+<li>List literals <code>[1, 2, 3]</code>, map literals <code>{"name": "Zepa"}</code>, and indexing <code>items[0]</code> / <code>user["name"]</code></li>
 <li>Builtins <code>len</code>, <code>upper</code>, <code>starts_with</code>, <code>json</code> — and <code>#</code> comments</li>
 </ul></div>
 <div class="pg-card"><h3>What it does not support</h3><ul>
@@ -268,32 +268,32 @@ html[data-theme=dark] .pg-btn.primary{color:#14101f}
 </ul></div>
 </div>
 <h2 id="run-it-for-real">Run it for real</h2>
-<p>The preview is for learning the shape of the language. The real compiler checks types, runs the full standard library, and builds native binaries. Save your program as <code>main.zp</code> (the <strong>Download .zp</strong> button does exactly that), <a href="01-install.html">install Zap</a>, then:</p>
-<div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zap run main.zp</code></pre></div>
-<div class="pager"><a href="01-install.html"><small>← Previous</small>1. Installing Zap</a><a class="next" href="02-hello.html"><small>Next →</small>2. Hello, Zap</a></div>
-<p class="editline"><a href="https://github.com/ZapLang-Dev/ZAP-Docs">Found a mistake? Edit this page on GitHub</a></p></main></div><div class="scrim" id="scrim"></div>
+<p>The preview is for learning the shape of the language. The real compiler checks types, runs the full standard library, and builds native binaries. Save your program as <code>main.zp</code> (the <strong>Download .zp</strong> button does exactly that), <a href="01-install.html">install Zepa</a>, then:</p>
+<div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zepa run main.zp</code></pre></div>
+<div class="pager"><a href="01-install.html"><small>← Previous</small>1. Installing Zepa</a><a class="next" href="02-hello.html"><small>Next →</small>2. Hello, Zepa</a></div>
+<p class="editline"><a href="https://github.com/ZepaLang-Dev/Zepa-Docs">Found a mistake? Edit this page on GitHub</a></p></main></div><div class="scrim" id="scrim"></div>
 <footer class="site">
 <div class="cols">
-<div><a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zap</a>
+<div><a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa</a>
 <p style="color:var(--mut);font-size:14.5px;max-width:340px">A simple AI-native language for AI-agent and backend applications.</p></div>
 <div><h5>Learn</h5>
-<a href="../en/01-install.html">Install</a><a href="../en/02-hello.html">Hello, Zap</a>
+<a href="../en/01-install.html">Install</a><a href="../en/02-hello.html">Hello, Zepa</a>
 <a href="../en/04-functions.html">Functions</a><a href="../en/12-cli.html">CLI</a><a href="../en/playground.html">Playground</a></div>
 <div><h5>Ecosystem</h5>
-<a href="https://github.com/ZapLang-Dev/zap-samples">Samples</a>
-<a href="https://github.com/ZapLang-Dev/zap-starter">API Starter</a>
-<a href="https://github.com/ZapLang-Dev/zap-vscode-extension">VS Code Extension</a>
-<a href="https://github.com/ZapLang-Dev/zap-packages">Packages</a></div>
+<a href="https://github.com/ZepaLang-Dev/zepa-samples">Samples</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-starter">API Starter</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-vscode-extension">VS Code Extension</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-packages">Packages</a></div>
 <div><h5>SDKs</h5>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-js">JavaScript</a>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-python">Python</a>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-go">Go</a>
-<a href="https://github.com/ZapLang-Dev/zap-sdk-rust">Rust</a></div>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
 </div>
 <div class="fine">
-<div class="fine-main"><strong>Zap v2.11.19</strong><span class="fine-status"><i></i>B4 certified</span>
+<div class="fine-main"><strong>Zepa v2.11.19</strong><span class="fine-status"><i></i>B4 certified</span>
 <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
-<nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zap">hidecard/zap ↗</a><a href="https://github.com/ZapLang-Dev">ZapLang-Dev ↗</a></nav>
+<nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
 </div>
 </footer>
 <div class="modal" id="searchModal" role="dialog" aria-label="Search">
@@ -301,16 +301,16 @@ html[data-theme=dark] .pg-btn.primary{color:#14101f}
 <div class="box"><input id="searchInput" type="search" placeholder="Search docs…" autocomplete="off">
 <div class="hits" id="searchHits"></div></div>
 </div>
-<script type="application/json" id="idx">[{"t": "Zap Playground", "u": "playground.html", "x": "Try Zap in the browser: preview evaluator subset only, not the Zap compiler. let say fn return if else for list map len upper starts_with json. Run real programs with zap run main.zp."}, {"t": "1. Installing Zap", "u": "01-install.html", "x": " 1. Installing Zap Zap v2.11.19 — B4 certified (acceptance contract scope). The shipped CLI is still the Rust reference implementation ( self_hosted=false ); parser, type inference, and typed IR are partial. This book teaches the proven surface and says plainly where a limitation exists. In this chapter you will: 1. Choose an installation route (release binary or build from source). 2. Verify the "}, {"t": "2. Hello, Zap", "u": "02-hello.html", "x": " 2. Hello, Zap Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. In this chapter you will write, run, break, and fix your first programs, and learn the small set of rules that govern every Zap file: statements, indentation, comments, and printing. 2.1 The smallest program Create main.zp : zap say \"Hello, "}, {"t": "3. Variables and Values", "u": "03-variables.html", "x": " 3. Variables and Values Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Programs compute with values and remember them under names . This chapter covers binding with let , reassignment, the core value kinds, lists and maps, and the scope rules that decide where a name is visible. 3.1 Binding a name wit"}, {"t": "4. Functions", "u": "04-functions.html", "x": " 4. Functions Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Functions package a computation under a name so it can be reused, tested, and read at a glance. This chapter covers defining and calling functions, parameters and return values, local scope, recursion, and closures. 4.1 Defining and calling z"}, {"t": "5. Types", "u": "05-types.html", "x": " 5. Types Zap v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); type inference is partial — this chapter teaches the annotated surface that is checked today and marks where inference is still limited. Every value has a kind — number, text, bool, list, map, and so on. The type checker uses those kinds to reject programs that would otherwis"}, {"t": "6. Control Flow", "u": "06-control.html", "x": " 6. Control Flow Control flow is how a program decides and repeats : run a block only if a condition holds, once per item, or until something changes. This lesson covers if / else , and , or , not , for , while , break , and continue . 6.1 Syntax at a glance Every block header ends with : ; the body is indented under it. zap if condition: say \"yes\" else: say \"no\" for item in list_or_range: say ite"}, {"t": "7. Modules", "u": "07-modules.html", "x": " 7. Modules A module is another Zap file whose functions your main file can use. This lesson splits a program into a helper file, util.zp , and a main file that imports it with import \"util.zp\" . 7.1 Syntax at a glance A module is an ordinary Zap file containing function definitions: zap fn shout(name): return upper(name) Another file brings those definitions in with one line at the top: zap impor"}, {"t": "8. Classes", "u": "08-classes.html", "x": " 8. Classes A class bundles data with the functions that belong with it. Each object made from the class carries its own data, and a method call runs the right function with that object's data. This lesson builds a counter and a small account. 8.1 Syntax at a glance zap class Counter: fn init(self): self.count = 0 fn inc(self): self.count = self.count + 1 class Counter: starts the class; its body "}, {"t": "9. Errors", "u": "09-errors.html", "x": " 9. Errors Files go missing and input makes no sense. Good programs decide in advance what happens then. This lesson covers raise , try / except , assert , and reading and writing JSON data safely. 9.1 Syntax at a glance zap try: risky_work() except err: say err Code in the try: block runs normally. If an error is raised inside it, execution jumps to except err: and err holds the error, here a mes"}, {"t": "10. Testing", "u": "10-testing.html", "x": " 10. Testing Testing means writing down what should happen, in code, so the computer can check it after every change. In Zap the building block is assert , and the project command is zap test . 10.1 Syntax and commands Form Meaning assert(condition, \"message\") Continue if condition is true; stop with message if it is false zap test Run the project's tests zap check Check the project without runnin"}, {"t": "11. Packages", "u": "11-packages.html", "x": " 11. Packages A manifest names the project and records what it depends on. In Zap that is zap.toml ; the exact resolved dependency set goes in zap.lock . This lesson also states the package gaps in v2.11.19 honestly. 11.1 Commands Command What it does zap init Create a new project skeleton, including zap.toml zap add <package Add a dependency to the project zap lock Resolve dependencies and write/"}, {"t": "12. The CLI", "u": "12-cli.html", "x": " 12. The CLI Running, checking, testing, and packaging all go through one program: zap . This lesson maps each command, a daily workflow, and the commands that do not exist yet. 12.1 Command table Command Purpose zap version Print the Zap version zap init Create a new project (template name: hello zap ) zap run main.zp Run a source file zap check Check the project without running it zap build Vali"}, {"t": "13. Specification and Status", "u": "13-spec.html", "x": " 13. Specification and Status This final lesson teaches you to judge claims about Zap — including ours. A specification says what the language promises; evidence shows how much is currently proven, versus planned, partial, or merely prepared. 13.1 Key terms Term Meaning Acceptance contract Behaviours a release must demonstrate B4 certified v2.11.19 passed that contract — within its scope, not beyo"}, {"t": "Standard Library", "u": "14-stdlib.html", "x": " Standard Library Builtins are catalogued (68 in catalog, docs index 71 — parity gate prepared). Domains: text, collections, filesystem, JSON, process, network, encoding, regex. zap say upper(\"zap\") say len([1, 2, 3]) say json({\"ok\": true}) say starts_with(\"zap lang\", \"zap\") Pure builtins have no side effects; external io builtins (file, network, process) need permission — see Security lesson. upp"}, {"t": "HTTP, JSON and SQLite", "u": "15-http-json-sqlite.html", "x": " HTTP, JSON and SQLite One application path: JSON in, router contract, parameterized SQLite spec. No real socket in Zap yet — a host adapter translates HTTP into route() calls (sample: ZapLang Dev/zap samples json api). zap fn respond(status, body): return {\"status\": status, \"content_type\": \"application/json\", \"body\": json(body)} fn route(method, path, body): if path == \"/health\": return respond(2"}, {"t": "Security and Permissions", "u": "16-security.html", "x": " Security and Permissions Safe by default: file, network and process access are explicit permissions in the manifest, not ambient. AI agent code runs with least privilege. toml [permissions] filesystem = [\"./data\"] network = [] process = false Rules: never embed secrets in source; validate JSON input shape before use (400 on missing fields); parameterized SQL only; deterministic lockfile + checksu"}, {"t": "FAQ", "u": "17-faq.html", "x": " FAQ Is Zap production ready? B4 acceptance contract certified (v2.11.19); shipped CLI is still Rust reference, self_hosted=false . Parser/type/typed IR partial. Do I need Rust? Building from source today; native binary assets for v2.11.19 pending verification. Web framework? Aside until language/compiler maturity advances. HTTP path is router contract + host adapter. Where are samples? ZapLang De"}, {"t": "Changelog Guide", "u": "18-changelog.html", "x": " Changelog Guide Read CHANGELOG per release; version surfaces must stay consistent (Cargo, editors, README, SECURITY, matrices, release notes — validator enforced). v2.11.19 (2026 12 19): B4 acceptance contract certified; genuine Zap produced seed evidence Linux/Windows/macOS; VM 66/66, builtins 31/31, lowering 1263. Deferred: shipped CLI self hosting, stdlib catalog entries, native assets verific"}]</script>
-<script id="zap-evaluator">
-/* Zap Playground preview evaluator.
-   A small, documented JavaScript evaluator for a SUBSET of Zap only.
-   This is NOT the Zap compiler and there is no Zap WASM compiler here.
+<script type="application/json" id="idx">[{"t": "Zepa Playground", "u": "playground.html", "x": "Try Zepa in the browser: preview evaluator subset only, not the Zepa compiler. let say fn return if else for list map len upper starts_with json. Run real programs with zepa run main.zp."}, {"t": "1. Installing Zepa", "u": "01-install.html", "x": " 1. Installing Zepa Zepa v2.11.19 — B4 certified (acceptance contract scope). The shipped CLI is still the Rust reference implementation ( self_hosted=false ); parser, type inference, and typed IR are partial. This book teaches the proven surface and says plainly where a limitation exists. In this chapter you will: 1. Choose an installation route (release binary or build from source). 2. Verify the "}, {"t": "2. Hello, Zepa", "u": "02-hello.html", "x": " 2. Hello, Zepa Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. In this chapter you will write, run, break, and fix your first programs, and learn the small set of rules that govern every Zepa file: statements, indentation, comments, and printing. 2.1 The smallest program Create main.zp : zepa say \"Hello, "}, {"t": "3. Variables and Values", "u": "03-variables.html", "x": " 3. Variables and Values Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Programs compute with values and remember them under names . This chapter covers binding with let , reassignment, the core value kinds, lists and maps, and the scope rules that decide where a name is visible. 3.1 Binding a name wit"}, {"t": "4. Functions", "u": "04-functions.html", "x": " 4. Functions Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); parser/type/typed IR partial. Functions package a computation under a name so it can be reused, tested, and read at a glance. This chapter covers defining and calling functions, parameters and return values, local scope, recursion, and closures. 4.1 Defining and calling z"}, {"t": "5. Types", "u": "05-types.html", "x": " 5. Types Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI is the Rust reference ( self_hosted=false ); type inference is partial — this chapter teaches the annotated surface that is checked today and marks where inference is still limited. Every value has a kind — number, text, bool, list, map, and so on. The type checker uses those kinds to reject programs that would otherwis"}, {"t": "6. Control Flow", "u": "06-control.html", "x": " 6. Control Flow Control flow is how a program decides and repeats : run a block only if a condition holds, once per item, or until something changes. This lesson covers if / else , and , or , not , for , while , break , and continue . 6.1 Syntax at a glance Every block header ends with : ; the body is indented under it. zepa if condition: say \"yes\" else: say \"no\" for item in list_or_range: say ite"}, {"t": "7. Modules", "u": "07-modules.html", "x": " 7. Modules A module is another Zepa file whose functions your main file can use. This lesson splits a program into a helper file, util.zp , and a main file that imports it with import \"util.zp\" . 7.1 Syntax at a glance A module is an ordinary Zepa file containing function definitions: zepa fn shout(name): return upper(name) Another file brings those definitions in with one line at the top: zepa impor"}, {"t": "8. Classes", "u": "08-classes.html", "x": " 8. Classes A class bundles data with the functions that belong with it. Each object made from the class carries its own data, and a method call runs the right function with that object's data. This lesson builds a counter and a small account. 8.1 Syntax at a glance zepa class Counter: fn init(self): self.count = 0 fn inc(self): self.count = self.count + 1 class Counter: starts the class; its body "}, {"t": "9. Errors", "u": "09-errors.html", "x": " 9. Errors Files go missing and input makes no sense. Good programs decide in advance what happens then. This lesson covers raise , try / except , assert , and reading and writing JSON data safely. 9.1 Syntax at a glance zepa try: risky_work() except err: say err Code in the try: block runs normally. If an error is raised inside it, execution jumps to except err: and err holds the error, here a mes"}, {"t": "10. Testing", "u": "10-testing.html", "x": " 10. Testing Testing means writing down what should happen, in code, so the computer can check it after every change. In Zepa the building block is assert , and the project command is zepa test . 10.1 Syntax and commands Form Meaning assert(condition, \"message\") Continue if condition is true; stop with message if it is false zepa test Run the project's tests zepa check Check the project without runnin"}, {"t": "11. Packages", "u": "11-packages.html", "x": " 11. Packages A manifest names the project and records what it depends on. In Zepa that is zepa.toml ; the exact resolved dependency set goes in zepa.lock . This lesson also states the package gaps in v2.11.19 honestly. 11.1 Commands Command What it does zepa init Create a new project skeleton, including zepa.toml zepa add <package Add a dependency to the project zepa lock Resolve dependencies and write/"}, {"t": "12. The CLI", "u": "12-cli.html", "x": " 12. The CLI Running, checking, testing, and packaging all go through one program: zepa . This lesson maps each command, a daily workflow, and the commands that do not exist yet. 12.1 Command table Command Purpose zepa version Print the Zepa version zepa init Create a new project (template name: hello zepa ) zepa run main.zp Run a source file zepa check Check the project without running it zepa build Vali"}, {"t": "13. Specification and Status", "u": "13-spec.html", "x": " 13. Specification and Status This final lesson teaches you to judge claims about Zepa — including ours. A specification says what the language promises; evidence shows how much is currently proven, versus planned, partial, or merely prepared. 13.1 Key terms Term Meaning Acceptance contract Behaviours a release must demonstrate B4 certified v2.11.19 passed that contract — within its scope, not beyo"}, {"t": "Standard Library", "u": "14-stdlib.html", "x": " Standard Library Builtins are catalogued (68 in catalog, docs index 71 — parity gate prepared). Domains: text, collections, filesystem, JSON, process, network, encoding, regex. zepa say upper(\"zepa\") say len([1, 2, 3]) say json({\"ok\": true}) say starts_with(\"zepa lang\", \"zepa\") Pure builtins have no side effects; external io builtins (file, network, process) need permission — see Security lesson. upp"}, {"t": "HTTP, JSON and SQLite", "u": "15-http-json-sqlite.html", "x": " HTTP, JSON and SQLite One application path: JSON in, router contract, parameterized SQLite spec. No real socket in Zepa yet — a host adapter translates HTTP into route() calls (sample: ZepaLang Dev/zepa samples json api). zepa fn respond(status, body): return {\"status\": status, \"content_type\": \"application/json\", \"body\": json(body)} fn route(method, path, body): if path == \"/health\": return respond(2"}, {"t": "Security and Permissions", "u": "16-security.html", "x": " Security and Permissions Safe by default: file, network and process access are explicit permissions in the manifest, not ambient. AI agent code runs with least privilege. toml [permissions] filesystem = [\"./data\"] network = [] process = false Rules: never embed secrets in source; validate JSON input shape before use (400 on missing fields); parameterized SQL only; deterministic lockfile + checksu"}, {"t": "FAQ", "u": "17-faq.html", "x": " FAQ Is Zepa production ready? B4 acceptance contract certified (v2.11.19); shipped CLI is still Rust reference, self_hosted=false . Parser/type/typed IR partial. Do I need Rust? Building from source today; native binary assets for v2.11.19 pending verification. Web framework? Aside until language/compiler maturity advances. HTTP path is router contract + host adapter. Where are samples? ZepaLang De"}, {"t": "Changelog Guide", "u": "18-changelog.html", "x": " Changelog Guide Read CHANGELOG per release; version surfaces must stay consistent (Cargo, editors, README, SECURITY, matrices, release notes — validator enforced). v2.11.19 (2026 12 19): B4 acceptance contract certified; genuine Zepa produced seed evidence Linux/Windows/macOS; VM 66/66, builtins 31/31, lowering 1263. Deferred: shipped CLI self hosting, stdlib catalog entries, native assets verific"}]</script>
+<script id="zepa-evaluator">
+/* Zepa Playground preview evaluator.
+   A small, documented JavaScript evaluator for a SUBSET of Zepa only.
+   This is NOT the Zepa compiler and there is no Zepa WASM compiler here.
    Supported: let / assignment, say, fn + return, + - * (string concat
    with +), comparisons, and/or/not, if/elif/else, for-in over a list,
    break/continue, list and map literals, indexing, and the builtins
    len / upper / starts_with / json. Anything else is a clear error. */
-var ZapPreview = (function () {
+var ZepaPreview = (function () {
   'use strict';
   var BUILTINS = ['len', 'upper', 'starts_with', 'json'];
   var UNSUPPORTED = ['class', 'import', 'from', 'while', 'try', 'except',
@@ -326,7 +326,7 @@ var ZapPreview = (function () {
   function err(message, line) { throw new PreviewError(message, line); }
   function unsupported(what, line) {
     err('Unsupported in the preview evaluator: ' + what +
-        '. This is a subset only, not the Zap compiler — run the real program with: zap run main.zp', line);
+        '. This is a subset only, not the Zepa compiler — run the real program with: zepa run main.zp', line);
   }
 
   /* ---------- source -> logical lines (comments, indentation, brackets) ---------- */
@@ -513,7 +513,7 @@ var ZapPreview = (function () {
       if (!this.isOp('}')) {
         for (;;) {
           var key = this.next();
-          if (key.t !== 'str' && key.t !== 'id') err('Map keys must be strings, like {"name": "Zap"}', line);
+          if (key.t !== 'str' && key.t !== 'id') err('Map keys must be strings, like {"name": "Zepa"}', line);
           this.expectOp(':');
           pairs.push([String(key.v), this.parseOr()]);
           if (this.isOp(',')) { this.next(); if (this.isOp('}')) break; continue; }
@@ -578,7 +578,7 @@ var ZapPreview = (function () {
       var ln = lines[pos], text = ln.text, m;
       var first = (text.match(/^[A-Za-z_][A-Za-z0-9_]*/) || [''])[0];
       if (UNSUPPORTED.indexOf(first) >= 0) unsupported('"' + first + '"', ln.no);
-      if (first === 'print') unsupported('"print(...)" — Zap prints with: say value', ln.no);
+      if (first === 'print') unsupported('"print(...)" — Zepa prints with: say value', ln.no);
 
       if (first === 'fn') {
         pos++;
@@ -618,7 +618,7 @@ var ZapPreview = (function () {
       pos++;
       if (first === 'let') {
         m = text.match(/^let\s+([A-Za-z_][A-Za-z0-9_]*)\s*=(?!=)\s*(.+)$/);
-        if (!m) err('Write a binding like:  let name = "Zap"', ln.no);
+        if (!m) err('Write a binding like:  let name = "Zepa"', ln.no);
         return { k: 'let', name: m[1], expr: parseExpr(m[2], ln.no), line: ln.no };
       }
       if (first === 'say') {
@@ -645,7 +645,7 @@ var ZapPreview = (function () {
   function typeName(v) {
     if (v === null) return 'none';
     if (Array.isArray(v)) return 'list';
-    if (v && v.__zapFn) return 'function';
+    if (v && v.__zepaFn) return 'function';
     if (typeof v === 'object') return 'map';
     if (typeof v === 'string') return 'text';
     return typeof v; /* number | boolean */
@@ -656,7 +656,7 @@ var ZapPreview = (function () {
     if (typeof v === 'number') return String(parseFloat(v.toPrecision(12)));
     if (typeof v === 'string') return nested ? JSON.stringify(v) : v;
     if (Array.isArray(v)) return '[' + v.map(function (x) { return fmt(x, true); }).join(', ') + ']';
-    if (v && v.__zapFn) return '<fn ' + v.name + '>';
+    if (v && v.__zepaFn) return '<fn ' + v.name + '>';
     return '{' + Object.keys(v).map(function (k) {
       return JSON.stringify(k) + ': ' + fmt(v[k], true);
     }).join(', ') + '}';
@@ -665,7 +665,7 @@ var ZapPreview = (function () {
     if (a === b) return true;
     if (Array.isArray(a) && Array.isArray(b))
       return a.length === b.length && a.every(function (x, i) { return deepEqual(x, b[i]); });
-    if (a && b && typeof a === 'object' && typeof b === 'object' && !a.__zapFn && !b.__zapFn) {
+    if (a && b && typeof a === 'object' && typeof b === 'object' && !a.__zepaFn && !b.__zepaFn) {
       var ka = Object.keys(a), kb = Object.keys(b);
       return ka.length === kb.length && ka.every(function (k) {
         return Object.prototype.hasOwnProperty.call(b, k) && deepEqual(a[k], b[k]);
@@ -753,7 +753,7 @@ var ZapPreview = (function () {
               err('Index ' + idx + ' is out of range (length is ' + obj.length + ')', e.line);
             return obj[idx];
           }
-          if (obj && typeof obj === 'object' && !obj.__zapFn) {
+          if (obj && typeof obj === 'object' && !obj.__zepaFn) {
             if (typeof idx !== 'string') err('A map key must be text, got ' + typeName(idx), e.line);
             if (!Object.prototype.hasOwnProperty.call(obj, idx))
               err('This map has no key "' + idx + '" (keys: ' + Object.keys(obj).join(', ') + ')', e.line);
@@ -770,7 +770,7 @@ var ZapPreview = (function () {
       var holder = env.find(e.name);
       if (holder) {
         var fn = holder.vars[e.name];
-        if (!fn || !fn.__zapFn) err('"' + e.name + '" is a ' + typeName(fn) + ', not a function', e.line);
+        if (!fn || !fn.__zepaFn) err('"' + e.name + '" is a ' + typeName(fn) + ', not a function', e.line);
         if (args.length !== fn.params.length)
           err('Function "' + e.name + '" takes ' + fn.params.length + ' argument(s), got ' + args.length, e.line);
         if (++depth > 100) { depth--; err('Call depth limit reached (100) — check for endless recursion', e.line); }
@@ -797,7 +797,7 @@ var ZapPreview = (function () {
         arity(1);
         var v = args[0];
         if (typeof v === 'string' || Array.isArray(v)) return v.length;
-        if (v && typeof v === 'object' && !v.__zapFn) return Object.keys(v).length;
+        if (v && typeof v === 'object' && !v.__zepaFn) return Object.keys(v).length;
         err('"len" needs text, a list or a map, got ' + typeName(v), line);
       }
       if (name === 'upper') {
@@ -813,7 +813,7 @@ var ZapPreview = (function () {
       }
       /* json */
       arity(1);
-      if (args[0] && args[0].__zapFn) err('"json" cannot encode a function', line);
+      if (args[0] && args[0].__zepaFn) err('"json" cannot encode a function', line);
       return JSON.stringify(args[0]);
     }
     function execBlock(stmts, env) {
@@ -836,7 +836,7 @@ var ZapPreview = (function () {
           return;
         case 'expr': evalExpr(s.expr, env); return;
         case 'fn':
-          env.vars[s.name] = { __zapFn: true, name: s.name, params: s.params, body: s.body, env: env };
+          env.vars[s.name] = { __zepaFn: true, name: s.name, params: s.params, body: s.body, env: env };
           return;
         case 'return': throw new ReturnSignal(s.expr ? evalExpr(s.expr, env) : null, s.line);
         case 'break': throw new BreakSignal(s.line);
@@ -855,7 +855,7 @@ var ZapPreview = (function () {
           v = evalExpr(s.iter, env);
           if (!Array.isArray(v))
             err('"for" in the preview loops over a list, got ' + typeName(v) +
-                ' (ranges and other iterables need the real compiler: zap run main.zp)', s.line);
+                ' (ranges and other iterables need the real compiler: zepa run main.zp)', s.line);
           for (i = 0; i < v.length; i++) {
             var child = new Env(env);
             child.vars[s.name] = v[i];
@@ -887,8 +887,8 @@ var ZapPreview = (function () {
 
   var examples = {
     hello: [
-      '# Hello, Zap!',
-      'let name = "Zap"',
+      '# Hello, Zepa!',
+      'let name = "Zepa"',
       'say "Hello, " + name + "!"',
       'say 2 + 3 * 4',
       'say upper(name)'
@@ -905,7 +905,7 @@ var ZapPreview = (function () {
       '    else:',
       '        return "retry"',
       '',
-      'say greet("Zap")',
+      'say greet("Zepa")',
       'say grade(90)',
       'say grade(60)',
       'say grade(20)'
@@ -926,14 +926,14 @@ var ZapPreview = (function () {
       '',
       'say user["name"]',
       'say upper(user["name"])',
-      'say starts_with("zap-lang", "zap")',
+      'say starts_with("zepa-lang", "zepa")',
       'say json(user)'
     ].join('\n'),
     todo: [
       'let todos = [',
-      '    {"title": "Install Zap", "done": true},',
+      '    {"title": "Install Zepa", "done": true},',
       '    {"title": "Write main.zp", "done": true},',
-      '    {"title": "Run zap run main.zp", "done": false}',
+      '    {"title": "Run zepa run main.zp", "done": false}',
       ']',
       '',
       'let finished = 0',
@@ -950,12 +950,12 @@ var ZapPreview = (function () {
 
   return { run: run, examples: examples, builtins: BUILTINS.slice() };
 })();
-if (typeof module !== 'undefined' && module.exports) module.exports = ZapPreview;
+if (typeof module !== 'undefined' && module.exports) module.exports = ZepaPreview;
 </script>
-<script id="zap-playground-ui">
+<script id="zepa-playground-ui">
 (function () {
   'use strict';
-  var T = {"examples": {"hello": "Hello, Zap", "functions": "Functions", "listLoop": "List loop", "mapJson": "Map & JSON", "todo": "Todo list"}, "lines": "lines", "chars": "chars", "ready": "Ready", "ok": "OK — preview", "error": "Error", "noOutput": "(no output — add a say line)", "copied": "Copied ✓", "downloaded": "Downloaded ✓", "replaceConfirm": "Replace your edited code with this example?"};
+  var T = {"examples": {"hello": "Hello, Zepa", "functions": "Functions", "listLoop": "List loop", "mapJson": "Map & JSON", "todo": "Todo list"}, "lines": "lines", "chars": "chars", "ready": "Ready", "ok": "OK — preview", "error": "Error", "noOutput": "(no output — add a say line)", "copied": "Copied ✓", "downloaded": "Downloaded ✓", "replaceConfirm": "Replace your edited code with this example?"};
   var code = document.getElementById('pgCode');
   var gutter = document.getElementById('pgGutter');
   var out = document.getElementById('pgOutput');
@@ -990,7 +990,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = ZapPreview
     status.textContent = text;
   }
   function run() {
-    var result = ZapPreview.run(code.value);
+    var result = ZepaPreview.run(code.value);
     var html = result.output.map(function (line) {
       return '<span>' + esc(line) + '</span>';
     }).join('\n');
@@ -1003,7 +1003,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = ZapPreview
     else setStatus('err', T.error);
   }
   function loadExample(key) {
-    code.value = ZapPreview.examples[key] || '';
+    code.value = ZepaPreview.examples[key] || '';
     loadedCode = code.value;
     refreshGutter();
     run();
@@ -1013,7 +1013,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = ZapPreview
     if (code.value !== loadedCode && !window.confirm(T.replaceConfirm)) {
       /* restore picker to the example whose code is loaded, if any */
       for (var i = 0; i < order.length; i++)
-        if (ZapPreview.examples[order[i]] === loadedCode) picker.value = order[i];
+        if (ZepaPreview.examples[order[i]] === loadedCode) picker.value = order[i];
       return;
     }
     loadExample(picker.value);
@@ -1095,7 +1095,7 @@ var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
 function setIcon(){if(themeBtn)themeBtn.textContent=root.dataset.theme==='dark'?'☀':'☾';}
 setIcon();
-if(themeBtn)themeBtn.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('zap-theme',t)}catch(e){}setIcon();};
+if(themeBtn)themeBtn.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('zepa-theme',t)}catch(e){}setIcon();};
 /* mobile drawer */
 var menu=document.getElementById('menuBtn'),side=document.getElementById('side'),scrim=document.getElementById('scrim');
 function drawer(open){if(side)side.classList.toggle('open',open);if(scrim)scrim.classList.toggle('open',open);}
@@ -1104,8 +1104,8 @@ if(scrim)scrim.onclick=function(){drawer(false);};
 /* reading progress */
 var bar=document.getElementById('progress');
 addEventListener('scroll',function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';},{passive:true});
-/* syntax highlight (zap/bash/json-ish) */
-var KW=/\b(fn|let|const|if|elif|else|for|while|return|break|continue|class|import|export|from|try|except|raise|in|and|or|not|true|false|none|self|async|await|match|echo|cd|git|cargo|zap)\b/g;
+/* syntax highlight (zepa/bash/json-ish) */
+var KW=/\b(fn|let|const|if|elif|else|for|while|return|break|continue|class|import|export|from|try|except|raise|in|and|or|not|true|false|none|self|async|await|match|echo|cd|git|cargo|zepa)\b/g;
 document.querySelectorAll('pre code').forEach(function(el){
   var text=el.textContent, out='', i=0;
   var re=/("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')|(#[^\n]*|\/\/[^\n]*)|(\b\d+(?:\.\d+)?\b)|([A-Za-z_][A-Za-z0-9_]*)(?=\s*\()|([A-Z][A-Za-z0-9_]*)/g, m, last=0;

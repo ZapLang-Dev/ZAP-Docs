@@ -1,28 +1,28 @@
 # 7. Modules
 
-A module is another Zap file whose functions your main file can use. This
+A module is another Zepa file whose functions your main file can use. This
 lesson splits a program into a helper file, `util.zp`, and a main file that
 imports it with `import "util.zp"`.
 
 ## 7.1 Syntax at a glance
 
-A module is an ordinary Zap file containing function definitions:
+A module is an ordinary Zepa file containing function definitions:
 
-```zap
+```zepa
 fn shout(name):
     return upper(name)
 ```
 
 Another file brings those definitions in with one line at the top:
 
-```zap
+```zepa
 import "util.zp"
 ```
 
 After the import, call imported functions by name, like local ones. Keep
 the module beside the main file while learning, so the name alone finds it.
 
-Caution: whether Zap accepts an `export` prefix on shared functions is
+Caution: whether Zepa accepts an `export` prefix on shared functions is
 **not confirmed**, so this lesson does not use it. If your build reports an
 unknown name after importing, check the spec before guessing keywords.
 
@@ -32,24 +32,24 @@ First, create `util.zp` with two small helpers. `upper(text)` returns the
 text in capitals, and `starts_with(text, prefix)` answers whether the text
 begins with the prefix:
 
-```zap
+```zepa
 fn shout(name):
     return upper(name)
 
-fn is_zap(name):
-    return starts_with(name, "zap")
+fn is_zepa(name):
+    return starts_with(name, "zepa")
 ```
 
 Second, create the main file. It imports the module, then uses both
 helpers inside a loop over a list of names:
 
-```zap
+```zepa
 import "util.zp"
 
-let names = ["zap", "aye", "zap-two"]
+let names = ["zepa", "aye", "zepa-two"]
 
 for name in names:
-    if is_zap(name):
+    if is_zepa(name):
         say shout(name)
     else:
         say name
@@ -58,12 +58,12 @@ for name in names:
 Output:
 
 ```text
-ZAP
+ZEPA
 aye
-ZAP-TWO
+ZEPA-TWO
 ```
 
-`"zap"` and `"zap-two"` start with `"zap"`, so they print shouted; `"aye"`
+`"zepa"` and `"zepa-two"` start with `"zepa"`, so they print shouted; `"aye"`
 prints unchanged. The main file never mentions `upper` or `starts_with` —
 those details live in the module.
 
@@ -81,12 +81,12 @@ define a repeated helper once, in one module, so a fix lands everywhere.
 Modules can hold data helpers. Here `util.zp` gains a function
 that builds a task map, and the main file reads fields back by key:
 
-```zap
+```zepa
 fn make_task(id, title):
     return {"id": id, "title": title}
 ```
 
-```zap
+```zepa
 import "util.zp"
 
 let task = make_task(7, "write docs")
@@ -112,12 +112,12 @@ Before trusting a module inside a big program, exercise it from a tiny main
 file with `assert(condition, "message")`, which stops with the message if
 the condition is false:
 
-```zap
+```zepa
 import "util.zp"
 
-assert(shout("zap") == "ZAP", "shout makes capitals")
-assert(is_zap("zap-two"), "prefix check finds zap")
-assert(not is_zap("aye"), "prefix check rejects aye")
+assert(shout("zepa") == "ZEPA", "shout makes capitals")
+assert(is_zepa("zepa-two"), "prefix check finds zepa")
+assert(not is_zepa("aye"), "prefix check rejects aye")
 say "all checks passed"
 ```
 
@@ -161,7 +161,7 @@ Add one `assert` per boundary: 80, 50, 49.
 
 ## 7.7 Summary
 
-- A module is a Zap file of `fn` definitions; `import "util.zp"` brings
+- A module is a Zepa file of `fn` definitions; `import "util.zp"` brings
   them into another file.
 - Call imported functions by name, like local ones; keep the import at the
   top and the file name exact.
@@ -172,7 +172,7 @@ Add one `assert` per boundary: 80, 50, 49.
 
 [← Previous: 6. Control Flow](06-control.md) · [Next: 8. Classes →](08-classes.md)
 
-> **Honesty note:** Zap v2.11.19 is B4 certified within its
+> **Honesty note:** Zepa v2.11.19 is B4 certified within its
 > acceptance-contract scope; the parser, type inference (including some
 > imported-module cases), and typed IR are still partial, and the shipped
 > CLI is the Rust reference (`self_hosted=false`). If an import shape here

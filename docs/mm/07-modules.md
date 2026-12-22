@@ -1,21 +1,21 @@
 # 7. Modules
 
-Module ဆိုတာ main file က သုံးနိုင်တဲ့ function တွေပါတဲ့ နောက် Zap file
+Module ဆိုတာ main file က သုံးနိုင်တဲ့ function တွေပါတဲ့ နောက် Zepa file
 တစ်ခုပါ။ ဒီသင်ခန်းစာက program ကို helper file `util.zp` နဲ့
 `import "util.zp"` နဲ့ import လုပ်တဲ့ main file ခွဲပြမယ်။
 
 ## 7.1 Syntax အကျဉ်း
 
-Module ဆိုတာ function definition တွေပါတဲ့ သာမန် Zap file ပါ —
+Module ဆိုတာ function definition တွေပါတဲ့ သာမန် Zepa file ပါ —
 
-```zap
+```zepa
 fn shout(name):
     return upper(name)
 ```
 
 နောက် file က အပေါ်ဆုံးမှာ တစ်ကြောင်းနဲ့ အဲ့ definition တွေ ယူလာတယ် —
 
-```zap
+```zepa
 import "util.zp"
 ```
 
@@ -23,7 +23,7 @@ Import ပြီးရင် imported function တွေကို local function
 ခေါ်ပါ။ သင်ယူနေတုန်း module ကို main file ဘေးမှာ ထားပါ၊ နာမည်တစ်ခုတည်းနဲ့
 ရှာတွေ့အောင်ပါ။
 
-သတိ: shared function တွေမှာ `export` prefix ကို Zap က လက်ခံလား
+သတိ: shared function တွေမှာ `export` prefix ကို Zepa က လက်ခံလား
 **အတည်မပြုရသေး** လို့ ဒီသင်ခန်းစာမှာ မသုံးဘူး။ Import ပြီးနောက် unknown
 name လို့ build က ပြောရင် keyword မခန့်မှန်းခင် spec ကို စစ်ပါ။
 
@@ -32,24 +32,24 @@ name လို့ build က ပြောရင် keyword မခန့်မှ�
 အရင် `util.zp` ဆောက်ပါ။ `upper(text)` က စာလုံးကြီးနဲ့ ပြန်ပေးပြီး
 `starts_with(text, prefix)` က text က prefix နဲ့ စလား ဖြေတယ် —
 
-```zap
+```zepa
 fn shout(name):
     return upper(name)
 
-fn is_zap(name):
-    return starts_with(name, "zap")
+fn is_zepa(name):
+    return starts_with(name, "zepa")
 ```
 
 ပြီးရင် main file ဆောက်ပါ။ Module ကို import လုပ်ပြီး နာမည် list ကို
 loop လုပ်ရင်း helper နှစ်ခုလုံး သုံးတယ် —
 
-```zap
+```zepa
 import "util.zp"
 
-let names = ["zap", "aye", "zap-two"]
+let names = ["zepa", "aye", "zepa-two"]
 
 for name in names:
-    if is_zap(name):
+    if is_zepa(name):
         say shout(name)
     else:
         say name
@@ -58,12 +58,12 @@ for name in names:
 Output:
 
 ```text
-ZAP
+ZEPA
 aye
-ZAP-TWO
+ZEPA-TWO
 ```
 
-`"zap"` နဲ့ `"zap-two"` က `"zap"` နဲ့ စလို့ အော်ပြီး print တယ်၊ `"aye"` က
+`"zepa"` နဲ့ `"zepa-two"` က `"zepa"` နဲ့ စလို့ အော်ပြီး print တယ်၊ `"aye"` က
 မပြောင်းဘဲ print တယ်။ Main file က `upper` နဲ့ `starts_with` ကို လုံးဝ
 မဖော်ပြဘူး — အဲ့အသေးစိတ်က module ထဲမှာ ရှိတယ်။
 
@@ -83,12 +83,12 @@ Main file ကို ဇာတ်လမ်းအဖြစ် ထားပါ — 
 Module က data ပုံစံ helper လည်း ထားနိုင်တယ်။ ဒီမှာ `util.zp` က task map
 ဆောက်တဲ့ function ရပြီး main file က key နဲ့ field ပြန်ဖတ်တယ် —
 
-```zap
+```zepa
 fn make_task(id, title):
     return {"id": id, "title": title}
 ```
 
-```zap
+```zepa
 import "util.zp"
 
 let task = make_task(7, "write docs")
@@ -113,12 +113,12 @@ Map ပုံစံကို တစ်နေရာတည်းမှာ define �
 Program ကြီးထဲမှာ မယုံခင် `assert(condition, "message")` နဲ့ စမ်းပါ —
 condition false ဆို message နဲ့ ရပ်တယ် —
 
-```zap
+```zepa
 import "util.zp"
 
-assert(shout("zap") == "ZAP", "shout makes capitals")
-assert(is_zap("zap-two"), "prefix check finds zap")
-assert(not is_zap("aye"), "prefix check rejects aye")
+assert(shout("zepa") == "ZEPA", "shout makes capitals")
+assert(is_zepa("zepa-two"), "prefix check finds zepa")
+assert(not is_zepa("aye"), "prefix check rejects aye")
 say "all checks passed"
 ```
 
@@ -163,7 +163,7 @@ Boundary တိုင်းအတွက် `assert` တစ်ခု ထည့်
 
 ## 7.7 အနှစ်ချုပ်
 
-- Module ဆိုတာ `fn` definition တွေပါတဲ့ Zap file ပါ၊
+- Module ဆိုတာ `fn` definition တွေပါတဲ့ Zepa file ပါ၊
   `import "util.zp"` က နောက် file ထဲ ယူလာတယ်။
 - Imported function ကို နာမည်နဲ့ ခေါ်ပါ၊ import ကို အပေါ်ဆုံးမှာထားပြီး
   file နာမည် အတိအကျ ရေးပါ။
@@ -174,7 +174,7 @@ Boundary တိုင်းအတွက် `assert` တစ်ခု ထည့်
 
 [← Previous: 6. Control Flow](06-control.md) · [Next: 8. Classes →](08-classes.md)
 
-> **Honesty note:** Zap v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference (imported-module case တချို့အပါ)၊
 > typed IR က partial ဖြစ်နေဆဲ၊ shipped CLI က Rust reference
 > (`self_hosted=false`) ပါ။ Import ပုံစံ reject ခံရရင် boundary တွေမှာ

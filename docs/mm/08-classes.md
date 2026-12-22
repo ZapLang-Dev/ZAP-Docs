@@ -7,7 +7,7 @@ data နဲ့ မှန်တဲ့ function ကို run တယ်။ ဒီ�
 
 ## 8.1 Syntax အကျဉ်း
 
-```zap
+```zepa
 class Counter:
     fn init(self):
         self.count = 0
@@ -25,7 +25,7 @@ class Counter:
 
 Class နာမည်ကို ခေါ်ပြီး object ဆောက်ပါ၊ method ကို dot နဲ့ ခေါ်ပါ —
 
-```zap
+```zepa
 let counter = Counter()
 counter.inc()
 say counter.count
@@ -36,7 +36,7 @@ say counter.count
 Program အပြည့်အစုံပါ။ Object တိုင်း ကိုယ်ပိုင် count ထားတာ သက်သေပြဖို့
 counter နှစ်ခု ဆောက်တယ် —
 
-```zap
+```zepa
 class Counter:
     fn init(self):
         self.count = 0
@@ -74,7 +74,7 @@ dispatch လုပ်တယ် — object က method မြင်ရမယ့်
 
 Method က `self` နောက်မှာ သာမန် argument လည်း ယူနိုင်တယ် —
 
-```zap
+```zepa
 class Counter:
     fn init(self):
         self.count = 0
@@ -99,7 +99,7 @@ Output:
 အပြင် code က object ကို ပြောင်းဖို့ တောင်းပြီး method က အဓိပ္ပာယ်မရှိတာကို
 ငြင်းနိုင်တယ်။ ဒီ account က negative deposit ကို ငြင်းတယ် —
 
-```zap
+```zepa
 class Account:
     fn init(self, owner):
         self.owner = owner
@@ -131,7 +131,7 @@ argument ယူတာ သတိထားပါ: `Account("aye")` က `"aye"` က
 
 Object တွေက list နဲ့ loop ထဲမှာ တခြား value လိုပဲ အလုပ်လုပ်တယ် —
 
-```zap
+```zepa
 let counters = [Counter(), Counter(), Counter()]
 
 for counter in counters:
@@ -171,7 +171,7 @@ Output (8.2 က `Counter` class ကို အပေါ်မှာ define လု
 1 နုတ်ပေမယ့် count ကို 0 အောက် ဘယ်တော့မှ မရောက်စေတဲ့ `dec(self)`
 method (`if` နဲ့ ကာကွယ်ပါ)။ ပြီးရင် run ပါ —
 
-```zap
+```zepa
 let counter = Counter()
 counter.inc()
 counter.inc()
@@ -207,7 +207,7 @@ program က တိတ်တိတ်ဆိတ်ဆိတ် ပြီးတာ 
 
 [← Previous: 7. Modules](07-modules.md) · [Next: 9. Errors →](09-errors.md)
 
-> **Honesty note:** Zap v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference (class case တချို့အပါ)၊ typed IR က
 > partial ဖြစ်နေဆဲ၊ shipped CLI က Rust reference (`self_hosted=false`) ပါ။
 > မှန်တယ်ထင်တဲ့ class ပုံစံကို checker က reject လုပ်ရင် boundary တွေမှာ

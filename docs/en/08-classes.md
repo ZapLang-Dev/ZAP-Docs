@@ -7,7 +7,7 @@ account.
 
 ## 8.1 Syntax at a glance
 
-```zap
+```zepa
 class Counter:
     fn init(self):
         self.count = 0
@@ -26,7 +26,7 @@ class Counter:
 
 Create an object by calling the class name, and call methods with a dot:
 
-```zap
+```zepa
 let counter = Counter()
 counter.inc()
 say counter.count
@@ -37,7 +37,7 @@ say counter.count
 Here is the full program. It makes two counters to prove each object keeps
 its own count:
 
-```zap
+```zepa
 class Counter:
     fn init(self):
         self.count = 0
@@ -75,7 +75,7 @@ call supplies it.
 
 Methods can take arguments after `self`:
 
-```zap
+```zepa
 class Counter:
     fn init(self):
         self.count = 0
@@ -100,7 +100,7 @@ Output:
 Outside code asks the object to change, and the method can refuse
 nonsense. This account rejects negative deposits:
 
-```zap
+```zepa
 class Account:
     fn init(self, owner):
         self.owner = owner
@@ -132,7 +132,7 @@ no string interpolation.
 
 Objects work in lists and loops:
 
-```zap
+```zepa
 let counters = [Counter(), Counter(), Counter()]
 
 for counter in counters:
@@ -172,7 +172,7 @@ Extend `Counter` with a `reset(self)` method that sets the count back to
 0, and a `dec(self)` method that subtracts 1 but never lets the count go
 below 0 (guard it with `if`). Then run:
 
-```zap
+```zepa
 let counter = Counter()
 counter.inc()
 counter.inc()
@@ -207,7 +207,7 @@ confirm the program ends quietly.
 
 [← Previous: 7. Modules](07-modules.md) · [Next: 9. Errors →](09-errors.md)
 
-> **Honesty note:** Zap v2.11.19 is B4 certified within its
+> **Honesty note:** Zepa v2.11.19 is B4 certified within its
 > acceptance-contract scope; the parser, type inference (including some
 > class cases), and typed IR are still partial, and the shipped CLI is the
 > Rust reference (`self_hosted=false`). Annotate boundaries if the checker
