@@ -1,0 +1,63 @@
+name: apply-studio-nav
+on:
+  push:
+    paths: [".github/workflows/apply-studio-nav.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Insert Zepa Studio link after Playground nav anchor
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          studio = '<a href="https://zepalang-dev.github.io/zepa-studio/">Zepa Studio (Playground)</a>'
+          nav_re = re.compile(r'<nav class="topnav"[^>]*>.*?</nav>', re.S)
+          anchor_re = re.compile(r'<a href="[^"]*playground\.html"[^>]*>Playground</a>')
+          files = sorted(pathlib.Path("site").rglob("*.html"))
+          planned, errors = [], []
+          nav_total = skipped = 0
+          for p in files:
+              text = p.read_text(encoding="utf-8")
+              nav = nav_re.search(text)
+              if not nav:
+                  print(f"{p}: no topnav, 0 insertions")
+                  continue
+              nav_total += 1
+              if "zepa-studio" in text:
+                  skipped += 1
+                  print(f"{p}: already has zepa-studio, skipped")
+                  continue
+              anchors = list(anchor_re.finditer(nav.group(0)))
+              print(f"{p}: Playground nav anchors={len(anchors)}")
+              if len(anchors) != 1:
+                  errors.append(f"{p}: expected 1 Playground nav anchor, found {len(anchors)}")
+                  continue
+              a = anchors[0]
+              start = nav.start() + a.start()
+              insert_at = nav.start() + a.end()
+              line_start = text.rfind("\n", 0, start) + 1
+              indent = text[line_start:start]
+              if indent.strip():
+                  indent = ""
+              planned.append((p, text[:insert_at] + "\n" + indent + studio + text[insert_at:]))
+          print(f"TOTAL site_html={len(files)} nav_files={nav_total} planned_updates={len(planned)} already_done={skipped}")
+          if errors:
+              print("ERRORS:", *errors, sep="\n")
+              sys.exit(1)
+          for p, new in planned:
+              p.write_text(new, encoding="utf-8")
+              print(f"{p}: 1 insertion written")
+          PY
+      - name: Commit and remove this workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/apply-studio-nav.yml
+          git add site
+          git status --short
+          git commit -m "Link Zepa Studio playground from docs nav on all pages"
+          git push
