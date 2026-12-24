@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>22. လုံခြုံစွာ Run ခြင်း — Zepa Docs</title>
+<meta name="description" content="Zepa programming language documentation — a simple AI-native language. Lessons in English and Myanmar.">
+<meta property="og:title" content="18. Changelog — Version မှတ်တမ်း — Zepa Docs">
+<meta property="og:description" content="Learn Zepa: install, write, check and build AI-agent and backend applications as native binaries.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z' fill='%23f5b301'/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem('zepa-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fff;--bg2:#f6f7f9;--card:#fff;--tx:#1a1d23;--mut:#5c6470;--line:#e4e7ec;--acc:#7c3aed;--acc-tx:#6d28d9;--amber:#f5b301;--code-bg:#0f1222;--code-tx:#e6e9ff;--chip:#f0eafd;--shadow:0 12px 40px rgba(16,18,40,.10);--header:60px}
+html[data-theme=dark]{--bg:#0e1016;--bg2:#141722;--card:#161a26;--tx:#e8eaf2;--mut:#9aa3b5;--line:#262c3d;--acc:#a78bfa;--acc-tx:#c4b5fd;--chip:#241d3d;--shadow:0 12px 40px rgba(0,0,0,.45)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 16px)}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Myanmar","Pyidaungsu",sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased}
+a{color:var(--acc-tx);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--card);padding:8px 14px;border-radius:8px}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--amber),var(--acc));width:0;z-index:60}
+header.top{position:sticky;top:0;z-index:50;height:var(--header);display:flex;align-items:center;gap:18px;padding:0 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;color:var(--tx);white-space:nowrap}
+.logo:hover{text-decoration:none}.logo svg{display:block}
+.logo .ver{font-size:11px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+nav.topnav{display:flex;gap:4px;margin-left:6px}
+nav.topnav a{color:var(--mut);font-weight:600;font-size:14.5px;padding:7px 11px;border-radius:8px}
+nav.topnav a:hover{color:var(--tx);background:var(--bg2);text-decoration:none}
+.spacer{flex:1}
+.searchbtn{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);border-radius:10px;padding:7px 12px;font-size:14px;cursor:pointer;min-width:200px}
+.searchbtn kbd{margin-left:auto;font:11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 5px;background:var(--card)}
+.iconbtn{border:1px solid var(--line);background:var(--bg2);color:var(--tx);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:16px;display:grid;place-items:center}
+.langbtn{font-weight:700;font-size:14px;white-space:nowrap;border:1px solid var(--line);padding:7px 12px;border-radius:10px;color:var(--tx);background:var(--bg2)}
+.langbtn:hover{text-decoration:none;border-color:var(--acc)}
+#menuBtn{display:none}
+/* layout */
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr) 232px;gap:0;max-width:1440px;margin:0 auto}
+aside.side{position:sticky;top:var(--header);height:calc(100vh - var(--header));overflow-y:auto;padding:26px 14px 40px 22px;border-right:1px solid var(--line);scrollbar-width:thin}
+aside.side h4{margin:22px 10px 7px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+aside.side h4:first-child{margin-top:0}
+aside.side a{display:flex;gap:9px;align-items:baseline;padding:6px 10px;border-radius:8px;color:var(--mut);font-size:14.5px;line-height:1.45;border-left:2px solid transparent}
+aside.side a .n{font:600 11.5px ui-monospace,monospace;color:var(--mut);opacity:.75;min-width:18px}
+aside.side a:hover{background:var(--bg2);color:var(--tx);text-decoration:none}
+aside.side a.on{background:var(--chip);color:var(--acc-tx);font-weight:700;border-left-color:var(--acc)}
+aside.side a.on .n{color:var(--acc-tx);opacity:1}
+main.doc{min-width:0;padding:36px 48px 70px;max-width:860px}
+.crumbs{font-size:13.5px;color:var(--mut);margin-bottom:14px}.crumbs a{color:var(--mut)}
+main.doc h1{font-size:clamp(30px,4vw,40px);line-height:1.22;letter-spacing:-.02em;margin:.1em 0 .45em}
+main.doc h2{font-size:24px;letter-spacing:-.01em;margin:1.7em 0 .55em;padding-top:.55em;border-top:1px solid var(--line)}
+main.doc h3{font-size:18.5px;margin:1.45em 0 .45em}
+main.doc h4{font-size:16px;margin:1.2em 0 .4em}
+.anchor{opacity:0;margin-left:8px;font-weight:400;color:var(--mut)}
+h2:hover .anchor,h3:hover .anchor{opacity:1}
+main.doc p{margin:.75em 0}main.doc li{margin:.32em 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:var(--chip);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+.codeblock{margin:18px 0;border-radius:12px;overflow:hidden;border:1px solid #232842;background:var(--code-bg)}
+.codebar{display:flex;align-items:center;justify-content:space-between;padding:7px 14px;background:#171b31;border-bottom:1px solid #232842}
+.codelang{color:#8fa0cc;font:600 11.5px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+.copy{background:transparent;border:1px solid #2c3358;color:#aebadd;border-radius:7px;padding:3px 11px;font-size:12.5px;cursor:pointer}
+.copy:hover{color:#fff;border-color:var(--acc)}
+pre{margin:0;padding:16px 18px;overflow-x:auto;line-height:1.65}
+pre code{background:none;padding:0;color:var(--code-tx);font-size:14px;overflow-wrap:normal}
+.tok-k{color:#c4b5fd;font-weight:600}.tok-s{color:#fcd34d}.tok-c{color:#6b7699;font-style:italic}
+.tok-n{color:#7dd3fc}.tok-f{color:#93c5fd}.tok-t{color:#6ee7b7}
+.callout{margin:18px 0;padding:14px 18px;border-radius:12px;border:1px solid var(--line);border-left:4px solid var(--acc);background:var(--bg2)}
+.callout.warn{border-left-color:#e11d48}.callout.tip{border-left-color:#059669}
+.callout-title{font-weight:800;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--acc-tx);margin-bottom:4px}
+.callout.warn .callout-title{color:#e11d48}.callout.tip .callout-title{color:#059669}
+.callout p{margin:0}
+.tbl{overflow-x:auto;margin:18px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--bg2);font-weight:700}tr:last-child td{border-bottom:0}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:52px}
+.pager a{border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--tx);background:var(--card)}
+.pager a:hover{border-color:var(--acc);text-decoration:none}
+.pager small{display:block;color:var(--mut);font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.pager .next{text-align:right}.pager .empty{border:0;background:none}
+.editline{margin-top:26px;font-size:13.5px;color:var(--mut)}
+aside.toc{position:sticky;top:var(--header);height:calc(100vh - var(--header));overflow-y:auto;padding:30px 18px 40px 8px;scrollbar-width:thin}
+aside.toc h4{margin:0 0 10px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+aside.toc a{display:block;padding:4px 10px;font-size:13.5px;color:var(--mut);border-left:2px solid var(--line);line-height:1.45}
+aside.toc a.l3{padding-left:22px;font-size:13px}
+aside.toc a:hover{color:var(--tx);text-decoration:none}
+aside.toc a.on{color:var(--acc-tx);border-left-color:var(--acc);font-weight:700}
+/* landing */
+.hero{max-width:1240px;margin:0 auto;padding:64px 24px 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;color:var(--mut)}
+.hero .badge i{width:8px;height:8px;border-radius:50%;background:#059669;display:inline-block}
+.hero h1{font-size:clamp(40px,5.6vw,62px);line-height:1.1;letter-spacing:-.025em;margin:.35em 0 .3em}
+.hero h1 em{font-style:normal;background:linear-gradient(92deg,var(--amber),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:var(--mut);max-width:560px;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{background:var(--acc);color:#fff!important;font-weight:700;padding:12px 24px;border:1.5px solid transparent;border-radius:12px;font-size:15.5px}
+html[data-theme=dark] .btn:not(.ghost){color:#14101f!important}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.btn.ghost{background:var(--card);color:var(--tx)!important;border:1.5px solid #c3c9d6}
+.btn.ghost:hover{border-color:var(--acc);background:var(--chip);filter:none}
+html[data-theme=dark] .btn.ghost{background:#1c2236;color:#f2f4fb!important;border-color:#4a5578}
+html[data-theme=dark] .btn.ghost:hover{background:#252c47;border-color:var(--acc)}
+.hero .meta{margin-top:20px;color:var(--mut);font-size:14px}
+.window{border:1px solid #232842;border-radius:16px;overflow:hidden;background:var(--code-bg);box-shadow:var(--shadow)}
+.window .bar{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#171b31;border-bottom:1px solid #232842}
+.window .dot{width:11px;height:11px;border-radius:50%}
+.window .fname{color:#8fa0cc;font:13px ui-monospace,monospace;margin-left:8px}
+.window pre{padding:20px 22px;font-size:14.5px}
+.window .out{border-top:1px solid #232842;padding:13px 22px;color:#6ee7b7;font:13.5px ui-monospace,monospace;background:#0b0e1c}
+.section{max-width:1240px;margin:0 auto;padding:44px 24px 10px}
+.section h2{font-size:30px;letter-spacing:-.02em;margin:0 0 6px}
+.section .sub{color:var(--mut);margin:0 0 24px;font-size:16.5px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feature{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--card)}
+.feature:hover{border-color:var(--acc)}
+.feature .ic{width:40px;height:40px;border-radius:11px;background:var(--chip);display:grid;place-items:center;margin-bottom:13px}
+.feature h3{margin:0 0 6px;font-size:17px}.feature p{margin:0;color:var(--mut);font-size:14.5px}
+.pathgroup{margin-bottom:30px}
+.pathgroup h3{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:14px;padding:17px 19px;color:var(--tx);background:var(--card);display:block;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--acc);text-decoration:none;transform:translateY(-2px)}
+.card small{color:var(--acc-tx);font-weight:800;font-size:11.5px;letter-spacing:.08em}
+.card h4{margin:.35em 0 0;font-size:16px;line-height:1.45}
+.eco{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:14px}
+footer.site{border-top:1px solid var(--line);margin-top:64px;background:var(--bg2)}
+footer.site .cols{max-width:1240px;margin:0 auto;padding:44px 24px 20px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer.site h5{margin:0 0 12px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
+footer.site a{display:block;color:var(--mut);font-size:14.5px;padding:3px 0}
+footer.site a:hover{color:var(--tx)}
+footer.site .fine{max-width:1240px;margin:0 auto;padding:18px 24px 30px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+footer.site .fine-main{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+footer.site .fine-main strong{color:var(--tx);font-size:13.5px}
+footer.site .fine-status{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:2px 11px;font-weight:700;font-size:12px;color:var(--tx)}
+footer.site .fine-status i{width:7px;height:7px;border-radius:50%;background:#059669;display:inline-block}
+footer.site .fine-note{flex-basis:100%;line-height:1.6}
+footer.site .fine-links{display:flex;gap:10px;margin-left:auto}
+footer.site .fine-links a{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 13px;font-size:13px;font-weight:600;color:var(--tx)}
+footer.site .fine-links a:hover{border-color:var(--acc);text-decoration:none}
+@media(max-width:640px){footer.site .fine-links{margin-left:0}}
+/* search modal */
+.modal{position:fixed;inset:0;z-index:80;display:none}
+.modal.open{display:block}
+.modal .veil{position:absolute;inset:0;background:rgba(8,10,20,.55);backdrop-filter:blur(3px)}
+.modal .box{position:relative;max-width:640px;margin:9vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.modal input{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--tx);font-size:17px;padding:17px 20px;outline:none}
+.modal .hits{max-height:52vh;overflow:auto;padding:8px}
+.modal .hits a{display:block;padding:10px 13px;border-radius:10px;color:var(--tx)}
+.modal .hits a.sel,.modal .hits a:hover{background:var(--chip);text-decoration:none}
+.modal .hits small{display:block;color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.modal .none{padding:22px;color:var(--mut);text-align:center}
+.scrim{display:none}
+@media(max-width:1180px){.layout{grid-template-columns:260px minmax(0,1fr)}aside.toc{display:none}}
+@media(max-width:900px){
+ nav.topnav{display:none}.searchbtn{min-width:0}.searchbtn span,.searchbtn kbd{display:none}
+ #menuBtn{display:grid}
+ .layout{grid-template-columns:minmax(0,1fr)}
+ aside.side{position:fixed;top:var(--header);left:0;bottom:0;width:292px;z-index:55;background:var(--bg);transform:translateX(-105%);transition:transform .22s;box-shadow:var(--shadow)}
+ aside.side.open{transform:none}
+ .scrim{display:block;position:fixed;inset:var(--header) 0 0;background:rgba(8,10,20,.45);z-index:54;opacity:0;pointer-events:none;transition:opacity .22s}
+ .scrim.open{opacity:1;pointer-events:auto}
+ main.doc{padding:26px 20px 56px}
+ .hero{grid-template-columns:1fr;padding-top:40px;gap:32px}
+ .features{grid-template-columns:1fr}
+ footer.site .cols{grid-template-columns:1fr 1fr}
+ .pager{grid-template-columns:1fr}.pager .next{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header.top,aside.side,aside.toc,.pager,.copy,#progress{display:none!important}.layout{grid-template-columns:1fr}main.doc{max-width:none}}
+
+/* responsive fix 2026-12-25 */
+html,body{overflow-x:hidden;max-width:100%}
+img,svg,video{max-width:100%}
+.hero>*,.features>*,.cards>*,.eco>*,footer.site .cols>*,.layout>*,main.doc{min-width:0}
+.window,.codeblock{max-width:100%;min-width:0}
+.window pre,.codeblock pre{max-width:100%}
+.card,.feature{overflow-wrap:break-word}
+.cards,.eco{grid-template-columns:repeat(auto-fill,minmax(min(258px,100%),1fr))}
+header.top{max-width:100vw}
+@media(max-width:900px){
+ header.top{gap:8px;padding:0 12px}
+ .logo{font-size:17px}.searchbtn{padding:7px 9px}
+ .hero{padding:36px 16px 24px;grid-template-columns:minmax(0,1fr)}
+ .hero h1{font-size:clamp(32px,10vw,44px)}
+ .hero p.lead{font-size:17px}
+ .section{padding:36px 16px 8px}
+ .window pre{padding:16px;font-size:13px}
+ .window .out{padding:12px 16px;overflow-wrap:anywhere}
+ aside.side{width:min(292px,86vw)}
+ .modal .box{margin:6vh 12px 0}
+ footer.site .cols{padding:36px 16px 16px}
+}
+@media(max-width:480px){
+ .logo .ver{display:none}
+ .langbtn{padding:7px 9px;font-size:13px}
+ .btns .btn{flex:1 1 auto;text-align:center;padding:12px 14px}
+ footer.site .cols{grid-template-columns:minmax(0,1fr)}
+ .features{grid-template-columns:minmax(0,1fr)}
+ main.doc{padding:24px 16px 52px}
+ main.doc h1{font-size:28px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div id="progress"></div>
+<header class="top">
+<button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
+<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.12.0</span></a>
+<nav class="topnav" aria-label="Main">
+<a href="../mm/01-install.html">သင်ယူရန်</a>
+<a href="../mm/14-stdlib.html">Reference</a>
+<a href="https://zepalang-dev.github.io/zepa-studio/">Zepa Studio</a>
+<a href="../mm/19-feature-matrix.html">Matrix</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-samples">Samples</a>
+<a href="https://github.com/ZepaLang-Dev">GitHub</a>
+</nav>
+<div class="spacer"></div>
+<button class="searchbtn" id="searchBtn" type="button">⌕ <span>Docs ရှာရန်</span><kbd>Ctrl K</kbd></button>
+<button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle theme">☾</button>
+<a class="langbtn" href="../en/22-safe-execution.html">English</a>
+</header>
+<div class="layout"><aside class="side" id="side" aria-label="Lessons"><h4>စတင်ရန်</h4><a class="" href="01-install.html"><span class="n">01</span>Zepa သွင်းနည်း (Installing Zepa)</a><a class="" href="02-hello.html"><span class="n">02</span>Hello, Zepa</a><h4>Language အခြေခံ</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Project တည်ဆောက်ခြင်း</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing (စမ်းသပ်ခြင်း)</a><a class="" href="11-packages.html"><span class="n">11</span>Packages (ပက်ကေ့ဂျ်များ)</a><a class="" href="12-cli.html"><span class="n">12</span>CLI (Command-Line Interface)</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification နှင့် အခြေအနေ</a><a class="" href="14-stdlib.html"><span class="n">14</span>Standard Library (Stdlib)</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON နှင့် SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security — လုံခြုံစွာ Run ခြင်း</a><h4>အကူအညီ</h4><a class="" href="17-faq.html"><span class="n">17</span>FAQ — မကြာခဏ မေးလေ့ရှိသော မေးခွန်းများ</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog — Version မှတ်တမ်း</a><h4>Project အခြေအနေ</h4><a href="19-feature-matrix.html"><span class="n">19</span>Feature Matrix</a><a href="20-compiler-status.html"><span class="n">20</span>Compiler Status</a><h4>AI Agents</h4><a class="" href="19-agent-basics.html"><span class="n">19</span>AI Agent အခြေခံ</a><a class="" href="20-tool-registry.html"><span class="n">20</span>Tool Registry နှင့် Permission</a><a class="" href="21-sdk-agents.html"><span class="n">21</span>Agent SDK များ (JS/Python/Rust/Go)</a><a class="on" href="22-safe-execution.html"><span class="n">22</span>လုံခြုံစွာ Run ခြင်း</a><a class="" href="23-agent-examples.html"><span class="n">23</span>Zepa Agent ဥပမာများ</a><a href="https://zepalang-dev.github.io/zepa-studio/"><span class="n">▶</span>Zepa Studio</a></aside><main class="doc" id="content"><div class="crumbs"><a href="../index-mm.html">Zepa Docs</a> / AI Agents / 22. လုံခြုံစွာ Run ခြင်း</div><h1 id="22-run">22. လုံခြုံစွာ Run ခြင်း</h1>
+<ol><li>Grant ကျဉ်းကျဉ်း: <code>fs.read:./data</code>။ Read/write tool ခွဲပါ။</li><li>Schema စစ်ပြီး handler ထဲမှာလည်း path/size စစ်ပါ။</li><li>Run ပြီးရင် audit ဖတ်ပါ — denied က signal ပါ။</li><li>Timeout/retry/budget သုံးပါ၊ retry က idempotent tool ပဲ။</li></ol>
+<h2 id="section">သတိ<a class="anchor" href="#section" aria-label="Link to section">#</a></h2>
+<p>OS sandbox မဟုတ်ပါ။ Handler က host process လုပ်နိုင်တာ အကုန်လုပ်နိုင်တယ်။ Isolation အစစ်လိုရင် container/VM သုံးပါ။</p>
+<h2 id="section">လေ့ကျင့်ရန်<a class="anchor" href="#section" aria-label="Link to section">#</a></h2>
+<p>Read-only notes agent အတွက် grant ရေးပါ။</p><div class="pager"><a href="21-sdk-agents.html"><small>← Previous</small>21. Agent SDK များ (JS/Python/Rust/Go)</a><a class="next" href="23-agent-examples.html"><small>Next →</small>23. Zepa Agent ဥပမာများ</a></div><p class="editline"><a href="mm/22-safe-execution.html">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#section">သတိ</a><a class="" href="#section">လေ့ကျင့်ရန်</a></aside></div><div class="scrim" id="scrim"></div>
+<footer class="site">
+<div class="cols">
+<div><a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa</a>
+<p style="color:var(--mut);font-size:14.5px;max-width:340px">AI agent နှင့် backend application များအတွက် ရိုးရှင်းသော AI-native language။</p></div>
+<div><h5>သင်ယူရန်</h5>
+<a href="../mm/01-install.html">Install</a><a href="../mm/02-hello.html">Hello, Zepa</a>
+<a href="../mm/04-functions.html">Functions</a><a href="../mm/12-cli.html">CLI</a></div>
+<div><h5>Ecosystem</h5>
+<a href="https://github.com/ZepaLang-Dev/zepa-samples">Samples</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-starter">API Starter</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-vscode-extension">VS Code Extension</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-packages">Packages</a></div>
+<div><h5>SDKs</h5>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a>
+<a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+</div>
+<div class="fine">
+<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
+<span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+<nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+</div>
+</footer>
+<div class="modal" id="searchModal" role="dialog" aria-label="Search">
+<div class="veil"></div>
+<div class="box"><input id="searchInput" type="search" placeholder="Docs ရှာရန်…" autocomplete="off">
+<div class="hits" id="searchHits"></div></div>
+</div>
+<script type="application/json" id="idx">[{"t": "1. Zepa သွင်းနည်း (Installing Zepa)", "u": "01-install.html", "x": " 1. Zepa သွင်းနည်း (Installing Zepa) Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI က Rust reference ဖြစ်နေဆဲ ( self_hosted=false )၊ parser/type/typed IR က partial ဖြစ်တယ်။ ဒီစာအုပ်က proven surface ကိုပဲ သင်ပြီး limitation ရှိရင် ပွင့်ပွင့်လင်းလင်း ပြောမယ်။ ဒီအခန်းမှာ — 1. Installation route ရွေးမယ် (release binary သို့မဟုတ် source build)။ 2. zepa version နဲ့ စစ်မယ်။ 3. ပထမ proj"}, {"t": "2. Hello, Zepa", "u": "02-hello.html", "x": " 2. Hello, Zepa Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI က Rust reference ( self_hosted=false )၊ parser/type/typed IR partial။ ဒီအခန်းမှာ ပထမ program တွေ ရေးမယ်၊ run မယ်၊ ဖျက်မယ်၊ ပြင်မယ်။ Zepa file တိုင်းကို အုပ်ချုပ်တဲ့ စည်းမျဉ်းအသေးတွေ — statement, indentation, comment, printing — သင်မယ်။ 2.1 အသေးဆုံး program main.zp ဖန်တီးပါ — zepa say \"Hello, Zepa!\" Run ပါ — bash zepa r"}, {"t": "3. Variables and Values", "u": "03-variables.html", "x": " 3. Variables and Values Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI က Rust reference ( self_hosted=false )၊ parser/type/typed IR partial။ Program တွေက value တွေနဲ့ တွက်ပြီး name တွေအောက်မှာ မှတ်တယ်။ ဒီအခန်းမှာ let နဲ့ ချည်တာ၊ reassignment၊ core value kind တွေ၊ list/map၊ name ဘယ်မှာ မြင်ရလဲ ဆုံးဖြတ်တဲ့ scope စည်းမျဉ်းတွေ ပါတယ်။ 3.1 let နဲ့ နာမည် ချည်ခြင်း zepa let name = \"Z"}, {"t": "4. Functions", "u": "04-functions.html", "x": " 4. Functions Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI က Rust reference ( self_hosted=false )၊ parser/type/typed IR partial။ Function တွေက computation ကို နာမည်အောက်မှာ ထုပ်ပိုးတယ်၊ ပြန်သုံးလို့၊ test လုပ်လို့၊ တစ်ချက်ကြည့် ဖတ်လို့ ရအောင်။ ဒီအခန်းမှာ define/call၊ parameter/return value၊ local scope၊ recursion၊ closure ပါတယ်။ 4.1 Define နဲ့ call zepa fn add(a, b): return "}, {"t": "5. Types", "u": "05-types.html", "x": " 5. Types Zepa v2.11.19 — B4 certified (acceptance contract scope). Shipped CLI က Rust reference ( self_hosted=false )၊ type inference က partial ပါ — ဒီအခန်းက ဒီနေ့ စစ်နေတဲ့ annotated surface ကို သင်ပြီး inference ကန့်သတ် ရှိတဲ့နေရာ မှတ်သားမယ်။ Value တိုင်းမှာ kind ရှိတယ် — number, text, bool, list, map စသဖြင့်။ Type checker က အဲ့ kind တွေသုံးပြီး run time မှာ fail မယ့် program တွေကို program မrun "}, {"t": "6. Control Flow", "u": "06-control.html", "x": " 6. Control Flow Control flow ဆိုတာ program က ဆုံးဖြတ် ပြီး ထပ်လုပ် တဲ့နည်းပါ — condition မှန်မှ block ကို run မယ်၊ item တိုင်းအတွက် တစ်ခါ run မယ်၊ ဒါမှမဟုတ် တစ်ခုခု ပြောင်းတဲ့အထိ ဆက်လုပ်မယ်။ ဒီသင်ခန်းစာမှာ if / else ၊ and ၊ or ၊ not ၊ for ၊ while ၊ break ၊ continue ပါမယ်။ 6.1 Syntax အကျဉ်း Block header တိုင်း : နဲ့ ဆုံးပြီး body ကို အောက်မှာ indent လုပ်ရတယ်။ zepa if condition: say \"yes\" else: say "}, {"t": "7. Modules", "u": "07-modules.html", "x": " 7. Modules Module ဆိုတာ main file က သုံးနိုင်တဲ့ function တွေပါတဲ့ နောက် Zepa file တစ်ခုပါ။ ဒီသင်ခန်းစာက program ကို helper file util.zp နဲ့ import \"util.zp\" နဲ့ import လုပ်တဲ့ main file ခွဲပြမယ်။ 7.1 Syntax အကျဉ်း Module ဆိုတာ function definition တွေပါတဲ့ သာမန် Zepa file ပါ — zepa fn shout(name): return upper(name) နောက် file က အပေါ်ဆုံးမှာ တစ်ကြောင်းနဲ့ အဲ့ definition တွေ ယူလာတယ် — zepa import \"uti"}, {"t": "8. Classes", "u": "08-classes.html", "x": " 8. Classes Class က data ကို သူနဲ့ဆိုင်တဲ့ function တွေနဲ့ တွဲထားတယ်။ Class ကနေ ဆောက်တဲ့ object တိုင်းမှာ ကိုယ်ပိုင် data ရှိပြီး method ခေါ်ရင် အဲ့ object ရဲ့ data နဲ့ မှန်တဲ့ function ကို run တယ်။ ဒီသင်ခန်းစာက counter နဲ့ account အသေးလေး ဆောက်ပြမယ်။ 8.1 Syntax အကျဉ်း zepa class Counter: fn init(self): self.count = 0 fn inc(self): self.count = self.count + 1 class Counter: က class စတယ်၊ body ကို b"}, {"t": "9. Errors", "u": "09-errors.html", "x": " 9. Errors File ပျောက်တတ်တယ်၊ input က အဓိပ္ပာယ်မရှိတတ်တယ်။ ကောင်းတဲ့ program က အဲ့အခါ ဘာဖြစ်မလဲ ကြိုဆုံးဖြတ်ထားတယ်။ ဒီသင်ခန်းစာမှာ raise ၊ try / except ၊ assert နဲ့ JSON data ကို လုံခြုံစွာ ဖတ်/ရေးတာ ပါမယ်။ 9.1 Syntax အကျဉ်း zepa try: risky_work() except err: say err try: block ထဲက code က သာမန် run တယ်။ အထဲမှာ error raise လုပ်ရင် execution က except err: ကို ခုန်သွားပြီး err မှာ error ရှိတယ်၊ ဒီမှာ "}, {"t": "10. Testing (စမ်းသပ်ခြင်း)", "u": "10-testing.html", "x": " 10. Testing (စမ်းသပ်ခြင်း) Testing ဆိုသည်မှာ ဘာဖြစ်သင့်သည်ကို code ဖြင့် ရေးထားပြီး၊ ပြင်ဆင်မှုတိုင်းနောက် ကွန်ပျူတာက ပြန်စစ်နိုင်အောင် လုပ်ခြင်းဖြစ်သည်။ Zepa တွင် အခြေခံမှာ assert ဖြစ်ပြီး project အဆင့် command မှာ zepa test ဖြစ်သည်။ 10.1 Syntax နှင့် commands ပုံစံ အဓိပ္ပာယ် assert(condition, \"message\") condition မှန်လျှင် ဆက်လုပ်၊ မှားလျှင် message ဖြင့် ရပ် zepa test project ၏ tests များ run ပါ "}, {"t": "11. Packages (ပက်ကေ့ဂျ်များ)", "u": "11-packages.html", "x": " 11. Packages (ပက်ကေ့ဂျ်များ) Manifest သည် project အမည်နှင့် မှီခိုမှုများကို မှတ်တမ်းတင်သည်။ Zepa တွင် ထိုဖိုင်မှာ zepa.toml ဖြစ်ပြီး အတိအကျ resolve လုပ်ပြီးသော dependency set ကို zepa.lock တွင် ထားသည်။ ဤသင်ခန်းစာတွင် v2.11.19 ၏ package gaps များကိုလည်း ရိုးသားစွာ ဖော်ပြထားသည်။ 11.1 Commands Command လုပ်ဆောင်ချက် zepa init Project အသစ် စတင်ပါ ( zepa.toml အပါအဝင်) zepa add <package Dependency တစ်ခု ထည့်"}, {"t": "12. CLI (Command-Line Interface)", "u": "12-cli.html", "x": " 12. CLI (Command Line Interface) Run၊ check၊ test၊ package လုပ်ခြင်းအားလုံးသည် program တစ်ခုတည်းဖြစ်သော zepa မှတဆင့် သွားသည်။ ဤသင်ခန်းစာသည် command တိုင်း၏ အသုံးဝင်ပုံ၊ နေ့စဉ် workflow နှင့် မရှိသေးသော commands များကို ပြထားသည်။ 12.1 Command table Command ရည်ရွယ်ချက် zepa version Zepa version ပြပါ zepa init Project အသစ် စပါ (template အမည်: hello zepa ) zepa run main.zp Source file run ပါ zepa check မ ru"}, {"t": "13. Specification နှင့် အခြေအနေ", "u": "13-spec.html", "x": " 13. Specification နှင့် အခြေအနေ ဤနောက်ဆုံးသင်ခန်းစာသည် Zepa အကြောင်း ဆိုထားချက်များကို အကဲဖြတ်နည်း ကို သင်ပေးသည် — ကျွန်ုပ်တို့၏ ဆိုထားချက်များ အပါအဝင်။ Specification သည် ကတိပြုချက်ကို ပြောပြီး evidence သည် ထိုကတိ မည်မျှ သက်သေပြပြီးသည်ကို ပြသည်။ Planned၊ partial သို့မဟုတ် prepared သာ ဖြစ်သော feature ပေါ်တွင် မတည်ဆောက်မိရန် ထိုကွာခြားချက်ကို သိထားပါ။ 13.1 အဓိက ဝေါဟာရများ ဝေါဟာရ အဓိပ္ပာယ် Acceptance"}, {"t": "14. Standard Library (Stdlib)", "u": "14-stdlib.html", "x": " 14. Standard Library (Stdlib) Standard library ဆိုတာ language နဲ့အတူ ပါလာတဲ့ အသင့်သုံး function တွေ စုစည်းထားတာ ဖြစ်ပါတယ်။ ကိုယ်တိုင် အစကနေ ပြန်ရေးစရာ မလိုဘဲ string, list, map နဲ့ JSON လို အခြေခံ အလုပ်တွေကို အသင့်သုံး function ခေါ်ပြီး လုပ်နိုင်ပါတယ်။ ဒီသင်ခန်းစာမှာ stdlib ကို ဘယ်လို ဖတ်ရမလဲ၊ ဘယ်ဟာက တကယ် ရပြီးသား၊ ဘယ်ဟာက pending ဖြစ်နေသေးလဲ ဆိုတာကို ရိုးသားစွာ ခွဲခြားပြပါမယ်။ သတိ: v2.11.19 မှာ st"}, {"t": "15. HTTP, JSON နှင့် SQLite", "u": "15-http-json-sqlite.html", "x": " 15. HTTP, JSON နှင့် SQLite Backend application တစ်ခုမှာ အဓိက အလုပ် သုံးခု ရှိပါတယ် — request လက်ခံတာ၊ data ကို JSON အဖြစ် ပြန်ပေးတာနဲ့ database မှာ သိမ်းတာပါ။ ဒီသင်ခန်းစာမှာ Zepa ရဲ့ HTTP, JSON, SQLite လမ်းကြောင်းကို ရှင်းပြပါမယ်။ ဒါပေမယ့် အစမှာတင် ရိုးသားစွာ ပြောထားရမှာက လက်ရှိ အခြေအနေက contract အဆင့်မှာ ရှိသေးတယ် ဆိုတာပါ။ သတိ: HTTP router contract နဲ့ host adapter ရှိပေမယ့် real socket မရှိသေးပ"}, {"t": "16. Security — လုံခြုံစွာ Run ခြင်း", "u": "16-security.html", "x": " 16. Security — လုံခြုံစွာ Run ခြင်း Zepa ကို AI agent တွေနဲ့ အလုပ်လုပ်ဖို့ ရည်ရွယ်ထားတဲ့အတွက် မသိတဲ့ code ကို run ရတဲ့ အခြေအနေတွေ ရှိလာနိုင်ပါတယ်။ သူများရေးတဲ့ code၊ AI ထုတ်ပေးတဲ့ code ဒါမှမဟုတ် internet က ရတဲ့ code ကို run တဲ့အခါ ကိုယ့် file တွေ၊ network နဲ့ system ကို ကာကွယ်ထားဖို့ လိုပါတယ်။ ဒီသင်ခန်းစာမှာ လက်ရှိ တကယ်ရှိတဲ့ ကာကွယ်မှုနဲ့ အဆိုပြုထားဆဲ အရာတွေကို ခွဲခြားရှင်းပြပါမယ်။ သတိ: ZEPA_UNTRUS"}, {"t": "17. FAQ — မကြာခဏ မေးလေ့ရှိသော မေးခွန်းများ", "u": "17-faq.html", "x": " 17. FAQ — မကြာခဏ မေးလေ့ရှိသော မေးခွန်းများ Zepa ကို စသင်တဲ့သူတွေ မေးလေ့ရှိတဲ့ မေးခွန်းတွေကို ဒီသင်ခန်းစာမှာ စုစည်းဖြေကြားထားပါတယ်။ အဖြေတိုင်းမှာ လက်ရှိ အခြေအနေကို ရိုးသားစွာ ဖော်ပြထားပါတယ် — ရပြီးသားကို ရပြီလို့၊ မရသေးတာကို မရသေးဘူးလို့ ရှင်းရှင်းလင်းလင်း ပြောထားပါတယ်။ ရည်မှန်းချက် ဒီသင်ခန်းစာ ပြီးရင် သင် အောက်ပါတို့ကို လုပ်နိုင်ရပါမယ်။ Zepa ရဲ့ လက်ရှိ version နဲ့ certification scope ကို ရှင်းပြနို"}, {"t": "18. Changelog — Version မှတ်တမ်း", "u": "18-changelog.html", "x": " 18. Changelog — Version မှတ်တမ်း Changelog ဆိုတာ version တစ်ခုချင်းစီမှာ ဘာတွေ ပြောင်းလဲခဲ့လဲ ဆိုတာ မှတ်တမ်းတင်ထားတဲ့ စာရွက် ဖြစ်ပါတယ်။ upgrade မလုပ်ခင် changelog ကို ဖတ်တာက ကိုယ့် code ကို ထိခိုက်နိုင်တဲ့ ပြောင်းလဲမှုတွေကို ကြိုသိနိုင်စေပါတယ်။ ဒီသင်ခန်းစာမှာ လက်ရှိ version ရဲ့ အခြေအနေနဲ့ changelog ဖတ်ပုံကို ရှင်းပြပါမယ်။ မှတ်ချက်: ဒီသင်ခန်းစာမှာ အတည်ပြုထားတဲ့ အချက်တွေကိုသာ ရေးထားပါတယ်။ အရင် vers"}, {"t": "19. AI Agent အခြေခံ", "u": "19-agent-basics.html", "x": "AI Agents lesson 19: AI Agent အခြေခံ"}, {"t": "20. Tool Registry နှင့် Permission", "u": "20-tool-registry.html", "x": "AI Agents lesson 20: Tool Registry နှင့် Permission"}, {"t": "21. Agent SDK များ (JS/Python/Rust/Go)", "u": "21-sdk-agents.html", "x": "AI Agents lesson 21: Agent SDK များ (JS/Python/Rust/Go)"}, {"t": "22. လုံခြုံစွာ Run ခြင်း", "u": "22-safe-execution.html", "x": "AI Agents lesson 22: လုံခြုံစွာ Run ခြင်း"}, {"t": "23. Zepa Agent ဥပမာများ", "u": "23-agent-examples.html", "x": "AI Agents lesson 23: Zepa Agent ဥပမာများ"}]</script>
+<script>
+(function(){
+var root=document.documentElement;
+var themeBtn=document.getElementById('themeBtn');
+function setIcon(){if(themeBtn)themeBtn.textContent=root.dataset.theme==='dark'?'☀':'☾';}
+setIcon();
+if(themeBtn)themeBtn.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('zepa-theme',t)}catch(e){}setIcon();};
+/* mobile drawer */
+var menu=document.getElementById('menuBtn'),side=document.getElementById('side'),scrim=document.getElementById('scrim');
+function drawer(open){if(side)side.classList.toggle('open',open);if(scrim)scrim.classList.toggle('open',open);}
+if(menu)menu.onclick=function(){drawer(!side.classList.contains('open'));};
+if(scrim)scrim.onclick=function(){drawer(false);};
+/* reading progress */
+var bar=document.getElementById('progress');
+addEventListener('scroll',function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';},{passive:true});
+/* syntax highlight (zepa/bash/json-ish) */
+var KW=/\b(fn|let|const|if|elif|else|for|while|return|break|continue|class|import|export|from|try|except|raise|in|and|or|not|true|false|none|self|async|await|match|echo|cd|git|cargo|zepa)\b/g;
+document.querySelectorAll('pre code').forEach(function(el){
+  var text=el.textContent, out='', i=0;
+  var re=/("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')|(#[^\n]*|\/\/[^\n]*)|(\b\d+(?:\.\d+)?\b)|([A-Za-z_][A-Za-z0-9_]*)(?=\s*\()|([A-Z][A-Za-z0-9_]*)/g, m, last=0;
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function kw(s){return esc(s).replace(KW,'<span class="tok-k">$1</span>');}
+  while((m=re.exec(text))){
+    out+=kw(text.slice(last,m.index));
+    if(m[1])out+='<span class="tok-s">'+esc(m[1])+'</span>';
+    else if(m[2])out+='<span class="tok-c">'+esc(m[2])+'</span>';
+    else if(m[3])out+='<span class="tok-n">'+esc(m[3])+'</span>';
+    else if(m[4])out+='<span class="tok-f">'+esc(m[4])+'</span>';
+    else if(m[5])out+='<span class="tok-t">'+esc(m[5])+'</span>';
+    last=re.lastIndex;
+  }
+  out+=kw(text.slice(last));
+  el.innerHTML=out;
+});
+/* copy buttons */
+document.querySelectorAll('.copy').forEach(function(btn){
+  btn.onclick=function(){
+    var code=btn.closest('.codeblock').querySelector('code').textContent;
+    function done(){btn.textContent='Copied ✓';setTimeout(function(){btn.textContent='Copy';},1600);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,done);}
+    else{var ta=document.createElement('textarea');ta.value=code;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}
+  };
+});
+/* TOC scrollspy */
+var tocLinks=document.querySelectorAll('aside.toc a');
+if(tocLinks.length&&'IntersectionObserver' in window){
+  var map={};tocLinks.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tocLinks.forEach(function(a){a.classList.remove('on');});var a=map[e.target.id];if(a)a.classList.add('on');}});},{rootMargin:'-70px 0px -70% 0px'});
+  document.querySelectorAll('main.doc h2[id],main.doc h3[id]').forEach(function(h){obs.observe(h);});
+}
+/* search modal */
+var modal=document.getElementById('searchModal'),input=document.getElementById('searchInput'),hits=document.getElementById('searchHits');
+var idxEl=document.getElementById('idx'),IDX=idxEl?JSON.parse(idxEl.textContent):[];
+var sel=0,current=[];
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function render(){
+  var q=input.value.trim().toLowerCase();
+  current=q?IDX.filter(function(x){return (x.t+' '+x.x).toLowerCase().indexOf(q)>-1;}).slice(0,10):IDX.slice(0,8);
+  sel=0;
+  hits.innerHTML=current.length?current.map(function(x,i){return '<a href="'+x.u+'" class="'+(i===0?'sel':'')+'">'+esc(x.t)+'<small>'+esc(x.x.slice(0,110))+'</small></a>';}).join(''):'<div class="none">No results</div>';
+}
+function openSearch(){modal.classList.add('open');input.value='';render();setTimeout(function(){input.focus();},30);}
+function closeSearch(){modal.classList.remove('open');}
+var sb=document.getElementById('searchBtn');if(sb)sb.onclick=openSearch;
+if(modal){modal.querySelector('.veil').onclick=closeSearch;input.addEventListener('input',render);}
+addEventListener('keydown',function(e){
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch();}
+  if(!modal||!modal.classList.contains('open'))return;
+  if(e.key==='Escape')closeSearch();
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,Math.min(current.length-1,sel+(e.key==='ArrowDown'?1:-1)));
+    hits.querySelectorAll('a').forEach(function(a,i){a.classList.toggle('sel',i===sel);});}
+  if(e.key==='Enter'&&current[sel])location.href=current[sel].u;
+});
+})();
+</script>
+</body>
+</html>
