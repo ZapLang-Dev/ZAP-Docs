@@ -13,3 +13,8 @@
 - [Packages](11-packages.md)
 - [CLI Reference](12-cli.md)
 - [Language Specification](13-spec.md)
+- [AI Agent Basics](19-agent-basics.md)
+- [Tool Registry & Permissions](20-tool-registry.md)
+- [Agent SDKs: JS, Python, Rust, Go](21-sdk-agents.md)
+- [Safe Execution](22-safe-execution.md)
+- [Agent Examples in Zepa](23-agent-examples.md)
