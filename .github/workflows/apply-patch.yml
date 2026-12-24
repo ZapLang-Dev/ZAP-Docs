@@ -1,0 +1,34 @@
+name: Apply patch
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/apply-patch.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply patch and remove playground
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f zepa-docs-fix.patch ]; then
+            git apply --whitespace=nowarn zepa-docs-fix.patch
+            rm -f zepa-docs-fix.patch
+          fi
+          rm -f site/en/playground.html site/mm/playground.html
+          rm -f .github/workflows/apply-patch.yml
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Apply responsive and agent lessons sidebar patch, remove playground"
+          git push origin main
