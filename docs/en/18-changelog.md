@@ -1,8 +1,8 @@
 # 18. Changelog
 
 A changelog is a project's memory. It records what shipped, what was proven, what changed under
-the reader's feet, and what was deliberately deferred. This final lesson teaches you to read
-Zepa's changelog critically, using v2.11.19 as the worked example, so release announcements
+the reader's feet, and what was deliberately deferred. This lesson teaches you to read
+Zepa's changelog critically, the current release is v2.12.0, and v2.11.19 is used below as the worked example, so release announcements
 never mislead you.
 
 > **Honesty note.** Zepa v2.11.19 is B4 acceptance-contract certified, scope-limited to the
