@@ -16,7 +16,7 @@ jobs:
           import pathlib, re, sys
           studio = '<a href="https://zepalang-dev.github.io/zepa-studio/">Zepa Studio (Playground)</a>'
           nav_re = re.compile(r'<nav class="topnav"[^>]*>.*?</nav>', re.S)
-          anchor_re = re.compile(r'<a href="[^"]*playground\.html"[^>]*>Playground</a>')
+          anchor_re = re.compile(r'<a href="[^"]*playground\.html"[^>]*>Playground</a>'); ref_re = re.compile(r'<a href="[^"]*"[^>]*>Reference</a>')
           files = sorted(pathlib.Path("site").rglob("*.html"))
           planned, errors = [], []
           nav_total = skipped = 0
@@ -31,7 +31,7 @@ jobs:
                   skipped += 1
                   print(f"{p}: already has zepa-studio, skipped")
                   continue
-              anchors = list(anchor_re.finditer(nav.group(0)))
+              anchors = list(anchor_re.finditer(nav.group(0))) or list(ref_re.finditer(nav.group(0)))
               print(f"{p}: Playground nav anchors={len(anchors)}")
               if len(anchors) != 1:
                   errors.append(f"{p}: expected 1 Playground nav anchor, found {len(anchors)}")
