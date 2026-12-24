@@ -1,7 +1,20 @@
 # Zepa Docs — Lessons
 
-Lesson-style docs like other languages: [English](docs/en/README.md) · [မြန်မာ](docs/mm/README.md)
+Lesson-style docs like other languages: [English](docs/en/) · [မြန်မာ](docs/mm/)
 
 Install → Hello → Variables → Functions → Types → Control → Modules → Classes → Errors → Testing → Packages → CLI → Spec
 
-Zepa v2.11.19 B4 certified. Samples: https://github.com/ZepaLang-Dev/zepa-samples · Packages: https://github.com/ZepaLang-Dev/zepa-packages · [Zepa Studio (Playground)](https://zepalang-dev.github.io/zepa-studio/) (V1 subset preview, not the real compiler)
+**Zepa v2.12.0** (first Zepa-named release) — [release](https://github.com/hidecard/zepa/releases/tag/v2.12.0) · [announcement](https://github.com/hidecard/zepa/discussions/36) · [Zepa Studio (Playground)](https://zepalang-dev.github.io/zepa-studio/) (V1 subset preview, not the real compiler)
+
+Samples: https://github.com/ZepaLang-Dev/zepa-samples · Packages: https://github.com/ZepaLang-Dev/zepa-packages
+
+## SDKs (v0.2.0, live)
+
+SDKs wrap the `zepa` CLI (install Zepa v2.12.0 first; binary not bundled):
+
+- JavaScript/TypeScript: `npm install @zepalang/sdk` — https://www.npmjs.com/package/@zepalang/sdk
+- Python: `pip install zepa-sdk` — https://pypi.org/project/zepa-sdk/
+- Rust: `cargo add zepa-sdk` — https://crates.io/crates/zepa-sdk
+- Go: `go get github.com/ZepaLang-Dev/zepa-sdk-go@v0.2.0`
+
+Honest status: shipped CLI is still the Rust reference (`self_hosted=false`). B4 acceptance-contract certification was earned under the former Zap name; post-rename full B4 evidence is still being re-earned and is not claimed as full-green/B4 yet.
