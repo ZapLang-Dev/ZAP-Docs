@@ -1,0 +1,642 @@
+diff --git a/site/en/01-install.html b/site/en/01-install.html
+--- a/site/en/01-install.html	2026-12-25 13:04:33.582712896 +0000
++++ b/site/en/01-install.html	2026-12-25 13:04:42.969680334 +0000
+@@ -339,7 +339,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/02-hello.html b/site/en/02-hello.html
+--- a/site/en/02-hello.html	2026-12-25 13:04:33.582765955 +0000
++++ b/site/en/02-hello.html	2026-12-25 13:04:42.971462119 +0000
+@@ -389,7 +389,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/03-variables.html b/site/en/03-variables.html
+--- a/site/en/03-variables.html	2026-12-25 13:04:33.582840828 +0000
++++ b/site/en/03-variables.html	2026-12-25 13:04:42.974462119 +0000
+@@ -409,7 +409,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/04-functions.html b/site/en/04-functions.html
+--- a/site/en/04-functions.html	2026-12-25 13:04:33.582913287 +0000
++++ b/site/en/04-functions.html	2026-12-25 13:04:42.978113842 +0000
+@@ -442,7 +442,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/05-types.html b/site/en/05-types.html
+--- a/site/en/05-types.html	2026-12-25 13:04:33.582990082 +0000
++++ b/site/en/05-types.html	2026-12-25 13:04:42.981163677 +0000
+@@ -418,7 +418,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/06-control.html b/site/en/06-control.html
+--- a/site/en/06-control.html	2026-12-25 13:04:33.583040138 +0000
++++ b/site/en/06-control.html	2026-12-25 13:04:42.984309897 +0000
+@@ -385,7 +385,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/07-modules.html b/site/en/07-modules.html
+--- a/site/en/07-modules.html	2026-12-25 13:04:33.583104474 +0000
++++ b/site/en/07-modules.html	2026-12-25 13:04:42.986759589 +0000
+@@ -350,7 +350,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/08-classes.html b/site/en/08-classes.html
+--- a/site/en/08-classes.html	2026-12-25 13:04:33.583193188 +0000
++++ b/site/en/08-classes.html	2026-12-25 13:04:42.989168080 +0000
+@@ -397,7 +397,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/09-errors.html b/site/en/09-errors.html
+--- a/site/en/09-errors.html	2026-12-25 13:04:33.583266288 +0000
++++ b/site/en/09-errors.html	2026-12-25 13:04:42.991922260 +0000
+@@ -353,7 +353,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/10-testing.html b/site/en/10-testing.html
+--- a/site/en/10-testing.html	2026-12-25 13:04:33.583338236 +0000
++++ b/site/en/10-testing.html	2026-12-25 13:04:42.994571453 +0000
+@@ -332,7 +332,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/11-packages.html b/site/en/11-packages.html
+--- a/site/en/11-packages.html	2026-12-25 13:04:33.583426869 +0000
++++ b/site/en/11-packages.html	2026-12-25 13:04:42.997066113 +0000
+@@ -328,7 +328,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/12-cli.html b/site/en/12-cli.html
+--- a/site/en/12-cli.html	2026-12-25 13:04:33.583497325 +0000
++++ b/site/en/12-cli.html	2026-12-25 13:04:42.999682636 +0000
+@@ -323,7 +323,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/13-spec.html b/site/en/13-spec.html
+--- a/site/en/13-spec.html	2026-12-25 13:04:33.583567530 +0000
++++ b/site/en/13-spec.html	2026-12-25 13:04:43.002010997 +0000
+@@ -345,7 +345,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/14-stdlib.html b/site/en/14-stdlib.html
+--- a/site/en/14-stdlib.html	2026-12-25 13:04:33.583638287 +0000
++++ b/site/en/14-stdlib.html	2026-12-25 13:04:43.004339898 +0000
+@@ -327,7 +327,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/15-http-json-sqlite.html b/site/en/15-http-json-sqlite.html
+--- a/site/en/15-http-json-sqlite.html	2026-12-25 13:04:33.583716444 +0000
++++ b/site/en/15-http-json-sqlite.html	2026-12-25 13:04:43.006926606 +0000
+@@ -336,7 +336,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/16-security.html b/site/en/16-security.html
+--- a/site/en/16-security.html	2026-12-25 13:04:33.583785939 +0000
++++ b/site/en/16-security.html	2026-12-25 13:04:43.008462118 +0000
+@@ -329,7 +329,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/17-faq.html b/site/en/17-faq.html
+--- a/site/en/17-faq.html	2026-12-25 13:04:33.583854903 +0000
++++ b/site/en/17-faq.html	2026-12-25 13:04:43.013178494 +0000
+@@ -326,7 +326,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/18-changelog.html b/site/en/18-changelog.html
+--- a/site/en/18-changelog.html	2026-12-25 13:04:33.583926270 +0000
++++ b/site/en/18-changelog.html	2026-12-25 13:04:43.015613255 +0000
+@@ -347,7 +347,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/19-agent-basics.html b/site/en/19-agent-basics.html
+--- a/site/en/19-agent-basics.html	2026-12-25 13:04:33.584160502 +0000
++++ b/site/en/19-agent-basics.html	2026-12-25 13:04:43.023650287 +0000
+@@ -258,7 +258,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/19-feature-matrix.html b/site/en/19-feature-matrix.html
+--- a/site/en/19-feature-matrix.html	2026-12-25 13:04:33.584015744 +0000
++++ b/site/en/19-feature-matrix.html	2026-12-25 13:04:43.018268036 +0000
+@@ -259,7 +259,7 @@
+ <div><h5>SDKs</h5><a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/20-compiler-status.html b/site/en/20-compiler-status.html
+--- a/site/en/20-compiler-status.html	2026-12-25 13:04:33.584087973 +0000
++++ b/site/en/20-compiler-status.html	2026-12-25 13:04:43.021489118 +0000
+@@ -261,7 +261,7 @@
+ <div><h5>SDKs</h5><a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/20-tool-registry.html b/site/en/20-tool-registry.html
+--- a/site/en/20-tool-registry.html	2026-12-25 13:04:33.584229426 +0000
++++ b/site/en/20-tool-registry.html	2026-12-25 13:04:43.025985427 +0000
+@@ -255,7 +255,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/21-sdk-agents.html b/site/en/21-sdk-agents.html
+--- a/site/en/21-sdk-agents.html	2026-12-25 13:04:33.584297598 +0000
++++ b/site/en/21-sdk-agents.html	2026-12-25 13:04:43.027983330 +0000
+@@ -253,7 +253,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/22-safe-execution.html b/site/en/22-safe-execution.html
+--- a/site/en/22-safe-execution.html	2026-12-25 13:04:33.584371489 +0000
++++ b/site/en/22-safe-execution.html	2026-12-25 13:04:43.029776596 +0000
+@@ -252,7 +252,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/en/23-agent-examples.html b/site/en/23-agent-examples.html
+--- a/site/en/23-agent-examples.html	2026-12-25 13:04:33.584461424 +0000
++++ b/site/en/23-agent-examples.html	2026-12-25 13:04:43.031827670 +0000
+@@ -252,7 +252,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/index-mm.html b/site/index-mm.html
+--- a/site/index-mm.html	2026-12-25 13:04:33.584544189 +0000
++++ b/site/index-mm.html	2026-12-25 13:04:42.963915057 +0000
+@@ -223,7 +223,7 @@
+ 
+ <section class="hero">
+ <div>
+-<span class="badge"><i></i>Zepa v2.12.0 — B4 certified</span>
++<span class="badge"><i></i>Zepa v2.12.0 — B4 certified (CI #1231, 20/20)</span>
+ <h1>Zepa <em>Programming</em> Language</h1>
+ <p class="lead">AI agent နှင့် backend application များကို ရေးသား၊ စစ်ဆေး၊ လုံခြုံစွာ run ပြီး native binary အဖြစ် build လုပ်ရန် ရိုးရှင်းသော AI-native language။</p>
+ <div class="btns"><a class="btn" href="mm/01-install.html">စတင်သင်ယူရန် →</a>
+@@ -263,7 +263,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/index.html b/site/index.html
+--- a/site/index.html	2026-12-25 13:04:33.584650298 +0000
++++ b/site/index.html	2026-12-25 13:04:42.967022168 +0000
+@@ -223,7 +223,7 @@
+ 
+ <section class="hero">
+ <div>
+-<span class="badge"><i></i>Zepa v2.12.0 — B4 certified</span>
++<span class="badge"><i></i>Zepa v2.12.0 — B4 certified (CI #1231, 20/20)</span>
+ <h1>Write it. Check it. <em>Ship it native.</em></h1>
+ <p class="lead">Zepa is a simple AI-native language for writing, checking and safely running AI-agent and backend applications — and building them as native binaries.</p>
+ <div class="btns"><a class="btn" href="en/01-install.html">Start learning →</a>
+@@ -263,7 +263,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/01-install.html b/site/mm/01-install.html
+--- a/site/mm/01-install.html	2026-12-25 13:04:33.584795476 +0000
++++ b/site/mm/01-install.html	2026-12-25 13:04:43.034371744 +0000
+@@ -334,7 +334,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/02-hello.html b/site/mm/02-hello.html
+--- a/site/mm/02-hello.html	2026-12-25 13:04:33.584887505 +0000
++++ b/site/mm/02-hello.html	2026-12-25 13:04:43.037095989 +0000
+@@ -382,7 +382,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/03-variables.html b/site/mm/03-variables.html
+--- a/site/mm/03-variables.html	2026-12-25 13:04:33.584951872 +0000
++++ b/site/mm/03-variables.html	2026-12-25 13:04:43.038462116 +0000
+@@ -408,7 +408,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/04-functions.html b/site/mm/04-functions.html
+--- a/site/mm/04-functions.html	2026-12-25 13:04:33.585035087 +0000
++++ b/site/mm/04-functions.html	2026-12-25 13:04:43.041832199 +0000
+@@ -442,7 +442,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/05-types.html b/site/mm/05-types.html
+--- a/site/mm/05-types.html	2026-12-25 13:04:33.585119624 +0000
++++ b/site/mm/05-types.html	2026-12-25 13:04:43.049928300 +0000
+@@ -418,7 +418,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/06-control.html b/site/mm/06-control.html
+--- a/site/mm/06-control.html	2026-12-25 13:04:33.585193495 +0000
++++ b/site/mm/06-control.html	2026-12-25 13:04:43.052627097 +0000
+@@ -391,7 +391,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/07-modules.html b/site/mm/07-modules.html
+--- a/site/mm/07-modules.html	2026-12-25 13:04:33.585312163 +0000
++++ b/site/mm/07-modules.html	2026-12-25 13:04:43.055193575 +0000
+@@ -351,7 +351,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/08-classes.html b/site/mm/08-classes.html
+--- a/site/mm/08-classes.html	2026-12-25 13:04:33.585386605 +0000
++++ b/site/mm/08-classes.html	2026-12-25 13:04:43.057871872 +0000
+@@ -395,7 +395,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/09-errors.html b/site/mm/09-errors.html
+--- a/site/mm/09-errors.html	2026-12-25 13:04:33.585479465 +0000
++++ b/site/mm/09-errors.html	2026-12-25 13:04:43.062136262 +0000
+@@ -356,7 +356,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/10-testing.html b/site/mm/10-testing.html
+--- a/site/mm/10-testing.html	2026-12-25 13:04:33.585557302 +0000
++++ b/site/mm/10-testing.html	2026-12-25 13:04:43.064917023 +0000
+@@ -329,7 +329,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/11-packages.html b/site/mm/11-packages.html
+--- a/site/mm/11-packages.html	2026-12-25 13:04:33.585634157 +0000
++++ b/site/mm/11-packages.html	2026-12-25 13:04:43.067772746 +0000
+@@ -319,7 +319,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/12-cli.html b/site/mm/12-cli.html
+--- a/site/mm/12-cli.html	2026-12-25 13:04:33.585707978 +0000
++++ b/site/mm/12-cli.html	2026-12-25 13:04:43.070805725 +0000
+@@ -305,7 +305,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/13-spec.html b/site/mm/13-spec.html
+--- a/site/mm/13-spec.html	2026-12-25 13:04:33.585793407 +0000
++++ b/site/mm/13-spec.html	2026-12-25 13:04:43.075107151 +0000
+@@ -343,7 +343,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/14-stdlib.html b/site/mm/14-stdlib.html
+--- a/site/mm/14-stdlib.html	2026-12-25 13:04:33.585886477 +0000
++++ b/site/mm/14-stdlib.html	2026-12-25 13:04:43.079354086 +0000
+@@ -331,7 +331,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/15-http-json-sqlite.html b/site/mm/15-http-json-sqlite.html
+--- a/site/mm/15-http-json-sqlite.html	2026-12-25 13:04:33.586061410 +0000
++++ b/site/mm/15-http-json-sqlite.html	2026-12-25 13:04:43.081689326 +0000
+@@ -338,7 +338,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/16-security.html b/site/mm/16-security.html
+--- a/site/mm/16-security.html	2026-12-25 13:04:33.586160368 +0000
++++ b/site/mm/16-security.html	2026-12-25 13:04:43.085848859 +0000
+@@ -333,7 +333,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/17-faq.html b/site/mm/17-faq.html
+--- a/site/mm/17-faq.html	2026-12-25 13:04:33.586265807 +0000
++++ b/site/mm/17-faq.html	2026-12-25 13:04:43.089704716 +0000
+@@ -321,7 +321,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/18-changelog.html b/site/mm/18-changelog.html
+--- a/site/mm/18-changelog.html	2026-12-25 13:04:33.586345096 +0000
++++ b/site/mm/18-changelog.html	2026-12-25 13:04:43.091956220 +0000
+@@ -345,7 +345,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/19-agent-basics.html b/site/mm/19-agent-basics.html
+--- a/site/mm/19-agent-basics.html	2026-12-25 13:04:33.586570295 +0000
++++ b/site/mm/19-agent-basics.html	2026-12-25 13:04:43.098604765 +0000
+@@ -252,7 +252,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/19-feature-matrix.html b/site/mm/19-feature-matrix.html
+--- a/site/mm/19-feature-matrix.html	2026-12-25 13:04:33.586449102 +0000
++++ b/site/mm/19-feature-matrix.html	2026-12-25 13:04:43.094170809 +0000
+@@ -259,7 +259,7 @@
+ <div><h5>SDKs</h5><a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/20-compiler-status.html b/site/mm/20-compiler-status.html
+--- a/site/mm/20-compiler-status.html	2026-12-25 13:04:33.586515112 +0000
++++ b/site/mm/20-compiler-status.html	2026-12-25 13:04:43.096618940 +0000
+@@ -261,7 +261,7 @@
+ <div><h5>SDKs</h5><a href="https://github.com/ZepaLang-Dev/zepa-sdk-js">JavaScript</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-python">Python</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-go">Go</a><a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/20-tool-registry.html b/site/mm/20-tool-registry.html
+--- a/site/mm/20-tool-registry.html	2026-12-25 13:04:33.586655923 +0000
++++ b/site/mm/20-tool-registry.html	2026-12-25 13:04:43.101112996 +0000
+@@ -251,7 +251,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/21-sdk-agents.html b/site/mm/21-sdk-agents.html
+--- a/site/mm/21-sdk-agents.html	2026-12-25 13:04:33.586744637 +0000
++++ b/site/mm/21-sdk-agents.html	2026-12-25 13:04:43.104529752 +0000
+@@ -245,7 +245,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/22-safe-execution.html b/site/mm/22-safe-execution.html
+--- a/site/mm/22-safe-execution.html	2026-12-25 13:04:33.586820571 +0000
++++ b/site/mm/22-safe-execution.html	2026-12-25 13:04:43.106794186 +0000
+@@ -245,7 +245,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
+diff --git a/site/mm/23-agent-examples.html b/site/mm/23-agent-examples.html
+--- a/site/mm/23-agent-examples.html	2026-12-25 13:04:33.586895343 +0000
++++ b/site/mm/23-agent-examples.html	2026-12-25 13:04:43.109164850 +0000
+@@ -248,7 +248,7 @@
+ <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
+ </div>
+ <div class="fine">
+-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified</span>
++<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+ <span class="fine-note">Acceptance contract scope အတွင်း certified ဖြစ်ပြီး shipped CLI က Rust reference ဖြစ်ဆဲပါ (self_hosted=false)။</span></div>
+ <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
+ </div>
