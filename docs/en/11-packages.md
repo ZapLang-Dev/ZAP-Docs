@@ -2,7 +2,7 @@
 
 A manifest names the project and records what it depends on. In Zepa that
 is `zepa.toml`; the exact resolved dependency set goes in `zepa.lock`. This
-lesson also states the package gaps in v2.11.19 honestly.
+lesson also states the package gaps honestly (released v2.12.0 vs master).
 
 ## 11.1 Commands
 
@@ -112,6 +112,33 @@ review the difference before committing.
 - Workflow: `zepa init` → rename → `zepa add` → `zepa lock` → check/test/run.
 - Current gaps: greedy resolver without backtracking, the `ZEPA_OFFLINE=0`
   bug, validation-only `zepa build`, and missing `remove`/`clean`.
+
+## 11.8 The package registry (live 2026-12-26)
+
+The static registry is live at
+[https://zepalang-dev.github.io/zepa-packages/index.json](https://zepalang-dev.github.io/zepa-packages/index.json)
+(repo: [ZepaLang-Dev/zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages)).
+First official packages, all 0.1.0, zero permissions, zero dependencies,
+SHA-256-checksummed:
+
+| Package | What it does |
+|---|---|
+| `test` | Assertion helpers and a small case runner for Zepa tests |
+| `json` | JSON helpers: safe decode, dotted path lookup, merge, pretty print |
+| `log` | Leveled structured logging in text and JSON lines |
+
+Templates index:
+https://zepalang-dev.github.io/zepa-packages/templates/index.json
+(`hello`, `cli`, `api`, `library`).
+
+Honest limits today: the index is checksum-verified; maintainer signing
+(`index.json.asc`) is pending, so signature verification is not claimed.
+`zepa search` / `info` / `add` (resolve + lock + install with a permission
+prompt) / `remove` / `clean` / `publish --dry-run`, plus `.pkg` extraction and
+import resolution, are prepared but **not in the released v2.12.0 binary yet**.
+Resolver backtracking and correct `ZEPA_OFFLINE=0` parsing are on master but
+also not in v2.12.0. Until the CLI batch ships, browse the index and read the
+package sources in the repo; do not script `zepa add json` against v2.12.0.
 
 ← Previous: [10. Testing](10-testing.md) · Next: [12. CLI](12-cli.md) →
 
