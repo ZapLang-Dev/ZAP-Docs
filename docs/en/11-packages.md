@@ -118,7 +118,7 @@ review the difference before committing.
 The static registry is live at
 [https://zepalang-dev.github.io/zepa-packages/index.json](https://zepalang-dev.github.io/zepa-packages/index.json)
 (repo: [ZepaLang-Dev/zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages)).
-First official packages, all 0.1.0, zero permissions, zero dependencies,
+Official packages (5), all 0.1.0, zero dependencies — `sqlite`/`jwt` are live and need the v2.13 binary (guest `db_*`/`crypto`),
 SHA-256-checksummed:
 
 | Package | What it does |
@@ -126,6 +126,8 @@ SHA-256-checksummed:
 | `test` | Assertion helpers and a small case runner for Zepa tests |
 | `json` | JSON helpers: safe decode, dotted path lookup, merge, pretty print |
 | `log` | Leveled structured logging in text and JSON lines |
+| `sqlite` | Guest `db_*` SQLite helpers (needs v2.13 binary) |
+| `jwt` | Guest `crypto` JWT helpers (needs v2.13 binary) |
 
 Templates index:
 https://zepalang-dev.github.io/zepa-packages/templates/index.json
