@@ -109,6 +109,34 @@ zepa lock
 - Gaps: backtracking မရှိသော greedy resolver၊ `ZEPA_OFFLINE=0` bug၊
   validation-only `zepa build`၊ `remove`/`clean` မရှိသေး။
 
+## 11.8 Package registry (2026-12-26 live)
+
+Static registry live ဖြစ်ပြီ:
+[https://zepalang-dev.github.io/zepa-packages/index.json](https://zepalang-dev.github.io/zepa-packages/index.json)
+(repo: [ZepaLang-Dev/zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages))။
+Official package ပထမဆုံး ၃ ခု၊ အားလုံး 0.1.0၊ permission မရှိ၊
+dependency မရှိ၊ SHA-256 checksum ပါသည်:
+
+| Package | လုပ်ဆောင်ချက် |
+|---|---|
+| `test` | Zepa test များအတွက် assertion helper နှင့် case runner |
+| `json` | JSON helper: safe decode, dotted path lookup, merge, pretty print |
+| `log` | Text နှင့် JSON line structured logging |
+
+Templates index:
+https://zepalang-dev.github.io/zepa-packages/templates/index.json
+(`hello`, `cli`, `api`, `library`)။
+
+Honest limit: index သည် checksum-verified သာ ဖြစ်သည်။ Maintainer signing
+(`index.json.asc`) ကျန်သေးသောကြောင့် signature verification ဟု မဆိုပါ။
+`zepa search` / `info` / `add` (resolve + lock + install + permission prompt) /
+`remove` / `clean` / `publish --dry-run` နှင့် `.pkg` extraction၊ import
+resolution တို့ ပြင်ဆင်ထားသော်လည်း **released v2.12.0 binary တွင်
+မပါသေးပါ**။ Resolver backtracking နှင့် `ZEPA_OFFLINE=0` parsing အမှန်သည်
+master တွင် ရှိသော်လည်း v2.12.0 တွင် မပါသေးပါ။ CLI batch မထွက်မချင်း index
+ကို ကြည့်ပြီး package source ကို repo တွင် ဖတ်ပါ။ v2.12.0 ဖြင့်
+`zepa add json` ကို script မရေးပါနှင့်။
+
 ← ယခင်: [10. Testing](10-testing.md) · နောက်: [12. CLI](12-cli.md) →
 
 ---
