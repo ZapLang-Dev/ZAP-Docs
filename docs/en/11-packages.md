@@ -118,7 +118,7 @@ review the difference before committing.
 The static registry is live at
 [https://zepalang-dev.github.io/zepa-packages/index.json](https://zepalang-dev.github.io/zepa-packages/index.json)
 (repo: [ZepaLang-Dev/zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages)).
-Official packages (5), all 0.1.0, zero dependencies — `sqlite`/`jwt` are live and need the v2.13 binary (guest `db_*`/`crypto`),
+Official packages: 5 live (all 0.1.0, zero dependencies — `sqlite`/`jwt` need the v2.13 binary, guest `db_*`/`crypto`); 4 more prepared locally (`env`, `datetime`, `csv`, `http`, all `zepa >=2.13.0`) — not in the live index yet,
 SHA-256-checksummed:
 
 | Package | What it does |
@@ -137,7 +137,7 @@ Honest limits today: the index is checksum-verified; maintainer signing
 (`index.json.asc`) is pending, so signature verification is not claimed.
 `zepa search` / `info` / `add` (resolve + lock + install with a permission
 prompt) / `remove` / `clean` / `publish --dry-run`, plus `.pkg` extraction and
-import resolution, are prepared but **not in the released v2.12.0 binary yet**.
+import resolution, are on master for v2.13.0 but **not in the released v2.12.0 binary yet**.
 Resolver backtracking and correct `ZEPA_OFFLINE=0` parsing are on master but
 also not in v2.12.0. Until the CLI batch ships, browse the index and read the
 package sources in the repo; do not script `zepa add json` against v2.12.0.

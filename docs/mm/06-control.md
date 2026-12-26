@@ -67,8 +67,7 @@ Output:
 pass
 ```
 
-ပထမဆုံး မှန်တဲ့ condition က အနိုင်ရပြီး ကျန်တာ ကျော်သွားတယ်။ `elif` keyword
-ရှိတယ်လို့ မယူဆပါနဲ့ — အတည်မပြုရသေးလို့ ဒီ nested ပုံစံကို သုံးပါ။
+ပထမဆုံး မှန်တဲ့ condition က အနိုင်ရပြီး ကျန်တာ ကျော်သွားတယ်။ `elif` chain က master (v2.13.0, မထွက်သေး) မှာ အလုပ်လုပ်တယ်၊ v2.12.0 မှာ nested ပုံစံ သုံးပါ။
 
 Logic စကားလုံးတွေနဲ့ `if` တစ်ခုက နှစ်ခု တစ်ပြိုင်နက် စစ်နိုင်တယ် —
 
@@ -191,8 +190,8 @@ loop ကို ရပ်တယ်။
   `if name == "zepa":` လို့ ရေးပါ။
 - **အဆုံးမရှိ `while`:** အတွင်းက ဘာမှ condition ကို မပြောင်းရင် loop
   ဘယ်တော့မှ မဆုံးဘူး။
-- **တီထွင်ထားတဲ့ keyword:** အတည်ပြုထားတဲ့ syntax မှာ `elif`၊ `match`၊
-  string interpolation မရှိဘူး။ `if` ကို nest လုပ်ပါ။
+- **တီထွင်ထားတဲ့ keyword:** `match`၊ string interpolation မရှိဘူး။
+  `elif` က master/v2.13.0 ပဲ၊ v2.12.0 မှာ `if` nest လုပ်ပါ။
 
 ## 6.6 လေ့ကျင့်ခန်း
 
@@ -229,4 +228,4 @@ Hint: `range(10)` ကို loop လုပ်ပြီး 1 ပေါင်း�
 > **Honesty note:** Zepa v2.12.0 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference၊ typed IR က partial ဖြစ်နေဆဲ၊
 > shipped CLI က Rust reference (`self_hosted=false`) ပါ။ ဒီမှာ မပြထားတဲ့
-> syntax (ဥပမာ `elif`) က အတည်မပြုရသေးလို့ မသုံးခင် စစ်ပါ။
+> `elif` က master/v2.13.0 (မထွက်သေး) မှာ ပါပြီ၊ ကျန် syntax စစ်ပါ။

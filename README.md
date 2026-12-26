@@ -17,4 +17,4 @@ SDKs wrap the `zepa` CLI (install Zepa v2.12.0 first; binary not bundled):
 - Rust: `cargo add zepa-sdk` — https://crates.io/crates/zepa-sdk
 - Go: `go get github.com/ZepaLang-Dev/zepa-sdk-go@v0.2.0`
 
-Honest status: shipped CLI is still the Rust reference (`self_hosted=false`). B4 acceptance-contract certification was earned under the former Zap name; post-rename full B4 evidence is still being re-earned and is not claimed as full-green/B4 yet.
+Honest status: shipped CLI is still the Rust reference (`self_hosted=false`). B4 was re-earned under the Zepa name (CI #1231 and #1257, 20/20 full evidence). Master (d76e553) carries v2.13.0 work — registry CLI, packages, elif, try runtime catch — not yet released; latest release is v2.12.0.

@@ -257,7 +257,7 @@ else:
         say &quot;try again&quot;</code></pre></div>
 <p>Output:</p>
 <div class="codeblock"><div class="codebar"><span class="codelang">text</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-text">pass</code></pre></div>
-<p>The first true condition wins; the rest are skipped. Do not assume an <code>elif</code> keyword — it is unconfirmed, so use this nested form.</p>
+<p>The first true condition wins; the rest are skipped. <code>elif</code> chains work on master (v2.13.0, not yet released); in released v2.12.0 use this nested form.</p>
 <p>Logic words test two things at once:</p>
 <div class="codeblock"><div class="codebar"><span class="codelang">zepa</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-zepa">let age = 20
 let has_ticket = true
@@ -337,7 +337,7 @@ for score in scores:
 </ul>
 <p>never ends. Check that each repeat moves toward making it false.</p>
 <ul>
-<li>- <strong>Invented keywords:</strong> no <code>elif</code>, <code>match</code>, or string interpolation in</li>
+<li>- <strong>Invented keywords:</strong> no <code>match</code> or string interpolation; <code>elif</code> is master/v2.13.0 only, nest <code>if</code> on v2.12.0.</li>
 </ul>
 <p>confirmed syntax. Nest <code>if</code> instead.</p>
 <h2 id="6-6-exercise">6.6 Exercise<a class="anchor" href="#6-6-exercise" aria-label="Link to section">#</a></h2>
@@ -365,7 +365,7 @@ skip
 <li>- <code>continue</code> skips one repeat; <code>break</code> leaves the loop at once.</li>
 </ul>
 <p><a href="05-types.html">← Previous: 5. Types</a> · <a href="07-modules.html">Next: 7. Modules →</a></p>
-<div class="callout note"><div class="callout-title">Note</div><p><strong>Honesty note:</strong> Zepa v2.12.0 is B4 certified within its acceptance-contract scope; the parser, type inference, and typed IR are still partial, and the shipped CLI is the Rust reference (<code>self_hosted=false</code>). Syntax not shown here (for example <code>elif</code>) is unconfirmed — check before relying on it.</p></div><div class="pager"><a href="05-types.html"><small>← Previous</small>5. Types</a><a class="next" href="07-modules.html"><small>Next →</small>7. Modules</a></div><p class="editline"><a href="https://github.com/ZepaLang-Dev/Zepa-Docs">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#6-1-syntax-at-a-glance">6.1 Syntax at a glance</a><a class="" href="#6-2-choosing-with-if-else">6.2 Choosing with if / else</a><a class="" href="#6-3-repeating-with-for">6.3 Repeating with for</a><a class="" href="#6-4-repeating-with-while-break-and-continue">6.4 Repeating with while, break, and continue</a><a class="" href="#6-5-common-mistakes">6.5 Common mistakes</a><a class="" href="#6-6-exercise">6.6 Exercise</a><a class="" href="#6-7-summary">6.7 Summary</a></aside></div><div class="scrim" id="scrim"></div>
+<div class="callout note"><div class="callout-title">Note</div><p><strong>Honesty note:</strong> Zepa v2.12.0 is B4 certified within its acceptance-contract scope; the parser, type inference, and typed IR are still partial, and the shipped CLI is the Rust reference (<code>self_hosted=false</code>). <code>elif</code> landed on master for v2.13.0 (unreleased); other syntax not shown here is unconfirmed.</p></div><div class="pager"><a href="05-types.html"><small>← Previous</small>5. Types</a><a class="next" href="07-modules.html"><small>Next →</small>7. Modules</a></div><p class="editline"><a href="https://github.com/ZepaLang-Dev/Zepa-Docs">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#6-1-syntax-at-a-glance">6.1 Syntax at a glance</a><a class="" href="#6-2-choosing-with-if-else">6.2 Choosing with if / else</a><a class="" href="#6-3-repeating-with-for">6.3 Repeating with for</a><a class="" href="#6-4-repeating-with-while-break-and-continue">6.4 Repeating with while, break, and continue</a><a class="" href="#6-5-common-mistakes">6.5 Common mistakes</a><a class="" href="#6-6-exercise">6.6 Exercise</a><a class="" href="#6-7-summary">6.7 Summary</a></aside></div><div class="scrim" id="scrim"></div>
 <footer class="site">
 <div class="cols">
 <div><a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa</a>

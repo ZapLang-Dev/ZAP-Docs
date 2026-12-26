@@ -67,8 +67,7 @@ Output:
 pass
 ```
 
-The first true condition wins; the rest are skipped. Do not assume an
-`elif` keyword — it is unconfirmed, so use this nested form.
+The first true condition wins; the rest are skipped. `elif` chains work on master (v2.13.0, not yet released); in released v2.12.0 use this nested form.
 
 Logic words test two things at once:
 
@@ -191,8 +190,8 @@ Output:
   `if name == "zepa":`, never `if name = "zepa":`.
 - **Infinite `while`:** if nothing inside changes the condition, the loop
   never ends. Check that each repeat moves toward making it false.
-- **Invented keywords:** no `elif`, `match`, or string interpolation in
-  confirmed syntax. Nest `if` instead.
+- **Invented keywords:** no `match` or string interpolation in confirmed
+  syntax. `elif` is master/v2.13.0 only; nest `if` on v2.12.0.
 
 ## 6.6 Exercise
 
@@ -227,5 +226,5 @@ Hint: loop over `range(10)` and add 1.
 > **Honesty note:** Zepa v2.12.0 is B4 certified within its
 > acceptance-contract scope; the parser, type inference, and typed IR are
 > still partial, and the shipped CLI is the Rust reference
-> (`self_hosted=false`). Syntax not shown here (for example `elif`) is
-> unconfirmed — check before relying on it.
+> (`self_hosted=false`). `elif` landed on master for v2.13.0
+> (unreleased); other syntax not shown here is unconfirmed.

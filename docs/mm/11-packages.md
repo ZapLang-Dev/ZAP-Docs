@@ -114,7 +114,7 @@ zepa lock
 Static registry live ဖြစ်ပြီ:
 [https://zepalang-dev.github.io/zepa-packages/index.json](https://zepalang-dev.github.io/zepa-packages/index.json)
 (repo: [ZepaLang-Dev/zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages))။
-Official package ၅ ခု၊ အားလုံး 0.1.0 — `sqlite`/`jwt` live ဖြစ်ပြီး v2.13 binary လိုသည် (guest `db_*`/`crypto`)၊
+Official package live ၅ ခု (အားလုံး 0.1.0 — `sqlite`/`jwt` v2.13 binary လိုသည်)၊ နောက် ၄ ခု (`env`/`datetime`/`csv`/`http`, `zepa >=2.13.0`) local ပြင်ပြီး live index မှာ မပါသေး၊
 dependency မရှိ၊ SHA-256 checksum ပါသည်:
 
 | Package | လုပ်ဆောင်ချက် |
