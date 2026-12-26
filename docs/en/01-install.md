@@ -1,6 +1,6 @@
 # 1. Installing Zepa
 
-> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** The shipped CLI is
+> **Zepa v2.13.0 — B4 certified (acceptance-contract scope).** The shipped CLI is
 > still the Rust reference implementation (`self_hosted=false`); parser, type
 > inference, and typed IR are partial. This book teaches the proven surface and
 > says plainly where a limitation exists.
@@ -33,7 +33,7 @@ You only need Rust if you build Zepa itself from source (route B below).
 ## 1.2 Route A — download a release binary (preferred)
 
 1. Open the releases page: <https://github.com/hidecard/zepa/releases>
-2. Open the latest release, **v2.12.0**.
+2. Open the latest release, **v2.13.0**.
 3. Download the archive for your platform:
    - Linux x86_64
    - Windows x86_64
@@ -46,7 +46,7 @@ You only need Rust if you build Zepa itself from source (route B below).
      environment variable.
 6. Open a **new** terminal and verify (section 1.4).
 
-> **Honest status:** at the time of writing, the v2.12.0 release page exists
+> **Honest status:** at the time of writing, the v2.13.0 release page exists
 > and is marked Latest; its 18 native binary assets are published and
 > checksum/signature-verified. If the asset for your platform is missing, do not
 > download a binary from anywhere else — use route B, or check back later.
@@ -86,7 +86,7 @@ zepa --version
 Expected output (exact wording may vary slightly by build):
 
 ```text
-zepa 2.12.0
+zepa 2.13.0
 ```
 
 If you see a version number, the command is found and runs. Now prove it can
@@ -148,7 +148,7 @@ allow it in System Settings → Privacy & Security, or rebuild locally.
 (`ls` / `dir`), and check the spelling — the extension is `.zp`.
 
 **Version is older than this book.**
-This book targets v2.12.0. Older builds may lack newer diagnostics or
+This book targets v2.13.0. Older builds may lack newer diagnostics or
 builtins. Re-download or rebuild, then re-run `zepa --version`.
 
 ## 1.7 Exercises

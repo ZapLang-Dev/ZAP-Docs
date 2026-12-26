@@ -1,6 +1,6 @@
 # 5. Types
 
-> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.13.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ type inference က **partial** ပါ —
 > ဒီအခန်းက ဒီနေ့ စစ်နေတဲ့ annotated surface ကို သင်ပြီး inference ကန့်သတ်
 > ရှိတဲ့နေရာ မှတ်သားမယ်။
@@ -216,7 +216,7 @@ exit code ပေါ် gate လုပ်ရမယ်။
 
 ## 5.9 လက်ရှိ limit တွေ (honest boundary)
 
-v2.12.0 မှာ type inference က partial၊ corpus-bounded ပါ —
+v2.13.0 မှာ type inference က partial၊ corpus-bounded ပါ —
 
 - Annotated boundary (variable, parameter, return, collection,
   option/result) တွေကို အပေါ်ကလို စစ်တယ်။
@@ -268,7 +268,7 @@ valid ဆက်ဖြစ်နေမယ်။
 - `list<T>`, `map<K, V>`, `option<T>`, `result<T>` က element/payload kind ကို
   indexing/constructor ကနေတဆင့် သယ်တယ်။
 - Conditional expression branch တွေ kind တူရမယ်။
-- v2.12.0 မှာ inference partial — boundary annotate ပါ၊ limit ထိတဲ့ ပုံစံ
+- v2.13.0 မှာ inference partial — boundary annotate ပါ၊ limit ထိတဲ့ ပုံစံ
   ရိုးရှင်းအောင် လုပ်ပါ၊ script ကို `zepa check` exit code ပေါ် gate ပါ။
 
 နောက် — control flow အသေးစိတ် (အခန်း ၆)၊ ပြီးရင် modules, classes, errors။

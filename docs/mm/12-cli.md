@@ -31,7 +31,7 @@ Run၊ check၊ test၊ package လုပ်ခြင်းအားလုံး
 zepa version
 ```
 
-"Latest" သည် version မဟုတ်ပါ၊ `v2.12.0` ကမှ version ဖြစ်သည်။ Bug report
+"Latest" သည် version မဟုတ်ပါ၊ `v2.13.0` ကမှ version ဖြစ်သည်။ Bug report
 များတွင် ထည့်ပါ။
 
 **အဆင့် 2 — project စပါ သို့မဟုတ် ဝင်ပါ။** အသစ်ဖြစ်လျှင် `zepa init` run ပြီး
@@ -85,7 +85,7 @@ report တွင် ထည့်ပါ။
 
 ## 12.3 `zepa build` အကြောင်း ရိုးသားစွာ
 
-Zepa v2.12.0 တွင် `zepa build` သည် **validation-only** ဖြစ်သည်: project ကို
+Zepa v2.13.0 တွင် `zepa build` သည် **validation-only** ဖြစ်သည်: project ကို
 စစ်သော်လည်း artifact မထုတ်ပါ။ Gate အဖြစ် အသုံးဝင်သော်လည်း release script
 က နောက်တွင် ဖိုင်တစ်ခုကို မမျှော်လင့်ရပါ။ Zepa ကိုယ်တိုင်၏ native binary
 assets များ publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source
@@ -124,7 +124,7 @@ assets များ publish ပြီး verify ပြီးဖြစ်သေ�
 
 ---
 
-> **ရိုးသားမှု footer — Zepa v2.12.0.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.13.0.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification

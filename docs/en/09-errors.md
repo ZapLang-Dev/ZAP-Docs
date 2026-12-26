@@ -182,9 +182,9 @@ Assert the title equals `"write docs"` before printing.
 [← Previous: 8. Classes](08-classes.md) · [Next: 10. Testing →](10-testing.md)
 
 
-> **Master/v2.13.0:** `try` also catches runtime/builtin errors (for example `from_json` on bad input, division by zero) and binds the message to `err`; resource-limit errors still propagate. In released v2.12.0 only `raise` is caught.
+> **v2.13.0:** `try` also catches runtime/builtin errors (for example `from_json` on bad input, division by zero) and binds the message to `err`; resource-limit errors still propagate. In released v2.13.0 only `raise` is caught.
 
-> **Honesty note:** Zepa v2.12.0 is B4 certified within its
+> **Honesty note:** Zepa v2.13.0 is B4 certified within its
 > acceptance-contract scope; the parser, type inference, typed IR, and
 > diagnostics are still partial, and the shipped CLI is the Rust reference
 > (`self_hosted=false`). Error message formatting may vary by build —

@@ -172,7 +172,7 @@ Add one `assert` per boundary: 80, 50, 49.
 
 [← Previous: 6. Control Flow](06-control.md) · [Next: 8. Classes →](08-classes.md)
 
-> **Honesty note:** Zepa v2.12.0 is B4 certified within its
+> **Honesty note:** Zepa v2.13.0 is B4 certified within its
 > acceptance-contract scope; the parser, type inference (including some
 > imported-module cases), and typed IR are still partial, and the shipped
 > CLI is the Rust reference (`self_hosted=false`). If an import shape here

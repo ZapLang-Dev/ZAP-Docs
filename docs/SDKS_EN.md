@@ -1,6 +1,6 @@
 # Zepa SDKs — v0.2.0 (live)
 
-Install Zepa v2.12.0 first: https://github.com/hidecard/zepa/releases/tag/v2.12.0
+Install Zepa v2.13.0 first: https://github.com/hidecard/zepa/releases/tag/v2.13.0
 SDKs wrap the `zepa` CLI; they do not bundle the binary.
 
 | Language | Install |

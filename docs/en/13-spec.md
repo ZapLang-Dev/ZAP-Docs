@@ -9,7 +9,7 @@ much is currently proven, versus planned, partial, or merely prepared.
 | Term | Meaning |
 |---|---|
 | Acceptance contract | Behaviours a release must demonstrate |
-| B4 certified | v2.12.0 passed that contract — within its scope, not beyond it |
+| B4 certified | v2.13.0 passed that contract — within its scope, not beyond it |
 | Parser | Turns source text into a structured program |
 | Type checking | Rejects kind mismatches before running |
 | Typed IR | Typed intermediate representation before execution |
@@ -19,7 +19,7 @@ much is currently proven, versus planned, partial, or merely prepared.
 | Seed evidence | Genuine Zepa-produced seed results used as proof |
 | `self_hosted=false` | Zepa does not yet build itself; the shipped CLI is the Rust reference |
 
-## 13.2 What is proven in v2.12.0
+## 13.2 What is proven in v2.13.0
 
 
 - **B4 certified, acceptance-contract scope.** It satisfied the contract
@@ -117,7 +117,7 @@ than any badge.
 
 ## 13.7 Summary
 
-- v2.12.0 is B4 certified within its acceptance-contract scope: VM 66/66,
+- v2.13.0 is B4 certified within its acceptance-contract scope: VM 66/66,
   builtins 31/31, lowering 1,263, genuine seed evidence on Linux, Windows,
   and macOS.
 - Parser, type checking, and typed IR are partial; the shipped CLI is the
@@ -129,7 +129,7 @@ than any badge.
 
 ---
 
-> **Honesty footer — Zepa v2.12.0.** B4 certified within its
+> **Honesty footer — Zepa v2.13.0.** B4 certified within its
 > acceptance-contract scope only; parser, type checking, and typed IR are
 > still partial. The shipped CLI is the Rust reference implementation
 > (`self_hosted=false`), and native binary release assets are published and

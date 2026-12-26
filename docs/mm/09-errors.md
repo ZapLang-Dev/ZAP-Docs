@@ -186,9 +186,9 @@ Print မလုပ်ခင် title က `"write docs"` နဲ့ တူတာ a
 [← Previous: 8. Classes](08-classes.md) · [Next: 10. Testing →](10-testing.md)
 
 
-> **Master/v2.13.0:** `try` က runtime/builtin error (ဥပမာ `from_json` input မှား၊ division by zero) ကိုပါ ဖမ်းပြီး message ကို `err` မှာ bind လုပ်တယ်၊ resource-limit error ကတော့ ဆက် propagate ဖြစ်တယ်။ v2.12.0 မှာ `raise` ပဲ ဖမ်းနိုင်တယ်။
+> **v2.13.0:** `try` က runtime/builtin error (ဥပမာ `from_json` input မှား၊ division by zero) ကိုပါ ဖမ်းပြီး message ကို `err` မှာ bind လုပ်တယ်၊ resource-limit error ကတော့ ဆက် propagate ဖြစ်တယ်။ v2.13.0 မှာ `raise` ပဲ ဖမ်းနိုင်တယ်။
 
-> **Honesty note:** Zepa v2.12.0 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.13.0 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference၊ typed IR၊ diagnostics က partial
 > ဖြစ်နေဆဲ၊ shipped CLI က Rust reference (`self_hosted=false`) ပါ။ Error
 > message ပုံစံက build အလိုက် ကွဲနိုင်လို့ စကားလုံးအတိအကျ မမှီခိုခင်

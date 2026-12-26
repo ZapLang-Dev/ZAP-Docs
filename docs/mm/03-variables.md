@@ -1,6 +1,6 @@
 # 3. Variables and Values
 
-> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.13.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ parser/type/typed IR partial။
 
 Program တွေက *value* တွေနဲ့ တွက်ပြီး *name* တွေအောက်မှာ မှတ်တယ်။

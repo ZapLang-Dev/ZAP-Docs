@@ -121,7 +121,7 @@ Notice the pattern: for every boundary, test the value *on* it and the value
 
 ---
 
-> **Honesty footer — Zepa v2.12.0.** B4 certified within its
+> **Honesty footer — Zepa v2.13.0.** B4 certified within its
 > acceptance-contract scope only; parser, type checking, and typed IR are
 > still partial. The shipped CLI is the Rust reference implementation
 > (`self_hosted=false`), and native binary release assets are published and

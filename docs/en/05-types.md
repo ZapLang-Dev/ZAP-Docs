@@ -1,6 +1,6 @@
 # 5. Types
 
-> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** Shipped CLI is
+> **Zepa v2.13.0 — B4 certified (acceptance-contract scope).** Shipped CLI is
 > the Rust reference (`self_hosted=false`); type inference is **partial** —
 > this chapter teaches the annotated surface that is checked today and marks
 > where inference is still limited.
@@ -217,7 +217,7 @@ Scripts and CI should gate on the exit code.
 
 ## 5.9 Current limits (honest boundary)
 
-Type inference in v2.12.0 is partial and corpus-bounded:
+Type inference in v2.13.0 is partial and corpus-bounded:
 
 - Annotated boundaries (variables, parameters, returns, collections,
   option/result) are checked as shown above.
@@ -270,7 +270,7 @@ improves.
 - `list<T>`, `map<K, V>`, `option<T>`, `result<T>` carry element/payload
   kinds through indexing and constructors.
 - Conditional expressions must agree in kind across branches.
-- Inference is partial in v2.12.0: annotate boundaries, simplify shapes
+- Inference is partial in v2.13.0: annotate boundaries, simplify shapes
   that hit limits, and gate scripts on the `zepa check` exit code.
 
 Next: control flow in depth (chapter 6), then modules, classes, and errors.

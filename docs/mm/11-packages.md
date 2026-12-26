@@ -2,7 +2,7 @@
 
 Manifest သည် project အမည်နှင့် မှီခိုမှုများကို မှတ်တမ်းတင်သည်။ Zepa တွင်
 ထိုဖိုင်မှာ `zepa.toml` ဖြစ်ပြီး အတိအကျ resolve လုပ်ပြီးသော dependency set ကို
-`zepa.lock` တွင် ထားသည်။ ဤသင်ခန်းစာတွင် v2.12.0 ၏ package gaps များကိုလည်း
+`zepa.lock` တွင် ထားသည်။ ဤသင်ခန်းစာတွင် v2.13.0 ၏ package gaps များကိုလည်း
 ရိုးသားစွာ ဖော်ပြထားသည်။
 
 ## 11.1 Commands
@@ -114,7 +114,7 @@ zepa lock
 Static registry live ဖြစ်ပြီ:
 [https://zepalang-dev.github.io/zepa-packages/index.json](https://zepalang-dev.github.io/zepa-packages/index.json)
 (repo: [ZepaLang-Dev/zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages))။
-Official package live ၅ ခု (အားလုံး 0.1.0 — `sqlite`/`jwt` v2.13 binary လိုသည်)၊ နောက် ၄ ခု (`env`/`datetime`/`csv`/`http`, `zepa >=2.13.0`) local ပြင်ပြီး live index မှာ မပါသေး၊
+Official package live ၅ ခု (အားလုံး 0.1.0 — `sqlite`/`jwt` released v2.13.0 binary ဖြင့် သုံးနိုင်၊ ဥပမာ `zepa add sqlite`)၊ နောက် ၅ ခု (`env`/`datetime`/`csv`/`http`/`markdown`, `zepa >=2.13.0`) ပြင်ပြီး registry push ကျန်၊ live index မှာ မပါသေး၊
 dependency မရှိ၊ SHA-256 checksum ပါသည်:
 
 | Package | လုပ်ဆောင်ချက် |
@@ -122,8 +122,8 @@ dependency မရှိ၊ SHA-256 checksum ပါသည်:
 | `test` | Zepa test များအတွက် assertion helper နှင့် case runner |
 | `json` | JSON helper: safe decode, dotted path lookup, merge, pretty print |
 | `log` | Text နှင့် JSON line structured logging |
-| `sqlite` | Guest `db_*` SQLite helpers (v2.13 binary လိုသည်) |
-| `jwt` | Guest `crypto` JWT helpers (v2.13 binary လိုသည်) |
+| `sqlite` | Guest `db_*` SQLite helpers (v2.13.0+) |
+| `jwt` | Guest `crypto` JWT helpers (v2.13.0+) |
 
 Templates index:
 https://zepalang-dev.github.io/zepa-packages/templates/index.json
@@ -133,20 +133,6 @@ Honest limit: index သည် checksum-verified သာ ဖြစ်သည်။ 
 (`index.json.asc`) ကျန်သေးသောကြောင့် signature verification ဟု မဆိုပါ။
 `zepa search` / `info` / `add` (resolve + lock + install + permission prompt) /
 `remove` / `clean` / `publish --dry-run` နှင့် `.pkg` extraction၊ import
-resolution တို့ ပြင်ဆင်ထားသော်လည်း **released v2.12.0 binary တွင်
+resolution တို့ ပြင်ဆင်ထားသော်လည်း **released v2.13.0 binary တွင်
 မပါသေးပါ**။ Resolver backtracking နှင့် `ZEPA_OFFLINE=0` parsing အမှန်သည်
-master တွင် ရှိသော်လည်း v2.12.0 တွင် မပါသေးပါ။ CLI batch မထွက်မချင်း index
-ကို ကြည့်ပြီး package source ကို repo တွင် ဖတ်ပါ။ v2.12.0 ဖြင့်
-`zepa add json` ကို script မရေးပါနှင့်။
-
-← ယခင်: [10. Testing](10-testing.md) · နောက်: [12. CLI](12-cli.md) →
-
----
-
-> **ရိုးသားမှု footer — Zepa v2.12.0.** B4 certified သည် acceptance-contract
-> scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
-> ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
-> (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
-> publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
-> `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
-> shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။
+v2.13.0 (2026-12-26) တွင် ပါပြီး ဖြစ်သည်။ v2.13.0 binary ဖြင့် <code>zepa add json</code> / <code>zepa add sqlite</code> သုံးနိုင်သည်။

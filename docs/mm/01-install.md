@@ -1,6 +1,6 @@
 # 1. Zepa သွင်းနည်း (Installing Zepa)
 
-> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.13.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference ဖြစ်နေဆဲ (`self_hosted=false`)၊ parser/type/typed IR က
 > partial ဖြစ်တယ်။ ဒီစာအုပ်က proven surface ကိုပဲ သင်ပြီး limitation ရှိရင်
 > ပွင့်ပွင့်လင်းလင်း ပြောမယ်။
@@ -32,7 +32,7 @@ source ကနေ build တဲ့အခါပဲ (route B)။
 ## 1.2 Route A — release binary download (အကြံပြုထား)
 
 1. Releases page ဖွင့်ပါ — <https://github.com/hidecard/zepa/releases>
-2. Latest release **v2.12.0** ဖွင့်ပါ။
+2. Latest release **v2.13.0** ဖွင့်ပါ။
 3. Platform အလိုက် archive download ပါ —
    - Linux x86_64
    - Windows x86_64
@@ -43,7 +43,7 @@ source ကနေ build တဲ့အခါပဲ (route B)။
    - Windows: `C:\zepa\` လို folder၊ user `Path` ထဲ ထည့်ပါ။
 6. Terminal **အသစ်** ဖွင့်ပြီး စစ်ပါ (1.4)။
 
-> **Honest status:** ရေးနေချိန်မှာ v2.12.0 release page ရှိပြီး Latest
+> **Honest status:** ရေးနေချိန်မှာ v2.13.0 release page ရှိပြီး Latest
 > ဖြစ်ပြီး native binary asset ၁၈ ခု publish ပြီး checksum/signature verify ပြီးပါ။
 > ကိုယ့် platform asset မရှိသေးရင် တခြားနေရာက binary မယူပါနဲ့ — route B
 > သုံးပါ သို့မဟုတ် နောက်မှ ပြန်စစ်ပါ။ SHA-256 checksum ပေးထားရင်
@@ -81,7 +81,7 @@ zepa --version
 မျှော်လင့်ရတဲ့ output (build အလိုက် အနည်းငယ် ကွဲနိုင်တယ်) —
 
 ```text
-zepa 2.12.0
+zepa 2.13.0
 ```
 
 Version မြင်ရရင် command တွေ့ပြီး run တယ်။ Program execute လုပ်နိုင်ကြောင်း
@@ -141,7 +141,7 @@ Settings → Privacy & Security မှာ ခွင့်ပြုပါ သိ�
 (`ls`/`dir`)၊ extension `.zp` မှန်လား စစ်ပါ။
 
 **Version က စာအုပ်ထက် ဟောင်းနေတယ်။**
-ဒီစာအုပ်က v2.12.0 အတွက်ပါ။ အဟောင်းမှာ diagnostic/builtin အသစ်
+ဒီစာအုပ်က v2.13.0 အတွက်ပါ။ အဟောင်းမှာ diagnostic/builtin အသစ်
 မပါနိုင်ဘူး။ ပြန် download/build ပြီး `zepa --version` ပြန်စစ်ပါ။
 
 ## 1.7 လေ့ကျင့်ခန်း

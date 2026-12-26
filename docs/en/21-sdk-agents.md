@@ -23,7 +23,7 @@ let mut tools = ToolRegistry::new(vec!["pure:".to_string()]);
 ```
 
 ## Step 3: Check Zepa code from any SDK
-SDK clients wrap the `zepa` binary (`check --json`, schema `zepa.check`). Install Zepa v2.12.0 first; SDKs do not bundle the compiler.
+SDK clients wrap the `zepa` binary (`check --json`, schema `zepa.check`). Install Zepa v2.13.0 first; SDKs do not bundle the compiler.
 
 ## Exercises
 Pick your language, run its agent example, then port one tool to another SDK.

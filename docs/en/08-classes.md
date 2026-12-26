@@ -207,7 +207,7 @@ confirm the program ends quietly.
 
 [← Previous: 7. Modules](07-modules.md) · [Next: 9. Errors →](09-errors.md)
 
-> **Honesty note:** Zepa v2.12.0 is B4 certified within its
+> **Honesty note:** Zepa v2.13.0 is B4 certified within its
 > acceptance-contract scope; the parser, type inference (including some
 > class cases), and typed IR are still partial, and the shipped CLI is the
 > Rust reference (`self_hosted=false`). Annotate boundaries if the checker

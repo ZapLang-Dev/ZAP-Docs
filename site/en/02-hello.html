@@ -206,7 +206,7 @@ header.top{max-width:100vw}
 <div id="progress"></div>
 <header class="top">
 <button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
-<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.12.0</span></a>
+<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.13.0</span></a>
 <nav class="topnav" aria-label="Main">
 <a href="../en/01-install.html">Learn</a>
 <a href="../en/14-stdlib.html">Reference</a>
@@ -221,7 +221,7 @@ header.top{max-width:100vw}
 <a class="langbtn" href="../mm/02-hello.html">မြန်မာ</a>
 </header>
 <div class="layout"><aside class="side" id="side" aria-label="Lessons"><h4>Getting Started</h4><a class="" href="01-install.html"><span class="n">01</span>Installing Zepa</a><a class="on" href="02-hello.html"><span class="n">02</span>Hello, Zepa</a><h4>The Language</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Building Projects</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing</a><a class="" href="11-packages.html"><span class="n">11</span>Packages</a><a class="" href="12-cli.html"><span class="n">12</span>The CLI</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification and Status</a><a class="" href="14-stdlib.html"><span class="n">14</span>The Standard Library</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON, and SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security</a><h4>Help</h4><a class="" href="17-faq.html"><span class="n">17</span>Frequently Asked Questions</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog</a><h4>Project Status</h4><a href="19-feature-matrix.html"><span class="n">19</span>Feature Matrix</a><a href="20-compiler-status.html"><span class="n">20</span>Compiler Status</a><h4>AI Agents</h4><a class="" href="19-agent-basics.html"><span class="n">19</span>AI Agent Basics</a><a class="" href="20-tool-registry.html"><span class="n">20</span>Tool Registry &amp; Permissions</a><a class="" href="21-sdk-agents.html"><span class="n">21</span>Agent SDKs in Four Languages</a><a class="" href="22-safe-execution.html"><span class="n">22</span>Safe Execution</a><a class="" href="23-agent-examples.html"><span class="n">23</span>Agent Examples</a><a href="https://zepalang-dev.github.io/zepa-studio/"><span class="n">▶</span>Zepa Studio</a></aside><main class="doc" id="content"><div class="crumbs"><a href="../index.html">Zepa Docs</a> / Getting Started / 2. Hello, Zepa</div><h1 id="2-hello-zepa">2. Hello, Zepa</h1>
-<div class="callout note"><div class="callout-title">Note</div><p><strong>Zepa v2.12.0 — B4 certified (acceptance-contract scope).</strong> Shipped CLI is the Rust reference (<code>self_hosted=false</code>); parser/type/typed IR partial.</p></div>
+<div class="callout note"><div class="callout-title">Note</div><p><strong>Zepa v2.13.0 — B4 certified (acceptance-contract scope).</strong> Shipped CLI is the Rust reference (<code>self_hosted=false</code>); parser/type/typed IR partial.</p></div>
 <p>In this chapter you will write, run, break, and fix your first programs, and learn the small set of rules that govern every Zepa file: statements, indentation, comments, and printing.</p>
 <h2 id="2-1-the-smallest-program">2.1 The smallest program<a class="anchor" href="#2-1-the-smallest-program" aria-label="Link to section">#</a></h2>
 <p>Create <code>main.zp</code>:</p>
@@ -246,13 +246,13 @@ header.top{max-width:100vw}
 say 2 + 3 * 4
 say true
 say [1, 2, 3]
-say {&quot;name&quot;: &quot;Zepa&quot;, &quot;version&quot;: &quot;2.12.0&quot;}</code></pre></div>
+say {&quot;name&quot;: &quot;Zepa&quot;, &quot;version&quot;: &quot;2.13.0&quot;}</code></pre></div>
 <p>Output:</p>
 <div class="codeblock"><div class="codebar"><span class="codelang">text</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-text">42
 14
 true
 [1, 2, 3]
-{&quot;name&quot;: &quot;Zepa&quot;, &quot;version&quot;: &quot;2.12.0&quot;}</code></pre></div>
+{&quot;name&quot;: &quot;Zepa&quot;, &quot;version&quot;: &quot;2.13.0&quot;}</code></pre></div>
 <p>Things to notice:</p>
 <ul>
 <li>- Arithmetic follows the usual precedence: <code>2 + 3 * 4</code> is <code>14</code>, not <code>20</code>.</li>
@@ -389,7 +389,7 @@ say lessons_total - lessons_done</code></pre></div>
 <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
 </div>
 <div class="fine">
-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+<div class="fine-main"><strong>Zepa v2.13.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
 <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
 <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
 </div>

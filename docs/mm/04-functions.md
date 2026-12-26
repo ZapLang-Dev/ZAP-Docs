@@ -1,6 +1,6 @@
 # 4. Functions
 
-> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
+> **Zepa v2.13.0 — B4 certified (acceptance-contract scope).** Shipped CLI က
 > Rust reference (`self_hosted=false`)၊ parser/type/typed IR partial။
 
 Function တွေက computation ကို နာမည်အောက်မှာ ထုပ်ပိုးတယ်၊ ပြန်သုံးလို့၊

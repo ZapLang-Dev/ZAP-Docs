@@ -206,7 +206,7 @@ header.top{max-width:100vw}
 <div id="progress"></div>
 <header class="top">
 <button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
-<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.12.0</span></a>
+<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.13.0</span></a>
 <nav class="topnav" aria-label="Main">
 <a href="../en/01-install.html">Learn</a>
 <a href="../en/14-stdlib.html">Reference</a>
@@ -228,7 +228,7 @@ header.top{max-width:100vw}
 <h2 id="12-2-step-by-step-a-daily-workflow">12.2 Step by step: a daily workflow<a class="anchor" href="#12-2-step-by-step-a-daily-workflow" aria-label="Link to section">#</a></h2>
 <p><strong>Step 1 — confirm what you are running.</strong></p>
 <div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zepa version</code></pre></div>
-<p>&quot;Latest&quot; is not a version; <code>v2.12.0</code> is. Include this in bug reports.</p>
+<p>&quot;Latest&quot; is not a version; <code>v2.13.0</code> is. Include this in bug reports.</p>
 <p><strong>Step 2 — start or enter the project.</strong> New project: <code>zepa init</code>, then rename <code>hello-zepa</code> in <code>zepa.toml</code> under <code>[package]</code>. Existing project: change into its folder, where <code>zepa.toml</code> lives.</p>
 <p><strong>Step 3 — write code, then format and lint.</strong></p>
 <div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zepa fmt
@@ -247,7 +247,7 @@ zepa run main.zp</code></pre></div>
 <div class="codeblock"><div class="codebar"><span class="codelang">bash</span><button class="copy" type="button" aria-label="Copy code">Copy</button></div><pre><code class="lang-bash">zepa doctor</code></pre></div>
 <p>Use <code>doctor</code> for environment problems instead of guessing; include its output in bug reports.</p>
 <h2 id="12-3-zepa-build-honestly">12.3 <code>zepa build</code>, honestly<a class="anchor" href="#12-3-zepa-build-honestly" aria-label="Link to section">#</a></h2>
-<p>In Zepa v2.12.0, <code>zepa build</code> is <strong>validation-only</strong>: it checks the project and produces no artifact. Useful as a gate, but a release script must not expect a file afterwards. Native binary assets for Zepa itself are likewise published and checksum/signature-verified; build from source when an asset is unavailable.</p>
+<p>In Zepa v2.13.0, <code>zepa build</code> is <strong>validation-only</strong>: it checks the project and produces no artifact. Useful as a gate, but a release script must not expect a file afterwards. Native binary assets for Zepa itself are likewise published and checksum/signature-verified; build from source when an asset is unavailable.</p>
 <h2 id="12-4-common-mistakes">12.4 Common mistakes<a class="anchor" href="#12-4-common-mistakes" aria-label="Link to section">#</a></h2>
 <ul>
 <li>- <strong><code>zepa run .</code> instead of <code>zepa run main.zp</code>:</strong> <code>run</code> takes a source file,</li>
@@ -303,7 +303,7 @@ zepa run main.zp</code></pre></div>
 <p><code>check --json</code> schema v1 is prepared rather than shipped-stable.</p>
 <p>← Previous: <a href="11-packages.html">11. Packages</a> · Next: <a href="13-spec.html">13. Specification</a> →</p>
 <hr>
-<div class="callout note"><div class="callout-title">Note</div><p><strong>Honesty footer — Zepa v2.12.0.</strong> B4 certified within its acceptance-contract scope only; parser, type checking, and typed IR are still partial. The shipped CLI is the Rust reference implementation (<code>self_hosted=false</code>), and native binary release assets are published and
+<div class="callout note"><div class="callout-title">Note</div><p><strong>Honesty footer — Zepa v2.13.0.</strong> B4 certified within its acceptance-contract scope only; parser, type checking, and typed IR are still partial. The shipped CLI is the Rust reference implementation (<code>self_hosted=false</code>), and native binary release assets are published and
 > checksum/signature-verified (18 assets). A <code>zepa check --json</code> schema v1 is prepared; do not treat it as a shipped, stable interface yet.</p></div><div class="pager"><a href="11-packages.html"><small>← Previous</small>11. Packages</a><a class="next" href="13-spec.html"><small>Next →</small>13. Specification and Status</a></div><p class="editline"><a href="https://github.com/ZepaLang-Dev/Zepa-Docs">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#12-1-command-table">12.1 Command table</a><a class="" href="#12-2-step-by-step-a-daily-workflow">12.2 Step by step: a daily workflow</a><a class="" href="#12-3-zepa-build-honestly">12.3 zepa build, honestly</a><a class="" href="#12-4-common-mistakes">12.4 Common mistakes</a><a class="" href="#12-5-exercise-checklist">12.5 Exercise / checklist</a><a class="" href="#12-6-summary">12.6 Summary</a></aside></div><div class="scrim" id="scrim"></div>
 <footer class="site">
 <div class="cols">
@@ -324,7 +324,7 @@ zepa run main.zp</code></pre></div>
 <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
 </div>
 <div class="fine">
-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+<div class="fine-main"><strong>Zepa v2.13.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
 <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
 <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
 </div>

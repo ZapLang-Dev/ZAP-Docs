@@ -47,7 +47,7 @@ Changelog ဆိုတာ version တစ်ခုချင်းစီမှာ 
 
 ## အဆင့် ၂ — v2.11.19 ရဲ့ အခြေအနေ
 
-လက်ရှိ release က **v2.12.0** ဖြစ်ပါတယ်။ အဓိက အချက်တွေက ဒီလိုပါ။
+လက်ရှိ release က **v2.13.0** ဖြစ်ပါတယ်။ အဓိက အချက်တွေက ဒီလိုပါ။
 
 - **B4 certified** — acceptance contract scope အတွင်း အတည်ပြုထားပါတယ်။
   scope-limited ဖြစ်လို့ language တစ်ခုလုံး ပြီးပြည့်စုံပြီလို့ မဆိုလိုပါ။
@@ -130,7 +130,7 @@ say json({"version": "2.11.19", "lessons": check()})
 
 ## အကျဉ်းချုပ်
 
-- လက်ရှိ version က v2.12.0 ဖြစ်ပြီး B4 acceptance contract scope အတွင်း
+- လက်ရှိ version က v2.13.0 ဖြစ်ပြီး B4 acceptance contract scope အတွင်း
   certified ဖြစ်ပါတယ်။
 - shipped CLI က Rust reference ဖြစ်ပြီး `self_hosted=false` ပါ။
 - binary asset 18 ခု ရှိပြီး Linux x86_64, macOS ARM64, Windows x86_64

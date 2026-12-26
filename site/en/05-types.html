@@ -206,7 +206,7 @@ header.top{max-width:100vw}
 <div id="progress"></div>
 <header class="top">
 <button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
-<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.12.0</span></a>
+<a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="#f5b301" stroke="#7c3aed" stroke-width="1.2" stroke-linejoin="round"/></svg>Zepa<span class="ver">v2.13.0</span></a>
 <nav class="topnav" aria-label="Main">
 <a href="../en/01-install.html">Learn</a>
 <a href="../en/14-stdlib.html">Reference</a>
@@ -221,7 +221,7 @@ header.top{max-width:100vw}
 <a class="langbtn" href="../mm/05-types.html">မြန်မာ</a>
 </header>
 <div class="layout"><aside class="side" id="side" aria-label="Lessons"><h4>Getting Started</h4><a class="" href="01-install.html"><span class="n">01</span>Installing Zepa</a><a class="" href="02-hello.html"><span class="n">02</span>Hello, Zepa</a><h4>The Language</h4><a class="" href="03-variables.html"><span class="n">03</span>Variables and Values</a><a class="" href="04-functions.html"><span class="n">04</span>Functions</a><a class="on" href="05-types.html"><span class="n">05</span>Types</a><a class="" href="06-control.html"><span class="n">06</span>Control Flow</a><a class="" href="07-modules.html"><span class="n">07</span>Modules</a><a class="" href="08-classes.html"><span class="n">08</span>Classes</a><a class="" href="09-errors.html"><span class="n">09</span>Errors</a><h4>Building Projects</h4><a class="" href="10-testing.html"><span class="n">10</span>Testing</a><a class="" href="11-packages.html"><span class="n">11</span>Packages</a><a class="" href="12-cli.html"><span class="n">12</span>The CLI</a><h4>Reference</h4><a class="" href="13-spec.html"><span class="n">13</span>Specification and Status</a><a class="" href="14-stdlib.html"><span class="n">14</span>The Standard Library</a><a class="" href="15-http-json-sqlite.html"><span class="n">15</span>HTTP, JSON, and SQLite</a><a class="" href="16-security.html"><span class="n">16</span>Security</a><h4>Help</h4><a class="" href="17-faq.html"><span class="n">17</span>Frequently Asked Questions</a><a class="" href="18-changelog.html"><span class="n">18</span>Changelog</a><h4>Project Status</h4><a href="19-feature-matrix.html"><span class="n">19</span>Feature Matrix</a><a href="20-compiler-status.html"><span class="n">20</span>Compiler Status</a><h4>AI Agents</h4><a class="" href="19-agent-basics.html"><span class="n">19</span>AI Agent Basics</a><a class="" href="20-tool-registry.html"><span class="n">20</span>Tool Registry &amp; Permissions</a><a class="" href="21-sdk-agents.html"><span class="n">21</span>Agent SDKs in Four Languages</a><a class="" href="22-safe-execution.html"><span class="n">22</span>Safe Execution</a><a class="" href="23-agent-examples.html"><span class="n">23</span>Agent Examples</a><a href="https://zepalang-dev.github.io/zepa-studio/"><span class="n">▶</span>Zepa Studio</a></aside><main class="doc" id="content"><div class="crumbs"><a href="../index.html">Zepa Docs</a> / The Language / 5. Types</div><h1 id="5-types">5. Types</h1>
-<div class="callout note"><div class="callout-title">Note</div><p><strong>Zepa v2.12.0 — B4 certified (acceptance-contract scope).</strong> Shipped CLI is the Rust reference (<code>self_hosted=false</code>); type inference is <strong>partial</strong> — this chapter teaches the annotated surface that is checked today and marks where inference is still limited.</p></div>
+<div class="callout note"><div class="callout-title">Note</div><p><strong>Zepa v2.13.0 — B4 certified (acceptance-contract scope).</strong> Shipped CLI is the Rust reference (<code>self_hosted=false</code>); type inference is <strong>partial</strong> — this chapter teaches the annotated surface that is checked today and marks where inference is still limited.</p></div>
 <p>Every value has a <em>kind</em> — number, text, bool, list, map, and so on. The type checker uses those kinds to reject programs that would otherwise fail at run time, <em>before</em> the program runs. This chapter shows how to annotate, what the checker infers, how to read a type diagnostic, and where the current limits are.</p>
 <h2 id="5-1-why-types">5.1 Why types<a class="anchor" href="#5-1-why-types" aria-label="Link to section">#</a></h2>
 <p>Compare two failures:</p>
@@ -328,7 +328,7 @@ let textual: text = identity(&quot;zepa&quot;)</code></pre></div>
 <p>wrong. Do not silence the checker by deleting annotations wholesale; that trades an early, located error for a late, unlocated one.</p>
 <p>Exit codes: <code>0</code> when the check passes, non-zero when diagnostics exist. Scripts and CI should gate on the exit code.</p>
 <h2 id="5-9-current-limits-honest-boundary">5.9 Current limits (honest boundary)<a class="anchor" href="#5-9-current-limits-honest-boundary" aria-label="Link to section">#</a></h2>
-<p>Type inference in v2.12.0 is partial and corpus-bounded:</p>
+<p>Type inference in v2.13.0 is partial and corpus-bounded:</p>
 <ul>
 <li>- Annotated boundaries (variables, parameters, returns, collections,</li>
 </ul>
@@ -395,7 +395,7 @@ let textual: text = identity(&quot;zepa&quot;)</code></pre></div>
 <p>kinds through indexing and constructors.</p>
 <ul>
 <li>- Conditional expressions must agree in kind across branches.</li>
-<li>- Inference is partial in v2.12.0: annotate boundaries, simplify shapes</li>
+<li>- Inference is partial in v2.13.0: annotate boundaries, simplify shapes</li>
 </ul>
 <p>that hit limits, and gate scripts on the <code>zepa check</code> exit code.</p>
 <p>Next: control flow in depth (chapter 6), then modules, classes, and errors.</p><div class="pager"><a href="04-functions.html"><small>← Previous</small>4. Functions</a><a class="next" href="06-control.html"><small>Next →</small>6. Control Flow</a></div><p class="editline"><a href="https://github.com/ZepaLang-Dev/Zepa-Docs">Found a mistake? Edit this page on GitHub</a></p></main><aside class="toc"><h4>On this page</h4><a class="" href="#5-1-why-types">5.1 Why types</a><a class="" href="#5-2-annotating-variables">5.2 Annotating variables</a><a class="" href="#5-3-annotating-functions">5.3 Annotating functions</a><a class="" href="#5-4-collection-types">5.4 Collection types</a><a class="" href="#5-5-option-and-result">5.5 Option and result</a><a class="" href="#5-6-conditional-expressions">5.6 Conditional expressions</a><a class="" href="#5-7-generics-briefly">5.7 Generics, briefly</a><a class="" href="#5-8-reading-a-type-diagnostic">5.8 Reading a type diagnostic</a><a class="" href="#5-9-current-limits-honest-boundary">5.9 Current limits (honest boundary)</a><a class="" href="#5-10-pitfalls">5.10 Pitfalls</a><a class="" href="#5-11-exercises">5.11 Exercises</a><a class="" href="#5-12-summary">5.12 Summary</a></aside></div><div class="scrim" id="scrim"></div>
@@ -418,7 +418,7 @@ let textual: text = identity(&quot;zepa&quot;)</code></pre></div>
 <a href="https://github.com/ZepaLang-Dev/zepa-sdk-rust">Rust</a></div>
 </div>
 <div class="fine">
-<div class="fine-main"><strong>Zepa v2.12.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
+<div class="fine-main"><strong>Zepa v2.13.0</strong><span class="fine-status"><i></i>B4 certified (CI #1231, 20/20)</span>
 <span class="fine-note">Certified within the acceptance-contract scope; the shipped CLI is still the Rust reference (self_hosted=false).</span></div>
 <nav class="fine-links" aria-label="Project links"><a href="https://github.com/hidecard/zepa">hidecard/zepa ↗</a><a href="https://github.com/ZepaLang-Dev">ZepaLang-Dev ↗</a></nav>
 </div>

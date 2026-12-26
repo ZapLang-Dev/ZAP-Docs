@@ -4,7 +4,7 @@ Security is not a feature you add at the end. It is a set of habits: run untrust
 secrets out of source files, and never let user input rewrite your queries. This lesson teaches those habits for
 Zepa, and separates what exists today from what is only proposed.
 
-> **Honesty note.** Zepa v2.12.0 is B4 acceptance-contract certified, scope-limited to the tested contract. The
+> **Honesty note.** Zepa v2.13.0 is B4 acceptance-contract certified, scope-limited to the tested contract. The
 > shipped CLI is the Rust reference implementation (`self_hosted=false`), and the parser, type inference, and typed
 > IR are partial. A security claim is only as good as its scope, so read on with that discipline.
 
@@ -161,7 +161,7 @@ Before running or sharing a Zepa program, walk this list:
 
 Zepa's restricted mode, `ZEPA_UNTRUSTED=1`, exists today and is your tool for untrusted code. The `[permissions]`
 manifest is proposed and prepared but not yet enforced, so never lean on it. Never embed secrets in source, keep
-queries parameterized only, refuse by default, and remember the scope: v2.12.0, B4 scope-limited, Rust reference
+queries parameterized only, refuse by default, and remember the scope: v2.13.0, B4 scope-limited, Rust reference
 CLI (`self_hosted=false`).
 
 Next lesson: [17. Frequently Asked Questions](17-faq.md)
