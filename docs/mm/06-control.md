@@ -226,7 +226,7 @@ Hint: `range(10)` ကို loop လုပ်ပြီး 1 ပေါင်း�
 
 [← Previous: 5. Types](05-types.md) · [Next: 7. Modules →](07-modules.md)
 
-> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.12.0 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference၊ typed IR က partial ဖြစ်နေဆဲ၊
 > shipped CLI က Rust reference (`self_hosted=false`) ပါ။ ဒီမှာ မပြထားတဲ့
 > syntax (ဥပမာ `elif`) က အတည်မပြုရသေးလို့ မသုံးခင် စစ်ပါ။

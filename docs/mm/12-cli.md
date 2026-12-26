@@ -31,7 +31,7 @@ Run၊ check၊ test၊ package လုပ်ခြင်းအားလုံး
 zepa version
 ```
 
-"Latest" သည် version မဟုတ်ပါ၊ `v2.11.19` ကမှ version ဖြစ်သည်။ Bug report
+"Latest" သည် version မဟုတ်ပါ၊ `v2.12.0` ကမှ version ဖြစ်သည်။ Bug report
 များတွင် ထည့်ပါ။
 
 **အဆင့် 2 — project စပါ သို့မဟုတ် ဝင်ပါ။** အသစ်ဖြစ်လျှင် `zepa init` run ပြီး
@@ -85,10 +85,10 @@ report တွင် ထည့်ပါ။
 
 ## 12.3 `zepa build` အကြောင်း ရိုးသားစွာ
 
-Zepa v2.11.19 တွင် `zepa build` သည် **validation-only** ဖြစ်သည်: project ကို
+Zepa v2.12.0 တွင် `zepa build` သည် **validation-only** ဖြစ်သည်: project ကို
 စစ်သော်လည်း artifact မထုတ်ပါ။ Gate အဖြစ် အသုံးဝင်သော်လည်း release script
 က နောက်တွင် ဖိုင်တစ်ခုကို မမျှော်လင့်ရပါ။ Zepa ကိုယ်တိုင်၏ native binary
-assets များလည်း verification စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source
+assets များ publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source
 မှ build ပါ။
 
 ## 12.4 အဖြစ်များသော အမှားများ
@@ -124,10 +124,10 @@ assets များလည်း verification စောင့်နေဆဲဖ�
 
 ---
 
-> **ရိုးသားမှု footer — Zepa v2.11.19.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.12.0.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
-> စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
+> publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
 > `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 > shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။

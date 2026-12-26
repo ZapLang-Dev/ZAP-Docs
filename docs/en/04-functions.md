@@ -1,6 +1,6 @@
 # 4. Functions
 
-> **Zepa v2.11.19 — B4 certified (acceptance-contract scope).** Shipped CLI is
+> **Zepa v2.12.0 — B4 certified (acceptance-contract scope).** Shipped CLI is
 > the Rust reference (`self_hosted=false`); parser/type/typed IR partial.
 
 Functions package a computation under a name so it can be reused, tested, and

@@ -118,10 +118,10 @@ Off-by-one အမှားများသည် ထိုနေရာတွင�
 
 ---
 
-> **ရိုးသားမှု footer — Zepa v2.11.19.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.12.0.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
-> စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
+> publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
 > `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 > shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။

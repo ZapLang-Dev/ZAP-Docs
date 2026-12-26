@@ -4,7 +4,7 @@ A language is only as useful as the ready-made tools it gives you. In Zepa, thos
 "stdlib": built-in functions you can call without writing them yourself. This lesson explains what the stdlib is, how to read its catalog
 honestly, and how to use a few well-known entries well.
 
-> **Honesty note.** Zepa v2.11.19 is B4 acceptance-contract certified, and that certification is scope-limited: it covers the acceptance
+> **Honesty note.** Zepa v2.12.0 is B4 acceptance-contract certified, and that certification is scope-limited: it covers the acceptance
 > contract that was tested, not every feature a reader might imagine. The shipped CLI is still the Rust reference implementation, with
 > `self_hosted=false`. The parser, type inference, and typed IR are partial. Read every claim in this lesson inside those limits.
 
@@ -173,6 +173,6 @@ RUN
 
 The stdlib is Zepa's built-in toolbox. Its catalog records 68 entries while the docs index lists 71, with `upper`, `get`, and `exists`
 pending an owner decision. You used `len()`, `upper()`, `starts_with()`, and `json()` with hand-traced output, inside the honest limits of
-v2.11.19: B4 scope-limited certification, Rust reference CLI, and partial parser, type inference, and typed IR.
+v2.12.0: B4 scope-limited certification, Rust reference CLI, and partial parser, type inference, and typed IR.
 
 Next lesson: [15. HTTP, JSON, and SQLite](15-http-json-sqlite.md)

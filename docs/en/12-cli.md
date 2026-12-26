@@ -32,7 +32,7 @@ Removing a dependency or cleaning generated state is manual for now
 zepa version
 ```
 
-"Latest" is not a version; `v2.11.19` is. Include this in bug reports.
+"Latest" is not a version; `v2.12.0` is. Include this in bug reports.
 
 **Step 2 — start or enter the project.** New project: `zepa init`, then rename
 `hello-zepa` in `zepa.toml` under `[package]`. Existing project: change into
@@ -87,10 +87,10 @@ output in bug reports.
 
 ## 12.3 `zepa build`, honestly
 
-In Zepa v2.11.19, `zepa build` is **validation-only**: it checks the project
+In Zepa v2.12.0, `zepa build` is **validation-only**: it checks the project
 and produces no artifact. Useful as a gate, but a release script must not
 expect a file afterwards. Native binary assets for Zepa itself are likewise
-pending verification; build from source when an asset is unavailable.
+published and checksum/signature-verified; build from source when an asset is unavailable.
 
 ## 12.4 Common mistakes
 
@@ -132,10 +132,10 @@ pending verification; build from source when an asset is unavailable.
 
 ---
 
-> **Honesty footer — Zepa v2.11.19.** B4 certified within its
+> **Honesty footer — Zepa v2.12.0.** B4 certified within its
 > acceptance-contract scope only; parser, type checking, and typed IR are
 > still partial. The shipped CLI is the Rust reference implementation
-> (`self_hosted=false`), and native binary release assets are pending
-> verification — build from source if an asset is unavailable. A
+> (`self_hosted=false`), and native binary release assets are published and
+> checksum/signature-verified (18 assets). A
 > `zepa check --json` schema v1 is prepared; do not treat it as a shipped,
 > stable interface yet.

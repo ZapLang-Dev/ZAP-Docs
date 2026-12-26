@@ -146,10 +146,10 @@ package sources in the repo; do not script `zepa add json` against v2.12.0.
 
 ---
 
-> **Honesty footer — Zepa v2.11.19.** B4 certified within its
+> **Honesty footer — Zepa v2.12.0.** B4 certified within its
 > acceptance-contract scope only; parser, type checking, and typed IR are
 > still partial. The shipped CLI is the Rust reference implementation
-> (`self_hosted=false`), and native binary release assets are pending
-> verification — build from source if an asset is unavailable. A
+> (`self_hosted=false`), and native binary release assets are published and
+> checksum/signature-verified (18 assets). A
 > `zepa check --json` schema v1 is prepared; do not treat it as a shipped,
 > stable interface yet.

@@ -224,7 +224,7 @@ Hint: loop over `range(10)` and add 1.
 
 [← Previous: 5. Types](05-types.md) · [Next: 7. Modules →](07-modules.md)
 
-> **Honesty note:** Zepa v2.11.19 is B4 certified within its
+> **Honesty note:** Zepa v2.12.0 is B4 certified within its
 > acceptance-contract scope; the parser, type inference, and typed IR are
 > still partial, and the shipped CLI is the Rust reference
 > (`self_hosted=false`). Syntax not shown here (for example `elif`) is

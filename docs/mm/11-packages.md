@@ -2,7 +2,7 @@
 
 Manifest သည် project အမည်နှင့် မှီခိုမှုများကို မှတ်တမ်းတင်သည်။ Zepa တွင်
 ထိုဖိုင်မှာ `zepa.toml` ဖြစ်ပြီး အတိအကျ resolve လုပ်ပြီးသော dependency set ကို
-`zepa.lock` တွင် ထားသည်။ ဤသင်ခန်းစာတွင် v2.11.19 ၏ package gaps များကိုလည်း
+`zepa.lock` တွင် ထားသည်။ ဤသင်ခန်းစာတွင် v2.12.0 ၏ package gaps များကိုလည်း
 ရိုးသားစွာ ဖော်ပြထားသည်။
 
 ## 11.1 Commands
@@ -143,10 +143,10 @@ master တွင် ရှိသော်လည်း v2.12.0 တွင် မ�
 
 ---
 
-> **ရိုးသားမှု footer — Zepa v2.11.19.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.12.0.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
-> စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
+> publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
 > `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 > shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။

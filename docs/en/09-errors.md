@@ -181,7 +181,7 @@ Assert the title equals `"write docs"` before printing.
 
 [← Previous: 8. Classes](08-classes.md) · [Next: 10. Testing →](10-testing.md)
 
-> **Honesty note:** Zepa v2.11.19 is B4 certified within its
+> **Honesty note:** Zepa v2.12.0 is B4 certified within its
 > acceptance-contract scope; the parser, type inference, typed IR, and
 > diagnostics are still partial, and the shipped CLI is the Rust reference
 > (`self_hosted=false`). Error message formatting may vary by build —

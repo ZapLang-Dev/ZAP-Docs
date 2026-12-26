@@ -185,7 +185,7 @@ Print မလုပ်ခင် title က `"write docs"` နဲ့ တူတာ a
 
 [← Previous: 8. Classes](08-classes.md) · [Next: 10. Testing →](10-testing.md)
 
-> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.12.0 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference၊ typed IR၊ diagnostics က partial
 > ဖြစ်နေဆဲ၊ shipped CLI က Rust reference (`self_hosted=false`) ပါ။ Error
 > message ပုံစံက build အလိုက် ကွဲနိုင်လို့ စကားလုံးအတိအကျ မမှီခိုခင်

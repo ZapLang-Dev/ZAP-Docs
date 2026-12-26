@@ -29,7 +29,7 @@ Zepa ကို စသင်တဲ့သူတွေ မေးလေ့ရှိ�
 
 ## မေးခွန်း ၁ — လက်ရှိ version က ဘာလဲ၊ ဘယ်လောက် ရင့်ကျက်ပြီလဲ
 
-လက်ရှိ version က **v2.11.19** ဖြစ်ပါတယ်။ B4 acceptance contract အတွက်
+လက်ရှိ version က **v2.12.0** ဖြစ်ပါတယ်။ B4 acceptance contract အတွက်
 certified ဖြစ်ထားပေမယ့် ဒါက scope-limited ဖြစ်ပါတယ် — ဆိုလိုတာက
 သတ်မှတ်ထားတဲ့ acceptance contract နယ်ပယ်အတွင်းသာ အတည်ပြုထားတာ ဖြစ်ပြီး
 language တစ်ခုလုံး ပြီးပြည့်စုံပြီလို့ မဆိုလိုပါဘူး။
@@ -46,7 +46,7 @@ parser, type inference နဲ့ typed IR တို့ကလည်း partial �
 
 ## မေးခွန်း ၃ — ဘယ် platform တွေအတွက် binary ရလဲ
 
-v2.11.19 အတွက် binary asset **18 ခု** publish လုပ်ထားပါတယ်။
+v2.12.0 အတွက် binary asset **18 ခု** publish လုပ်ထားပါတယ်။
 အောက်ပါ platform သုံးခုအတွက် ရပါတယ်။
 
 | Platform | Architecture | ရနိုင်မှု |
@@ -143,7 +143,7 @@ Hello, Smith
 
 ## အကျဉ်းချုပ်
 
-- v2.11.19 က B4 acceptance contract scope အတွင်း certified ဖြစ်ပါတယ်။
+- v2.12.0 က B4 acceptance contract scope အတွင်း certified ဖြစ်ပါတယ်။
 - shipped CLI က Rust reference ဖြစ်ပြီး `self_hosted=false` ပါ။
 - binary asset 18 ခု ရှိပြီး Linux x86_64, macOS ARM64, Windows x86_64 အတွက် ရပါတယ်။
   macOS x64 မပါပါ။

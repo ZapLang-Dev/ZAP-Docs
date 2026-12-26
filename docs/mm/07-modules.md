@@ -174,7 +174,7 @@ Boundary တိုင်းအတွက် `assert` တစ်ခု ထည့်
 
 [← Previous: 6. Control Flow](06-control.md) · [Next: 8. Classes →](08-classes.md)
 
-> **Honesty note:** Zepa v2.11.19 က acceptance-contract scope အတွင်း B4
+> **Honesty note:** Zepa v2.12.0 က acceptance-contract scope အတွင်း B4
 > certified ပါ၊ parser၊ type inference (imported-module case တချို့အပါ)၊
 > typed IR က partial ဖြစ်နေဆဲ၊ shipped CLI က Rust reference
 > (`self_hosted=false`) ပါ။ Import ပုံစံ reject ခံရရင် boundary တွေမှာ

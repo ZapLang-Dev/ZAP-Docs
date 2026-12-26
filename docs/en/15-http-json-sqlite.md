@@ -4,7 +4,7 @@ Sooner or later a program must talk to the outside world: answer a web request, 
 lesson explains how Zepa approaches those three jobs today — and, just as carefully, what Zepa does **not** do yet. Knowing the boundary will
 save you from building on a promise nobody made.
 
-> **Honesty note.** Zepa v2.11.19 is B4 acceptance-contract certified, scope-limited to the tested contract. The shipped CLI is the Rust
+> **Honesty note.** Zepa v2.12.0 is B4 acceptance-contract certified, scope-limited to the tested contract. The shipped CLI is the Rust
 > reference implementation (`self_hosted=false`), and the parser, type inference, and typed IR are partial. HTTP and database support below
 > must be read with that in mind.
 
@@ -175,6 +175,6 @@ Your responsibility is steps 2 and 3, and they are testable today with nothing b
 
 Zepa's HTTP story is a router contract plus a host adapter, with no real socket in Zepa yet. Routing is plain `starts_with()` logic, responses
 are maps or lists turned into JSON text with `json()`, and SQLite work must be parameterized only — while Zepa-side SQL execution is not
-proven. All of this sits inside v2.11.19's scope-limited B4 certification and Rust reference CLI (`self_hosted=false`).
+proven. All of this sits inside v2.12.0's scope-limited B4 certification and Rust reference CLI (`self_hosted=false`).
 
 Next lesson: [16. Security](16-security.md)

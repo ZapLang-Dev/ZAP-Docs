@@ -5,7 +5,7 @@ common Zepa questions in one place, plainly, including the uncomfortable ones. I
 disappoints you, it is still better than discovering the truth after you have built on a
 misunderstanding.
 
-> **Honesty note.** Zepa v2.11.19 is B4 acceptance-contract certified, scope-limited to the
+> **Honesty note.** Zepa v2.12.0 is B4 acceptance-contract certified, scope-limited to the
 > tested contract. The shipped CLI is the Rust reference implementation (`self_hosted=false`),
 > and the parser, type inference, and typed IR are partial. Most answers below are consequences
 > of those three facts.
@@ -33,7 +33,7 @@ By the end of this lesson you will be able to:
 
 ## Is Zepa Production-Ready?
 
-Short answer: **not as a general production platform, not yet.** Zepa v2.11.19 is B4 acceptance-
+Short answer: **not as a general production platform, not yet.** Zepa v2.12.0 is B4 acceptance-
 contract certified, and that certification is scope-limited: the tested acceptance contract
 passed, which is a real achievement and a narrow one. It does not mean every feature is
 finished or battle-tested.
@@ -46,7 +46,7 @@ release.
 
 ## Do I Need Rust?
 
-To **use** Zepa, no. Native binary assets are now published for v2.11.19 — 18 assets in total,
+To **use** Zepa, no. Native binary assets are now published for v2.12.0 — 18 assets in total,
 covering Linux x86_64, macOS ARM64, and Windows x86_64, with checksums, signatures, and
 provenance — so most users can download and run Zepa directly.
 
@@ -70,7 +70,7 @@ Start with the documentation you are reading: every lesson's examples use only k
 `upper()`, `len()`, and `starts_with()` — and each output is hand-traced, so you can trust what
 you see. Work through the exercises; they are samples you write yourself.
 
-Beyond the lessons, check the repository documentation and the v2.11.19 release notes for the
+Beyond the lessons, check the repository documentation and the v2.12.0 release notes for the
 current sample and evidence material. Prefer material tied to a named version over random
 snippets found online, which may describe syntax Zepa never had. If a sample uses a feature
 these lessons never taught, treat it as unverified until the docs confirm it.
@@ -137,7 +137,7 @@ better judge of every future release announcement.
 - **Reading "certified" as "finished".** B4 certification is scope-limited to the acceptance
   contract that was tested.
 - **Downloading the wrong binary.** macOS ARM64 is not an Intel build; there is no macOS x64
-  archive in v2.11.19.
+  archive in v2.12.0.
 - **Assuming a web framework or socket exists.** HTTP is a router contract plus a host adapter;
   no real socket yet.
 - **Trusting random snippets.** Prefer version-tied docs and hand-traced lesson examples over
@@ -157,7 +157,7 @@ better judge of every future release announcement.
 
 ## Summary
 
-Zepa v2.11.19 is B4 acceptance-contract certified within a limited scope, shipped as a Rust
+Zepa v2.12.0 is B4 acceptance-contract certified within a limited scope, shipped as a Rust
 reference CLI (`self_hosted=false`) with partial parser, type inference, and typed IR. You do
 not need Rust to use the published native binaries for Linux x86_64, macOS ARM64, and Windows
 x86_64 — but there is no macOS x64 archive. There is no web framework or real socket yet, SQL

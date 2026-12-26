@@ -11,7 +11,7 @@
 | ဝေါဟာရ | အဓိပ္ပာယ် |
 |---|---|
 | Acceptance contract | Release တစ်ခုက ပြသရမည့် အပြုအမူများ |
-| B4 certified | v2.11.19 သည် ထို contract ကို အောင်မြင်ခဲ့သည် — scope အတွင်းသာ |
+| B4 certified | v2.12.0 သည် ထို contract ကို အောင်မြင်ခဲ့သည် — scope အတွင်းသာ |
 | Parser | Source text ကို structured program အဖြစ် ပြောင်းသည် |
 | Type checking | မ run မီ kind မကိုက်ညီမှုများကို ပယ်ချသည် |
 | Typed IR | Execution မတိုင်မီ typed intermediate representation |
@@ -21,7 +21,7 @@
 | Seed evidence | သက်သေအဖြစ် သုံးသော Zepa ကိုယ်တိုင်ထုတ် seed ရလဒ်များ |
 | `self_hosted=false` | Zepa ကိုယ်တိုင် မတည်ဆောက်သေး၊ shipped CLI မှာ Rust reference |
 
-## 13.2 v2.11.19 တွင် သက်သေပြပြီးသည်များ
+## 13.2 v2.12.0 တွင် သက်သေပြပြီးသည်များ
 
 - **B4 certified၊ acceptance-contract scope။** တိုင်းတာခံရသော contract ကို
   ပြည့်မီခဲ့သည် — program အားလုံး သို့မဟုတ် အနာဂတ် feature အားလုံးကို
@@ -43,7 +43,7 @@
 - **Shipped CLI သည် Rust reference ဖြစ်သည်** (`self_hosted=false`)။ Zepa
   ကိုယ်တိုင် အကုန်တည်ဆောက်ခြင်းသည် ရည်မှန်းချက်ဖြစ်ပြီး လက်ရှိအမှန်တရား
   မဟုတ်သေးပါ။
-- **Native binary release assets များ verification စောင့်နေဆဲ။** Asset မရလျှင်
+- **Native binary release assets များ publish ပြီး verify ပြီး။** Asset မရလျှင်
   source မှ build ပါ။
 - **`zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared)** ဖြစ်သော်လည်း
   shipped stable interface ဟု မဆိုပါ။ ၎င်း၏ ပုံစံအတိအကျကို မှီခိုသော tooling
@@ -118,11 +118,11 @@ spec smoke test passed
 
 ## 13.7 အကျဉ်းချုပ်
 
-- v2.11.19 သည် acceptance-contract scope အတွင်း B4 certified ဖြစ်သည်:
+- v2.12.0 သည် acceptance-contract scope အတွင်း B4 certified ဖြစ်သည်:
   VM 66/66၊ builtins 31/31၊ lowering 1,263၊ Linux/Windows/macOS ပေါ်တွင်
   genuine seed evidence။
 - Parser၊ type checking၊ typed IR partial၊ shipped CLI သည် Rust reference
-  (`self_hosted=false`)၊ native assets verification စောင့်နေဆဲ၊
+  (`self_hosted=false`)၊ native assets publish ပြီး checksum/signature verify ပြီး၊
   `check --json` schema v1 prepared သာ။
 - ယုံကြည်မှုဆိုသည်မှာ scope + evidence ဖြစ်သည်။ ဆိုထားချက်တိုင်းတွင်
   နှစ်ခုလုံး တွဲထားပါ။
@@ -131,10 +131,10 @@ spec smoke test passed
 
 ---
 
-> **ရိုးသားမှု footer — Zepa v2.11.19.** B4 certified သည် acceptance-contract
+> **ရိုးသားမှု footer — Zepa v2.12.0.** B4 certified သည် acceptance-contract
 > scope အတွင်းသာ ဖြစ်သည်။ Parser၊ type checking နှင့် typed IR တို့ partial
 > ဖြစ်နေဆဲ။ Shipped CLI သည် Rust reference implementation
 > (`self_hosted=false`) ဖြစ်ပြီး native binary release assets များ verification
-> စောင့်နေဆဲဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
+> publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
 > `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 > shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။
