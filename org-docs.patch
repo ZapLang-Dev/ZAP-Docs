@@ -1,3 +1,4 @@
+
 --- a/README.md
 +++ b/README.md
 @@ -4,17 +4,17 @@
@@ -737,7 +738,8 @@
 -> publish ပြီး verify ပြီးဖြစ်သောကြောင့် asset မရလျှင် source မှ build ပါ။
 -> `zepa check --json` schema v1 ကို ပြင်ဆင်ထားပြီး (prepared) ဖြစ်သော်လည်း
 -> shipped/stable interface ဟု မသတ်မှတ်ပါနှင့်။
-+v2.13.0 (2026-12-26) တွင် ပါပြီး ဖြစ်သည်။ v2.13.0 binary ဖြင့် <code>zepa add json</code> / <code>zepa add sqlite</code> သုံးနိုင်သည်။--- a/docs/mm/12-cli.md
++v2.13.0 (2026-12-26) တွင် ပါပြီး ဖြစ်သည်။ v2.13.0 binary ဖြင့် <code>zepa add json</code> / <code>zepa add sqlite</code> သုံးနိုင်သည်။
+--- a/docs/mm/12-cli.md
 +++ b/docs/mm/12-cli.md
 @@ -31,7 +31,7 @@
  zepa version
